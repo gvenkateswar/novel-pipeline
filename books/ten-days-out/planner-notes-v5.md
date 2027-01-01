@@ -99,3 +99,9 @@ Each planner reports facts the next planner must honor. Read before writing any 
 
 ## From the Ch 07 reader-fix round
 - Dane takes the kid silently from behind in the shallows, then lets go of him to knock the pistol away from Beth; Dane gets wet in the cove. Beth promises his answer before the jury sits. Mercer's iced-over boat waited out the storm behind the next island.
+
+## From the Ch 09 and Ch 10 reader-fix rounds (binding on Ch 13–16)
+- Ch 09: Russ was due to knock at Beth's house at first light for a burial dress (Mercer got there first). Beth to Dane, in the quiet bed over the store: "I'm owed a noise." / "You are." Ch 15's hotel scene may pay it.
+- Ch 10: the kid says his first name, Kyle. In Ch 16 "finally gave them his name" must be his last name. Mercer and Sloan now know Ned lied about Dane drowning. Ned does NOT say in Ch 10 that the night runs began two years ago: if Ch 15 needs "two years", it must be said there. The kiss in Ch 10 is on the step, in sight of the road, after Mercer has gone. Beth asks aloud why Cole would still walk; Ch 11 answers it.
+- Ch 13: the kid's rifle stands in the wheelhouse's far corner, away from both prisoners. Five men guard the cabin on Saturday.
+- "On the stroke" has been used in four chapters running (8–11): no more uses before Ch 15, where it pays.
