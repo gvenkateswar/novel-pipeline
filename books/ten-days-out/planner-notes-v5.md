@@ -105,3 +105,11 @@ Each planner reports facts the next planner must honor. Read before writing any 
 - Ch 10: the kid says his first name, Kyle. In Ch 16 "finally gave them his name" must be his last name. Mercer and Sloan now know Ned lied about Dane drowning. Ned does NOT say in Ch 10 that the night runs began two years ago: if Ch 15 needs "two years", it must be said there. The kiss in Ch 10 is on the step, in sight of the road, after Mercer has gone. Beth asks aloud why Cole would still walk; Ch 11 answers it.
 - Ch 13: the kid's rifle stands in the wheelhouse's far corner, away from both prisoners. Five men guard the cabin on Saturday.
 - "On the stroke" has been used in four chapters running (8–11): no more uses before Ch 15, where it pays.
+
+## From the Ch 11 reader-fix round (OVERRIDES the earlier note "he does not offer, she does not ask")
+- In the break, Dane says he would quit, to hide with her or to stay, and Beth says she would do a year away if he could swear she would come home. Both offers are made and honestly refused. Ch 12, 13, 15 and 16 must not treat either as never raised.
+- Mercer rows out in plain sight with a dead motor; Dane holds fire because Danny dies if Mercer misses Sloan's call. On Friday in Ch 12 Mercer's men use a small boat: oars, or the motor mended.
+
+## From the Ch 14 and Ch 15 revisions
+- Alton's pencil line runs from the harbor mouth to the end of the point, inside the rocks, with one gap partway that leads in to it. The cuff key goes back round Beth's neck until the deputy takes it at Pruett.
+- Ned was paid by Cole for two years of night runs (stated in Ch 15). Mercer's whole crew is in handcuffs.
