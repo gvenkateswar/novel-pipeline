@@ -96,3 +96,6 @@ Each planner reports facts the next planner must honor. Read before writing any 
 
 ## From the Ch 12 revision
 - The kid was on Mercer's boat in September and saw the photo of the New Bedford woman's house then; Mercer has had that address since at least September.
+
+## From the Ch 07 reader-fix round
+- Dane takes the kid silently from behind in the shallows, then lets go of him to knock the pistol away from Beth; Dane gets wet in the cove. Beth promises his answer before the jury sits. Mercer's iced-over boat waited out the storm behind the next island.

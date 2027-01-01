@@ -14,7 +14,7 @@ She pulled. It coughed and died.
 
 "I'm in love with you." His eyes stayed on the trees.
 
-Her hands stopped on the cord. Heat went up her neck. She loved him. She had known it since the rock, when he opened his hand so the sea would take him and leave her, and she hadn't let herself say it even in her own head. Now it sat under her breastbone, warm and much too big.
+Her hands stopped on the cord. She loved him. She had known it since the rock, when he opened his hand so the sea would take him and leave her, and she hadn't let herself say it even in her own head.
 
 She pulled again, hard, and it caught.
 
@@ -22,7 +22,7 @@ She pulled again, hard, and it caught.
 
 "Why five?"
 
-"Last night I hauled you out of the sea. I don't trust a word I'd say the morning after that."
+"Last night I hauled you out of the sea. I don't trust a word I'd say the morning after that. But I'm in front of that jury in seven, and you'll have your answer first."
 
 He took it without sulking, and she liked him for that.
 
@@ -72,11 +72,11 @@ Dane touched Beth's arm and pointed down through the railing.
 
 The north beach lay below them, a long curve of gray sand with spruce along the top. The red fire truck was parked where the road came down. Russ was walking the edge of the surf with a pole.
 
-She got the keeper's field glasses up. He was pushing the pole into the weed, and taking a step, and pushing it in again. He was looking for her body.
+She put the keeper's field glasses, his heavy old binoculars, to her eyes. Russ was pushing the pole into the weed, and taking a step, and pushing it in again. He was looking for her body.
 
 Russ stooped, and came up with something small and gray, streaming water. It was her glove.
 
-Tess came down the sand, fast, and took it from him, and turned it over to the thumb. Tess had darned that thumb last winter, in red because red was what she had, and charged Beth a dollar for the wool. She put the glove on her own hand. She worked the fingers down one at a time. Then she sat down in the wet sand, all at once, without looking for a place.
+Tess came down the sand, fast, and took it from him, and turned it over to the thumb. Tess had darned that thumb last winter, in red because red was what she had, and charged Beth a dollar for the wool. Tess put the glove on her own hand. She worked the fingers down one at a time. Then she sat down in the wet sand, all at once, without looking for a place.
 
 Her mouth was open. The wind was blowing straight down off the tower, and it took the sound the other way.
 
@@ -92,9 +92,9 @@ Then she did the sum. Three people had known that house. Two of them were down t
 
 She would not say his name, even in her own head.
 
-"Your boss had that house," she said.
+"Your boss knew which house we were in," she said.
 
-"She did. I sent it to her, and I'd give her to you if I could." He said it gently. "But somebody sold you on Thursday, before she'd ever heard your name. Beth—"
+"She did. I'd give her to you if I could." He said it gently. "My boss is clear of it. Whoever sold you did it on Thursday, before she'd ever heard your name. Beth—"
 
 "Don't," she said.
 
@@ -102,11 +102,11 @@ He didn't.
 
 "The wind's right," he said, after a while. "One shout and she'd hear you. I won't tell you which."
 
-Beth had both hands on the rail, and she had the breath in already. Tess had walked her home from every dance and every wake on this island. She wanted to shout with her whole body, as she'd have grabbed for a child at the edge of the pier, and she held on to the iron and kept her teeth shut.
+Beth had both hands on the rail, and she had the breath in already. Tess had walked her home from every dance and every wake on this island. She wanted to shout with her whole body, and she held on to the iron and kept her teeth shut.
 
 "She'd be at his door with the good news inside the hour," she said. "And by dark that boy would know."
 
-*His.* She heard it come out. So did Dane, and he kept quiet.
+She had said "his door." She heard it, and so did Dane, and he didn't ask her whose.
 
 "I could ring Russ," he said. "Just Russ."
 
@@ -124,17 +124,17 @@ If it had been Tess up here and Beth down there, Tess would have shouted.
 
 "I'll have to tell her I stood here," Beth said.
 
-Dane didn't tell her she'd been right. He stayed beside her till the truck had gone.
+Dane stayed beside her till the truck had gone.
 
 Above the beach, a spruce bough dropped its load, then the next, then the next, a line of falling snow moving east along the top of the sand. The kid was walking under it. He had stood in there and watched them look for her.
 
 "He's leaving," Dane said. "He thinks it's done."
 
-"There's one cove that way a skiff can sit in."
+"His skiff's only a rowboat with an engine. There's one cove that way it could sit in."
 
 "Right now, if you die, the whole case dies with you," he said. "Put that boy in a cell and get him talking, and killing you won't shut it up."
 
-She was cold, and ashamed, and she badly wanted somebody to go after.
+She badly wanted somebody to go after.
 
 "Nobody's looking for us," Dane said. "For once we get to go first."
 
@@ -146,7 +146,7 @@ Dane had asked her which way along the shore was quietest, and he'd never once t
 
 They were pressed together from shoulder to boot, his chest across her back, so anybody looking up would see one shape. His breath was in her ear. She was cold, and she was frightened, and she wanted him.
 
-Out behind the point sat the big fishing boat the strange skiff had come from, showing one light. One man stayed at the skiff's engine with a rifle across his knees. The other came ashore and stood over the kid. He was big and slow, in his sixties, with a gray beard and no hat, in a stiff new orange coat.
+In the shelter of the point sat the big fishing boat the strange skiff had come from, showing one light. Nothing could cross from the mainland, and it hadn't tried. It was white with old ice, so it must have sat out the storm behind the next island and crept round in the lull. One man stayed at the skiff's engine with a rifle across his knees. The other came ashore and stood over the kid. He was big and slow, in his sixties, with a gray beard and no hat, in a stiff new orange coat.
 
 "That coat's never been wet," Beth said, very low.
 
@@ -160,13 +160,11 @@ The big man smiled around a gold tooth. "That's fine work. Where's the body?"
 
 "The sea's got it, Mr. Mercer."
 
-"The lawyer pays when he's seen her face."
-
-He said it pleasantly, the way you'd tell a boy to wipe his feet.
+"The lawyer pays when he's seen her face," Mercer said.
 
 "Cole's only got one lawyer," Dane said in her ear. "Martin Sloan."
 
-So that was his name, the man in the good coat Dane had been hearing in his head since Friday. Cole Varney's lawyer was paying to have her killed, and he wanted to look at her afterward.
+So the man in the good coat had a name. Cole Varney's lawyer was paying to have her killed, and he wanted to look at her afterward.
 
 "Take me on the boat," the kid said. Mercer didn't answer. "I don't eat much. Take me on the boat." His voice cracked in the middle.
 
@@ -174,25 +172,35 @@ Mercer patted his cheek.
 
 "You're half frozen," he said. "That's a shame. Find her, or stay here with her."
 
-He was a man who sent other people into the water. She wanted Dane to go down there and take him right now.
+She wanted Dane to go down there and take him right now.
 
 "He's got a boat full of men a shout away, and I've got one gun and you," Dane said, before she could ask. "I want the boy. The boy talks."
 
 They lay still until Mercer's engine was gone, and then longer.
 
-The kid sat down on the edge of his own skiff with the rifle on his back and his phone lit in his hand. In that light he looked about twelve, and nobody was coming for him.
+The kid sat down on the edge of his own skiff with the rifle on his back and held up his phone, hunting for a signal. In its light he looked about twelve, and nobody was coming for him.
 
 Dane's weight came off her back, and the cold came in where he'd been.
 
 * * *
 
-Dane went down the rocks fast and quiet, and Beth got up on one knee at the edge, where she could see them both.
+Beth got up on one knee at the edge of the rock and lost Dane in the trees.
 
-He was ten feet from the boy when he spoke. "Put it down."
+Then he was behind the kid, shin deep in the sea, where no stones could give him away. He didn't say a word. He got the rifle by its strap and hauled the boy over backward into the water.
 
-The kid dropped the phone and swung the rifle round. Dane fired once. It hit the kid's left arm, and the rifle clattered on the stones. The wind had got up again, and it took the sound of the shot.
+The phone went skittering up the stones. The kid was all bones, and he fought with his elbows and his heels and his teeth. Dane wrenched the rifle off him and flung it up the beach. A wave broke over the pair of them, and they came up out of it with Dane's arm locked round the boy's chest.
 
-Dane stood between him and the path. So the kid went the only other way, up the rocks, dragging his foot, hauling a pistol out of his hoodie. He came over the top and stopped two feet from Beth's face.
+The boy's right hand was inside his hoodie, and Dane couldn't see it.
+
+She hadn't shouted for Tess. She shouted now.
+
+"Pistol!"
+
+She was already going down the rocks.
+
+Dane fired once. He put it through the boy's left arm, because he needed the rest of him alive. The wind took the sound inland.
+
+Her boot slid. She came down hard on the stones at the water's edge, and her knee hit a rock and opened. She didn't feel it yet. She got her head up, and the kid was two feet in front of her on his knees, with Dane's arm still round him and the pistol in his good hand.
 
 He went white.
 
@@ -200,21 +208,19 @@ He went white.
 
 "Said to who?"
 
-"I don't know! It's just a number!" The pistol was shaking. "They said you'd be in your kitchen! The first night! They said you'd be in your kitchen!"
+"I don't know! It's just a number!" The pistol was shaking. "They told me you'd be in your kitchen. The first night!"
 
-*Kitchen* went into her like cold water.
+For a second Beth forgot there was a pistol.
 
-She looked straight at him, as she had through the truck window. He had her at two feet, and he couldn't do it.
+He couldn't shoot her. She could see that. But his hand was blue and jumping, and his finger was on the trigger.
 
-Below him, Dane had his gun up. If he fired, the bullet would go through the boy and into her. She saw him see it.
+Dane had him, and all he had to do was hold on. He let go, threw himself in front of her, and knocked the pistol up at the sky.
 
-So she gave him his shot. She threw herself sideways off the rock and came down hard on the stones. Her knee hit a rock edge and opened. She didn't feel it yet.
+The kid swung it back across Dane's head. "Fuck," Dane said, and went down on one knee in the water, and the kid was off up the beach and into the spruce, dragging his foot, his left arm hanging and the pistol still in his other hand.
 
-"Fuck," Dane said, going up the rocks after him.
+Dane got up. The boy was lame and bleeding, and he hadn't gone thirty yards. Beth tried to stand, and her leg folded.
 
-He needed the boy alive, so he went for him with his hands. He got him by the hood and hauled. The kid swung the pistol back across Dane's head, and Dane went down on one knee, and the kid tore loose and was off into the spruce, his left arm hanging and the pistol still in his other hand.
-
-Dane looked at the trees once. She watched him decide, and he came down to her.
+Dane looked at the trees once. She watched him decide, and he came back to her.
 
 Blood was coming through the torn knee of her jeans, and out of his hair into one eyebrow.
 
@@ -238,25 +244,19 @@ Dane lifted a rock off the beach and put it through the bottom of the skiff, twi
 
 * * *
 
-Beth sat on the stones in the last of the light with Dane kneeling in front of her, both his hands round her knee, packing it with snow. The snow turned red, and he packed on more.
+Beth sat on the stones in the last of the light with Dane kneeling in front of her, packing her knee with snow. The snow turned red, and he packed on more.
 
-The blood had dried in his eyebrow. He was talking, low. "It's a clean edge, which is good. I'll want to close it, and I'll want a lamp for that, and you're going to tell me I'm doing it wrong."
+"It's a clean cut, which is good," he said, low. "I'll want to tape it shut, and I'll want a lamp for that, and you're going to tell me I'm doing it wrong."
 
-"In your kitchen," she said.
+"Go home, lock your door, and do what's right from your own kitchen," she said. "That's what he told me, Thursday, on the boat. So that's where I sat."
 
-He stopped talking.
+Dane's hands stopped.
 
-She did it in order. She had told three people on Thursday. Tess had said sleep on it. Russ had said leave it till morning. If either of them had sold her, that boy would have been told to look for her in bed.
+On Friday the same man had pulled her out from under the ferry by her collar, and she'd said thank you.
 
-One man had told her to go home, and lock her door, and do what was right, from her own kitchen. And she had gone home and sat down exactly where he told her to. She had known him all her life. On Friday he had pulled her up off the float by her collar, and she'd said thank you.
-
-The kid's phone lay on the stone beside her. Somewhere on this island, the person at the other end of it believed she was dead.
-
-"You don't have to say it tonight," Dane said.
+"You don't have to say it tonight," he said.
 
 "I said I would."
-
-He waited. His hands stayed where they were. He knew it as well as she did, and he didn't help her, and she could see what that cost him.
 
 Her throat had shut. It hurt to open it.
 
