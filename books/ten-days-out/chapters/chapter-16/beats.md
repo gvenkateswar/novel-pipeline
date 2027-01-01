@@ -1,6 +1,6 @@
 # Chapter 16 beats: Full Price
 
-*Built from `outline.md` v5 (the Ch 15 and 16 entries, and the hook section), the finished text of Ch 05 and 06, the Ch 07 draft, and the beat sheets for Ch 09 to 14. The Ch 15 beats did not exist yet. The old chapter is `chapters-v4-r1/chapter-17/final.md`. **[CARRY]** = word for word from it. **[CARRY, changed]** = nearly so. **[OUTLINE]** = fixed by the outline. Other quoted lines are new, checked against the contrast rule, and usable as written.*
+*Built from `outline.md` v5 (the Ch 15 and 16 entries, and the hook section), the finished text of Ch 05 and 06, the Ch 07 draft, and the beat sheets for Ch 09 to 14. Corrected to agree with `chapters/chapter-15/beats.md`. The old chapter is `chapters-v4-r1/chapter-17/final.md`. **[CARRY]** = word for word from it. **[CARRY, changed]** = nearly so. **[OUTLINE]** = fixed by the outline. Other quoted lines are new, checked against the contrast rule, and usable as written.*
 
 ## Flags
 
@@ -11,11 +11,14 @@
    - **3:** Dane won't spend the dollar he's keeping, so Beth's debt buys his coffee. It is the price of his staying.
    - **4:** Tess is wearing Beth's lost glove. She wrote to the board left-handed.
    - **5b:** the coat hook (Ch 13: "never had the same coat hook for a month").
+   - Ch 15 uses neither the dollar nor the hook. Both belong to this chapter.
 3. **Her first bet was in Ch 06.** "Did you just" is cut.
 4. **Why Dane has the kid's name only now.** A judge saw the kid on Thursday the 19th, so "finally gave them his name" covers it.
-5. **The warning to Mercer.** "A channel nobody here uses," and Dane says that hearing it or missing it proves nothing. Nobody is asked where they were.
-6. **Ned's letters.** His old one has to have reached the board before Wednesday the 18th. The page says only "my letter," with no date for when it went in.
-7. **No outline line failed the contrast rule.** "It'll take up in a week" becomes "swell shut," so a listener follows it. The thirty-eight-dollar line is cut (it sounded like the price of the ham).
+5. **The warning to Mercer.** Mercer's crew was taken off the wreck with him on Monday and is in custody, so one of them can be the source. He says it came in on "a channel nobody here uses," and Dane says that hearing it or missing it proves nothing. Nobody is asked where they were.
+6. **Two things are said here for the first time in the book:** "twenty past nine," and what Mercer's "I only heard tonight" (Ch 14) means. Play both as new to the reader.
+7. **Cole's line is old news to Dane.** Beth gave it to him over supper in Portland on Monday, off the page. In 5a only Russ and Tess are hearing it for the first time.
+8. **Ned's letters.** His old one has to have reached the board before Wednesday the 18th. The page says only "my letter," with no date for when it went in.
+9. **No outline line failed the contrast rule.** "It'll take up in a week" becomes "swell shut," so a listener follows it. The thirty-eight-dollar line is cut (it sounded like the price of the ham).
 
 ---
 
@@ -49,6 +52,7 @@
 | Payoff | Planted |
 |---|---|
 | The boots; the Saturday boat | 01, 06, 08 |
+| "A worse boat than any I looked at" | 15 |
 | "I owe you a dollar"; the penny she wouldn't let Tess forget | 06, 05 |
 | "I've had the letter written since the day you got your license" | 05 |
 | Cooking for two, and making enough for nine | 07, 13 |
@@ -57,11 +61,14 @@
 | Tess's hand; Russ's leg | 10 |
 | New Bedford | 07, 11, 12 |
 | The kid with no name | 05, 10 |
+| The desk in Maine; he'll answer for the two of them under oath | 15 |
 | "You think it was just Ned?" | 15 |
-| "I only heard tonight"; twenty past nine | 14, 13 |
+| Mercer's crew taken off the wreck with him | 15 |
+| "I only heard tonight"; Beth watching Ned before they sailed | 14, 13 |
 | "Ask them" | 15 |
 | "Now you can see me": she says hard things to people's faces | 14 |
 | The coat hook; "You ask me. Every time." | 13 |
+| "From inside." | 15 |
 | "Ask me again in ten days" | 01 |
 
 ### Numbers used (all in words)
@@ -168,7 +175,7 @@ Eleven boats, and the twelfth. A week (till the planks swell shut). Noon. One do
 6. Tess passes Beth the potatoes without looking at her.
 
 **The question (about 210 words; play every line)**
-7. Dane puts down his fork. Beth's knee is against his under the table, and she can feel his going. **[CARRY, changed]** "I'm on leave till January. Then the Maine office gets me. It's a desk, and there's a letter in my file about Beth that goes wherever I go. She says I can live in this house. She told me to ask the two of you, because it's your island. Can I stay? I've had worse juries."
+7. Dane puts down his fork. Beth's knee is against his under the table, and she can feel his going. **[CARRY, changed]** "I'm on leave till January. Then the Maine office gets me. It's a desk, and I asked Beth before I took it. There's a letter in my file about her that goes wherever I go. She says I can live in this house. She told me to ask the two of you, because it's your island. Can I stay? I've had worse juries."
 8. Russ **[CARRY, changed]**: "Can he stay? He can stay. I'll say it first, because I've got the badge."
 9. Tess looks at Dane's hands, and then at his face, for a long time. Nobody eats. Beth finds she's frightened. Then Tess pushes his cup across the table to him. **[CARRY]** "Coffee's a dollar, Marshal. Same as everybody."
 10. **Her reaction, for the listener:** that's a yes. It's the only kind Tess gives.
@@ -229,15 +236,15 @@ Eleven boats, and the twelfth. A week (till the planks swell shut). Noon. One do
 **5a. Surface action (about 390 words)**
 1. Russ has one arm in his coat. **[CARRY, changed]** "That woman in New Bedford. Does a cell stop people like that?" / Dane: "Not always. She's safe tonight. They've moved her again. So I watch the door."
 2. Dane: "The kid finally gave them his name. Kyle Pelletier. He's nineteen." She'd put him at twenty-five, from the far end of a car deck. Russ had watched him work the back of that boat for two summers, and had never asked. Beth says the name over once, to keep it.
-3. Dane looks at Beth, and waits for her. She nods. She'd told him that morning how it would be. She puts down the towel. "There's something else," she says. "You're two of the four it could be, so I want it said to your faces."
+3. Dane looks at Beth, and waits for her. She nods. They'd agreed that morning how to do it. She puts down the towel. "There's something else," she says. "You're two of the four it could be, so I want it said to your faces."
 4. **The facts, one line each, in this order. Nothing between them but breath:**
-   - Dane: "On Monday Cole Varney said to her, 'You think it was just Ned?'"
-   - Dane: "One of Mercer's crew is talking. He says a voice from Cutter came on the radio on Sunday night, at twenty past nine, and told Mercer we were leaving at ten."
+   - Dane: "On Monday Cole Varney said to her, 'You think it was just Ned?'" *(He has known it since Monday's supper. It's news only to Russ and Tess, so he says it flat.)*
+   - Dane: "The police have Mercer's crew, and one of them is talking. He says a voice from Cutter came on the radio on Sunday night, at twenty past nine, and told Mercer we were leaving at ten."
    - Beth: "I was looking at Ned at twenty past nine. I never took my eyes off him. He talked to nobody but me."
    - **THE HOOK, alone on its line, said slowly [OUTLINE]:** "Ned never told Mercer when we were leaving," Dane said. "Somebody else on this island did."
 5. Russ, slowly, counting on his fingers: "Who knew ten o'clock? Tess knew. I knew. Walt and Joan knew." / "That's all of you," says Dane.
-6. Russ: "I never heard any voice." / Dane: "You wouldn't. It came in on a channel nobody here uses. So hearing it or missing it proves nothing, for any of the four."
-7. **Why this one is different [OUTLINE, trimmed]:** "He says Mercer was cursing them for it. Whoever it was had known for days that the wheel was mended. They'd known other things, too, and kept quiet all week. They held out till Sunday night, and then they didn't."
+6. Russ: "I never heard any voice." / Dane: "You wouldn't. The man says it came in on a channel nobody here uses. So hearing it or missing it proves nothing, for any of the four."
+7. **Working out "tonight."** Beth: "Mercer said it to me himself, out there. 'Days, it's been mended. I only heard tonight.'" She'd had no time to think about it then. She has now. / **[OUTLINE, trimmed]** Dane: "He was cursing them for it, the man says. Whoever it was had known for days that the wheel was mended. They'd known other things, too, and kept quiet all week. They held out till Sunday night, and then they didn't."
 8. Beth: **[OUTLINE]** "So it's somebody who didn't want to."
 9. **[OUTLINE]** "It's somebody who owed Cole something," says Tess. "That's all of us."
 10. **Beth's reaction, at its true size:** she has known all four of them all her life, and she has been here before. She watches people's hands. She makes herself look at the pie tins instead. Two of the four are standing in her kitchen with their coats on. The other two sent pies.
@@ -287,21 +294,23 @@ None ends on a silence or a withheld action.
 | Ned took his name off his letter backing her for captain, and why | 2 | Change 4 |
 | Tess's right hand in plaster | 3, 4 | Domain 11 |
 | Russ home, on a cane | 3 | Injuries table; Domain 9 |
-| Dane's price: a desk, and a letter in his file | 3 | Choices and cost |
+| Dane's price: a desk, and a letter in his file. He asked Beth before he took the desk | 3 | Choices and cost; Ch 15 |
 | "Can I stay? I've had worse juries." / "Coffee's a dollar, Marshal. Same as everybody." | 3 | Kept lines |
 | She asks Tess to her face; the letter went on Tuesday; "it isn't forgiveness" | 4 | Choices and cost |
 | The sand, the glove, the two hymns | 4 | Change 3 |
 | New Bedford: "Not always. … So I watch the door." | 5a | Change 6 |
 | Kyle Pelletier, nineteen, before the hook | 5a | Change 5 |
 | Cole's "You think it was just Ned?" | 5a | Change 2; Ch 15 |
-| A voice from Cutter, by radio, at twenty past nine | 5a | Change 2; Domain 21 |
+| Mercer's crew is in custody, and one of them is talking | 5a | Ch 15 |
+| A voice from Cutter, by radio, at twenty past nine (first time said in the book) | 5a | Change 2; Domain 21 |
 | Beth was looking at Ned at that minute | 5a | Change 2; Ch 13, 2b |
 | **"Ned never told Mercer when we were leaving. Somebody else on this island did."** | 5a | The hook |
 | Four knew: Tess, Russ, Walt, Joan | 5a | B12; H5 |
 | A channel nobody here uses; hearing it or missing it proves nothing | 5a | Ch 13 flag 3 |
-| They'd known for days that the wheel was mended, and held out till Sunday night | 5a | **H5** |
+| Mercer's "I only heard tonight," and what it means: they'd known for days that the wheel was mended, and held out till Sunday night | 5a | **H5**; Ch 14 |
 | "It's somebody who owed Cole something. That's all of us." | 5a | H5; clue list |
 | "I'll find out." / "We'll find out." | 5a | Change 1 |
+| The coat hook | 5b | Ch 13 |
 | "Ask me every night." | 5b | Keep list |
 
 The outline's domain table gives this chapter only item 11. Items 9 and 21 carry in. Nothing new needs checking except the small point that a prisoner can post two sheets from the county jail.
@@ -316,19 +325,21 @@ The outline's domain table gives this chapter only item 11. Items 9 and 21 carry
 
 - **The four stay equal.** Tess and Russ get more words only because they're in the room. No pause, glance, pale face, quick answer or odd silence from either of them. Walt's pie and Joan's pie share one sentence. Nobody asks who was where on Sunday night. Nobody says who it couldn't be, and being hurt clears no one.
 - **The hook must be heard.** Short lines, one fact each. Nothing funny until Russ. The hook line gets its own paragraph. If a listener loses the radio detail, he must still have "Somebody else on this island did."
-- **If it runs long,** cut Scene 1 item 6, then Scene 3 item 6, then the helicopter. Never the dollar (1, 3), the hymns (4), 5a items 4 to 9, or 5b.
-- **No recap.** Open on the bucket. Nobody retells Portland. Sloan, Mercer and Cole are in cells, and nobody needs to say so.
+- **If it runs long,** cut Scene 1 item 6, then Scene 3 item 6, then the helicopter. In 5a, trim item 2 first. Never the dollar (1, 3), the hymns (4), 5a items 4 to 9, or 5b.
+- **No recap.** Open on the bucket. Nobody retells Portland, and nobody mentions when Dane was told Cole's line. Sloan, Mercer and Cole are in cells, and nobody needs to say so.
 - **Tess doesn't soften.** The corner of her mouth is all there is. Beth doesn't plead.
 - **No contrast constructions.** The risk is highest in Tess's lines and in 5a.
 - **Voices.** Dane is long and self-mocking in 1 and 3, flat and exact in 5a, and short in 5b. Beth is dry. Russ asks and answers. Tess announces, and deals in prices.
 - **Her father** isn't needed here. Keep him out of 5b completely.
 - **Every boat is "it."** "Swell shut" replaces "take up."
 
-## Facts this chapter relies on (check against Ch 15 when it lands)
+## Facts this chapter relies on (checked against the Ch 15 beats)
 
-- Cole says "You think it was just Ned?" to Beth in the hall, and Dane has been told since.
-- Russ's text says Thanksgiving is at Beth's. If Ch 15 uses "It isn't forgiveness" there, it's the same phrase Tess says here. Keep both.
-- Dane says what he wants and is told "From inside." If Ch 15 uses the coat hook or the dollar, 5b or 1 needs a change.
-- Dane's ribs are stitched, and he's out of hospital with leave to lift a mug.
-- The ferry has crossed since Monday. Ch 15 shouldn't say it's out of use.
-- Nobody in Ch 15 should have told Russ or Tess about the radio call. They hear it here first.
+- Cole says "You think it was just Ned?" to Beth in the hall. She gives it to Dane over supper in Portland on Monday, off the page, so he already knows it here.
+- Dane's boss offered him the Maine desk, and he asked Beth before he said yes. The letter in his file is mentioned here for the first time.
+- Mercer and his crew were found alive at first light on Monday and are in custody.
+- Nobody in Ch 15 says "twenty past nine," asks who knew the hour, or works out "I only heard tonight." Russ and Tess hear about the radio call here first.
+- Russ's text says Thanksgiving is at Beth's and passes on Tess's "it isn't forgiveness." Tess says the same phrase here. Keep both.
+- Dane says he wants a worse boat than any he looked at, and hasn't bought one by the end of Ch 15. He is told "From inside." Ch 15 uses neither the coat hook nor the dollar.
+- Dane's left ribs are stitched, and he's out of hospital with leave to lift a mug.
+- Russ was due to be flown out on Tuesday, once the icing lifted. The storm hit the island on Monday, and the ferry has crossed since.
