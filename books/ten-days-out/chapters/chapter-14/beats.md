@@ -1,14 +1,14 @@
 # Chapter 14 beats: Inside the Ledges
 
-*Built from `outline.md` v5. The old chapter is `chapters-v4-r1/chapter-15/final.md`, and the story editor ordered its crossing kept. **[CARRY]** = word for word from it. **[CARRY, changed]** = nearly so, with the change given. **[OUTLINE]** = fixed by the outline. Other quoted lines are new, checked against the contrast rule, and usable as written. Work with the old chapter open beside this sheet.*
+*Built from `outline.md` v5, and corrected to agree with `chapters/chapter-13/beats.md`. The old chapter is `chapters-v4-r1/chapter-15/final.md`, and the story editor ordered its crossing kept. **[CARRY]** = word for word from it. **[CARRY, changed]** = nearly so, with the change given. **[OUTLINE]** = fixed by the outline. Other quoted lines are new, checked against the contrast rule, and usable as written. Work with the old chapter open beside this sheet.*
 
 ## Flags
 
-1. **Ch 13 had no beat sheet when this was written.** Its state is taken from the outline. Check the list "Assumed from Ch 13" at the end.
+1. **Checked against the Ch 13 beats.** The agreed state is listed in "Carried in from Ch 13" at the end.
 2. **People cap.** Beth, Ned and the kid are in the wheelhouse throughout. Everyone else there is a voice (Dane, Mercer, the Coast Guard, Tess, Sloan, Danny). The roof is Beth and Dane only. The outline's "Ned's minute" is split into 4a (the roof), 4b (the call) and 4c (the news), each with its own turn.
 3. **The clock had a hole.** They sail at ten, and Sloan rings at about half past twelve, but the old chase takes minutes. Fix: Mercer takes the best part of an hour to push her down the point, and the Coast Guard is still searching when it's up. One sentence in Scene 2 carries it. Give no clock time on the page after "a quarter past ten."
 4. **Why would Sloan believe Ned?** At noon Ned told him "blowing till Tuesday," and it was false. New exchange in 4b closes it: "At noon I thought it was. They never told me till they had me aboard."
-5. **Her hands.** The outline says they can't work a pocket, yet the key is in one. So she gets the key out with two fingers and her teeth. It's slow, and she has time to change her mind. The phone is already on the shelf because Dane put it there (Scene 1).
+5. **Her hands.** They can't work a pocket, so in Ch 13 Dane hung the cuff key round her neck on twine and put Ned's phone on the shelf by the wheel. She still can't grip anything as small as a key, so she hooks the twine over her head and turns the key with two fingers and her teeth. It's slow, and she has time to change her mind.
 6. **Tess is already out on the point.** The old "Half an hour by truck" goes. Her job since nine has been the light.
 7. **Dane wounded, and a Coast Guard boat close by.** A listener will ask why it doesn't take him. New line in 4c: they can't lift him across in this swell.
 8. **The sky.** Thick low cloud, no moon, no stars. Where the old text has snow coming down between the boats, use the cloud. The wind is light and bitter. The storm has gone and left its swell behind.
@@ -58,6 +58,8 @@ Just after ten, the chase. About twenty-five past, the Mayday. About half past e
 | The false call, six men | 13 |
 | "Come June," the voice over her in the ice room | 09 |
 | The mended wheel; the bad landing | 11, 12 |
+| "The steering's gone": Beth told Sloan so in Ch 11. Dane says it here for the first time | 11 |
+| The key on its twine, and the knot Dane took too long over | 13 |
 | Dane talks when he's scared, and she listens for it | 01, 02 |
 | "On the other side" | 13 |
 | Boots and fudge | 01, 06, 13 |
@@ -68,13 +70,13 @@ Just after ten, the chase. About twenty-five past, the Mayday. About half past e
 
 ### Numbers used (all in words)
 
-A quarter past ten (once). Half a mile. Five hours, maybe six. Ten tomorrow morning. Three shots. Four of us aboard. Six men. An hour. A mile of ledges. Twice as fast, twice as deep. Four minutes. Thirty years. Six times. Eleven minutes. A little before four. Six hours till ten. The kid's "twelve-foot boot" is Dane's, from Ch 13.
+A quarter past ten (once). Half a mile. Five hours, maybe six. Ten tomorrow morning. Three shots. Four of us aboard. Six men. An hour. A mile of ledges. Twice as fast, twice as deep. Eight inches. Four minutes. Thirty years. Six times. Eleven minutes. A little before four. Six hours till ten. The "twelve-foot boot" is Dane's, from Ch 13.
 
 ### Motif caps to watch
 
 "Bethie" twice (Scenes 2 and 4a). "Fudge" three times, no more. Mercer's "Captain" twice, and Sloan's "Captain" once; the scenes keep the two voices far apart. "Good coat," "gold tooth," "on the stroke," "keeping count," "I'm asking": none. Mark Mercer by the gray beard and the easy voice. No strong swears.
 
-**The two radios.** One talks to the Coast Guard. The other is the island's, and Dane, Mercer and Tess are all on it. **Say which one every time.** Mercer hears everything Dane says to her.
+**The two radios.** One talks to the Coast Guard. The other is the island's, and Dane, Mercer and Tess are all on it. Both were switched off until the ferry cast off, and both are on now. **Say which one every time.** Mercer hears everything Dane says to her.
 
 ---
 
@@ -89,11 +91,11 @@ A quarter past ten (once). Half a mile. Five hours, maybe six. Ten tomorrow morn
 **Want:** Beth wants to get past the big boat to Pruett. In the way: it's twice as fast, and its men are shooting. *The reader learns it at* "she couldn't outrun it."
 
 **Surface action:**
-1. First sentence **[CARRY, changed]**: "The big boat put its one light on and came after them, and Beth Calloway knew in the first minute that she couldn't outrun it."
+1. First sentence **[CARRY, changed]**: "The big boat put its one light back on and came after them, and Beth Calloway knew in the first minute that she couldn't outrun it."
 2. The place, in three sentences **[CARRY, changed]**: a quarter past ten, the harbor mouth half a mile behind them, and the big boat between her and it. "Pruett lay ahead across the bay, five hours off at this crawl, maybe six. On her left the island's point ran out into the bay, a long black arm of land with the ledges along it. At ten tomorrow morning she went in to the grand jury in Portland." Add one clause: the ledges are the rocks just under the water.
-3. He knows where she is, so there's nothing left to hide. She puts every light back on but the one over the upper deck, where Dane is going.
+3. He knows where she is, so there's nothing left to hide. She puts every light on but the one over the upper deck, where Dane is going.
 4. **[CARRY]** "The side window on her right broke. Glass came in over her shoulder and down her collar, and the cold poured in after it." Ned goes down on one knee, his cuffed arm stretched up to the rail. On the step the kid folds over his tied hands with glass in his hair. Kid: "I'm in here too!" **[CARRY]** "She had never been shot at on her own boat. Her hands wanted to let go of the wheel and cover her head. She kept them on the wheel."
-5. Dane at the door with the rifle. He sets Ned's phone on the shelf by the wheel, switched on, where she can hit it with an elbow, because her taped hands won't work a pocket. "If that rings, shout for me." Then **[CARRY]**: "I'm going up top. Say go." / Another shot hits the wall while he waits. / "Go." / He went.
+5. Dane takes the kid's rifle down from behind the wheelhouse door, where he'd stood it before they sailed. **(This clause puts it aboard.)** He switches on Russ's handheld radio and frowns at it: "Russ says this battery's older than he is." He nods at Ned's phone, on the shelf by the wheel. "If that rings, shout for me." Then **[CARRY]**: "I'm going up top. Say go." / Another shot hits the wall while he waits. / "Go." / He went.
 6. **[CARRY]** His voice comes out of the island's radio: "I'm up. I'm at the back rail. It's behind you on your right, about as far off as the length of the pier. Coming up." / "Keep talking." / "I'm still talking, so I'm still fine. Keep it straight." / "Between his words she listened for his breath on the radio, and it was there." / "I'm going to shoot at it. Don't look at my form." / The rifle, three times. The light drops back. "It's coming again. Faster."
 7. **The other radio, the Coast Guard's. [CARRY]** "Mayday, mayday, mayday. This is the Cutter Island ferry, off the point toward Pruett. We're being fired on. Four of us aboard." Then **[OUTLINE]**: "That call was him. There's nobody sinking." / The plain voice: "Understood, ferry. We've got six men reported in the water, and we can't leave till we've looked. We'll come as fast as we can after. Call it an hour."
 8. Her reaction, in plain words: there are no six men. Mercer made them up, and they have cost her the only help there is.
@@ -103,7 +105,7 @@ A quarter past ten (once). Half a mile. Five hours, maybe six. Ten tomorrow morn
 
 **Subtext:** his talk is the only proof she has that he's alive. Both of them know it, and so does Mercer.
 
-**Texture budget:** the phone on the shelf (her hands are ruined, and he has thought of it). The two radios.
+**Texture budget:** the old handheld (the one thread between them is a bad battery). The two radios.
 
 **Point of view:** Beth. Short, cause before effect. She says two or three words at a time. Dane talks more, low and steady.
 
@@ -129,7 +131,7 @@ A quarter past ten (once). Half a mile. Five hours, maybe six. Ten tomorrow morn
 5. The hand points into the dark. **[OUTLINE]** "White water on your left, Bethie." She can see nothing there. To get clear of it she has to bend right, toward Mercer. If he's lying, he's steering her under that boat's nose. She turns the wheel right. A second later the sea stands up white on the left, where they'd have been. He was right. **Say that she's ashamed of how frightened she was, and that she's still frightened.**
 6. **The plan, in plain words. [CARRY, changed]** "The ledges ran on out along the point for a mile. Close in to the shore, inside them, there was one narrow way, and it was the pencil line her father, Alton, had drawn on her pantry door. A boat that didn't know it would be on the rocks in a boat's length." There's still water enough in there for the ferry. The big boat sits twice as deep. **[CARRY]** "If it saw her go in on purpose, it would sit off the far end and wait. She needed it close behind her, following her lights, when she turned."
 7. **The island's radio. [CARRY]** "Dane. You still owe me an answer." / "On the other side. When nobody's paying me to stand here. Get us there." / "She needed him talking, because his talking meant he was alive. She didn't care who heard."
-8. A burst of shots rings off the ladder. **[CARRY]** "Beth. Can I tell them about the steering?" The steering is fine. Mercer knows it's only mended, and a mended thing breaks. **[CARRY]** "He had never once lied to her, so the lie was for them." / "Tell them." / **"The steering's gone," Dane said.** *(KEEP-LIST.)*
+8. A burst of shots rings off the ladder. **[CARRY]** "Beth. Can I tell them about the steering?" The steering is fine. Mercer knows it's only mended, and a mended thing breaks. **[CARRY]** "He had never once lied to her, so the lie was for them." / "Tell them." / **"The steering's gone," Dane said.** *(KEEP-LIST. Dane's first use of the line. Beth told Sloan the same thing on Thursday, when it was true. If there's room, one clause: it had been true when she said it.)*
 9. **[CARRY]** "She let the wheel go loose in her hands. The ferry swung side-on to the sea, and its nose came round to the left, toward the white water." / "It's coming in fast. Behind you. Close. Closer."
 10. **[CARRY]** Mercer: "Captain, shut your engine off. We'll come alongside and take you off before you hit. I want you where I can count you." / "Kind of them," Ned said.
 
@@ -155,13 +157,13 @@ A quarter past ten (once). Half a mile. Five hours, maybe six. Ten tomorrow morn
 
 **Surface action: KEEP NEARLY ENTIRE, in the old order.**
 1. **[CARRY]** "She put the wheel over hard toward the shore."
-2. **[CARRY, changed]** The island's radio clicks. "Marshal. Truck's on the point. Light's on you." The white light comes on along the shore and lies across the rocks ahead of her. Tess has been out there in the fire truck since nine, as they'd asked her. She speaks to Dane, and still not to Beth. **Nothing more about Tess.**
+2. **[CARRY, changed]** The island's radio clicks. "Marshal. Truck's on the point. Light's on you." The white light comes on along the shore and lies across the rocks ahead of her. Tess drove the fire truck out there after nine, as they'd asked her. She speaks to Dane, and still not to Beth. **Nothing more about Tess.**
 3. **[CARRY]** "In the light Beth saw the gap: two rocks standing up like the posts of a doorway, white water breaking on both sides of them, and black water between, hardly wider than her boat." / "The ferry went in between them on her father's line, and the white water broke on both sides of its nose."
 4. **KEEP-LIST, word for word [CARRY]:** "It's turning in after you. It's right behind you." A pause. "It's very big." / Then shots, a long burst, at the upper deck behind her. "It's—" Dane's voice said, and stopped in the middle of the word. / The radio hissed and said nothing.
 5. **[CARRY]** "Behind her, steel hit rock. She felt it through the deck before she heard it: a long grinding crash, and the big engine screaming. The one light swung up and away." / For one second, through the broken window, Mercer in his own deck light behind his own glass: the gray beard, the open mouth. / "It's on the rock beside the gap," Ned said. / **Why, in one sentence:** it had come in blind on her lights, onto water deep enough for the ferry, and it sat twice as deep.
 6. **[CARRY]** The big boat backs off, turns, and limps away into the dark, holed and low in the water. "Nobody's in the water," Ned said. "I'd hear them."
 7. She can't leave the wheel. **[CARRY]** The ledge that reaches out from the shore; "Both sides now. Hold it."; the last turn, past the one rock standing alone. "If she let go now, everyone aboard went on the rocks, and Dane with them." The ferry's side slides past so close she hears the sea sucking at them. Out past the end of the point, into open water.
-8. All through it, the radio hisses. Give that one line, in the middle of item 7.
+8. All through it, the radio hisses. Give that one line, in the middle of item 7, with her hope in it: it was an old battery. It could be the battery.
 
 **Subtext:** she wins the biggest thing she has ever done on the water, and she can't feel it, because he has stopped talking.
 
@@ -185,10 +187,10 @@ A quarter past ten (once). Half a mile. Five hours, maybe six. Ten tomorrow morn
 
 **Surface action:**
 1. They're clear of the rocks. The kid has one good arm and has never steered. "You're leaving him with it?" he says. / "Can you steer?" / "No."
-2. **The key.** She gets it out of her pocket with two fingers and her teeth. It takes long enough to change her mind. The cost, said plainly: if she's wrong, he can turn the boat round and have it on the ledges before she's off the ladder, and his boy is home for breakfast. She unlocks the cuff from the rail and leaves it hanging open from his wrist.
+2. **The key.** She hooks the twine off over her head with her wrist and turns the key with two fingers and her teeth. It takes long enough to change her mind. The cost, said plainly: if she's wrong, he can turn the boat round and have it on the ledges before she's off the ladder, and his boy is home for breakfast. She unlocks the cuff from the rail and leaves it hanging open from his wrist.
 3. **KEEP-LIST [CARRY]:** "I've got it, Bethie. Go." / "He took the wheel where he had stood for thirty years. She went."
 4. Halfway up the iced ladder she remembers the phone. It's on the shelf, by his hand, showing one bar this close to the point. Dane has been quiet for four minutes. She goes on up.
-5. **[CARRY, changed]** Empty brass rolls by the rail. Dane is on his back with the rifle at his side and the handheld still in his hand. A bullet has opened a line along his ribs, and his shirt is soaked dark down one side. His eyes are open.
+5. **[CARRY, changed]** Empty brass rolls by the rail. Dane is on his back with the rifle at his side and Russ's radio still in his hand. A bullet has opened a line along his ribs, and Russ's flannel shirt is soaked dark down one side. His eyes are open.
 6. **KEEP-LIST, word for word [CARRY]:** "You left the wheel," he said. / "You stopped talking." / "I got shot. I'll start again in a minute." / "Who's got the boat?" / "Ned."
 7. There's nothing left in the first-aid box. **[CARRY]** "She pulled off her black knit hat, folded it and pressed it into his side with both taped palms. They hurt. She pressed harder." / "The hat went dark under her hands. They would not come off him."
 8. **THE LONGING (about 60 words; protected). [CARRY]** "Is this the other side?" / "Pruett's the other side. Stay alive till then." / "Is that an order?" / "Yes." Then she bends down, with her hands where they are, and kisses him. He tastes of salt and gunsmoke. She'd meant it to be quick. She wants Pruett, and the other side of it, and him with nobody paying him, and she wants it so much that she forgets to listen.
@@ -284,7 +286,7 @@ A quarter past ten (once). Half a mile. Five hours, maybe six. Ten tomorrow morn
 1. **[CARRY, changed]** One sentence covers the crossing: once before Pruett she gives Ned the wheel again and goes up, and presses the soaked hat back in with both palms until Dane says she's fussing.
 2. **[CARRY]** "A little before four the lights of Pruett came up out of the dark. She brought the ferry in against the pier slowly, on the first try. She had never landed it at Pruett before."
 3. **[CARRY, changed]** Deputies come aboard. The first thing one takes is Dane's gun, and he hands it down the ladder himself, butt first. Cut the rest of the old evidence list. Two of them carry Dane down on a stretcher.
-4. **KEEP [CARRY, changed]:** a deputy takes the key from Beth, frees Ned from the rail and closes the open cuff on his other wrist. "At the top of the ramp he looked back once and lifted his cuffed hands. Beth didn't lift hers." The kid goes separately, still talking.
+4. **KEEP [CARRY, changed]:** a deputy takes the key on its twine from Beth, frees Ned from the rail and closes the open cuff on his other wrist. "At the top of the ramp he looked back once and lifted his cuffed hands. Beth didn't lift hers." The kid goes separately, still talking.
 5. **[CARRY]** "Beth kept her hand on the edge of the stretcher all the way up."
 6. At the ambulance doors he turns his head to her. "Sloan's still loose," he says. Then **[CARRY]**: "Ten o'clock. Will you go in without me?"
 7. **The cost, in one line, before any answer [CARRY, changed]:** if she says yes, she walks into that building alone, with Sloan somewhere near it and Dane in a hospital bed.
@@ -326,6 +328,7 @@ Two end on a silence or a prop (3 and 4c). That's the limit.
 | Mercer's is the voice from the ice room | 1 | Change 4 |
 | "A mended wheel. … I only heard tonight." | 1 | **B8, H5**; clue list |
 | She can't turn back: the big boat is between her and the harbor | 1 | Change 1 |
+| The kid's rifle is aboard, behind the wheelhouse door | 1 | Ch 13 beats |
 | An hour on, the Coast Guard is still looking | 2 | H1; flag 3 |
 | "Ned. Your boy's awake. Put it on the rocks and he's home for breakfast." He looks at the wheel | 2 | Change 5 |
 | "White water on your left, Bethie." She believes him, and he's right | 2 | Change 5 |
@@ -353,30 +356,34 @@ Two end on a silence or a prop (3 and 4c). That's the limit.
 
 **Carry:** the whole chase and Dane's radio talk; "Say go"; the Mayday; "You talk a lot, Marshal"; "You still owe me an answer"; the steering lie; "Kind of them"; "Alton's way"; the gap; "It's very big"; the radio stopping mid-word; the strike and Mercer's face; the last turn; "I've got it, Bethie. Go."; "You left the wheel" to "Is that an order?"; the hat; the cuff; the landing; Ned looking back; the ambulance.
 
-**Gone. Don't restore:** "Half past ten" and "found them by ear"; "Captain, they're an hour out"; the town office step; Tess's call for Russ and "a boy in ties"; the kid in the passenger cabin, and bringing him up the stair; the kid's long speech and Dane typing it; "Her word puts Cole in that room"; "Can I lean on you?"; "Your marshal?" / "Talking."; the planted phone; the cargo trucks; the deputies' bag.
+**Gone. Don't restore:** "Half past ten" and "found them by ear"; "Captain, they're an hour out"; the town office step; Tess's call for Russ and "a boy in ties"; the kid in the passenger cabin, and bringing him up the stair; the kid's long speech and Dane typing it; "Her word puts Cole in that room"; "Can I lean on you?"; "Your marshal?" / "Talking."; the planted phone; the cargo trucks; the deputies' bag; the cuff key in her coat pocket.
 
 ## Notes for the writer
 
 - **If it runs long,** cut from Scene 1 items 2 and 6, or Scene 3 item 7. Never Ned's hand (2, items 3 to 5), the roof exchange and the kiss (4a), the phone call (4b), or Ned's knees (4c).
 - **Ned is the open card.** No line of narration says he can be trusted, or that he can't. Beth says what she's afraid of and acts.
-- **No recap at the top.** Ch 13 ends on Mercer's voice. Start with the light coming on.
+- **No recap at the top.** Ch 13 ends on "That wasn't me, Bethie," with Mercer's light switched off. Start with the light coming back on.
 - **Voices.** Beth: two or three words. Dane: whole sentences, present tense, jokes against himself. Mercer: easy, unhurried, an outdoors voice. Sloan: soft, indoors, kind, and **no names, his own or anyone's**. Ned: short, and his water calls are true.
-- **Dane is good at his job:** he places the phone, hits close enough to drive the boat off, thinks of the steering lie and asks first, and turns "boot" into one address while he's bleeding.
+- **Dane is good at his job:** he has the rifle and the radio ready, hits close enough to drive the boat off, thinks of the steering lie and asks first, and turns "boot" into one address while he's bleeding.
 - **The four.** Tess's light and her one line must neither clear her nor point at her. Beth's "somebody on Cutter" stays general, both times.
 - **Her father** stays in Scenes 2 and 3, and is out of 4a altogether.
 - **Nobody plays dead.** The lie is that they're stuck.
 - **Plain words.** Every boat is "it." "Ledges" is glossed once, in Scene 1. "Sits twice as deep," never "draws."
 
-## Assumed from Ch 13 (check against its beats)
+## Carried in from Ch 13 (checked against its beat sheet)
 
-- Ned is cuffed by one wrist to the rail beside the wheel. The key is in Beth's coat pocket.
-- The kid is on the wheelhouse step in a life jacket, wrists tied in front.
-- Dane has the kid's rifle, Russ's handheld radio, his own phone, and Ned's phone until Scene 1. He wears a borrowed shirt.
-- Beth's palms are taped. She has her black knit hat.
-- The ferry sailed dark. Tess has been on the point road in the fire truck since nine, for her light.
-- Beth heard the boot story at supper: lit up, on a roof, twelve feet tall, near the fudge.
-- "On the other side" and "When nobody's paying me to stand here" have both been said.
-- Mercer's false call said a fishing boat, six men, sinking off the north end.
+- Ned is cuffed by one wrist to the rail beside the wheel, his other hand free, eight inches from it. **The key is on a loop of twine round Beth's neck.** Dane tied it there.
+- The kid is tied, in a life jacket, on the wheelhouse step where Ned can see him. His wrists are in front.
+- **Ned's phone is on the shelf by the wheel,** switched on. It hasn't rung since noon.
+- Dane is at Beth's back at the start, in Russ's flannel shirt. He has his own gun, his own phone, and Russ's handheld, which is old, low on battery and switched off till now. Ch 13 doesn't show the kid's rifle, so Scene 1 item 5 does.
+- Beth's palms are in clean wraps and black tape, and she can't grip anything small. The patch still sticks at one place in the wheel's turn. It gives no trouble here.
+- Both wheelhouse radios were off until they cast off, so nobody aboard heard anything go out from Cutter before ten. Beth doesn't remark on it.
+- The ferry sailed dark. Mercer switched his one light off as he crossed the harbor mouth behind it. He has said only, "Ten o'clock, Captain. Right on time."
+- Tess set off for the point in the fire truck after nine, for her light.
+- Ned worked out the hour for himself from high water. What he tells Sloan in 4b ("They never told me till they had me aboard") shades that, on purpose.
+- Beth heard the boot story on Saturday, over the pork chops: a boot on the roof, lit up, twelve feet tall, at the fudge shop. Nobody has connected it to Danny.
+- "I'll tell you on the other side. When nobody's paying me to stand here" has been said. So have both their "I love you"s. He asks for the roof under her rule: "You ask me. Every time," and "Then ask fast."
+- Mercer's false call said a fishing boat, six men, going down off the north end. The Coast Guard's last words were "Hold where you are." Nobody has told it yet that the call was false.
 
 ## Facts the Ch 15 planner must know
 

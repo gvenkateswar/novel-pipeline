@@ -74,3 +74,18 @@ Each planner reports facts the next planner must honor. Read before writing any 
 ## From Ch 14 beats (state for Ch 15)
 - The police have Danny, his minder and the minder's phone; Ch 15 must say so (Ch 14 does not). Beth's black hat is used up on Dane's wound. "Sloan's still loose" is said before Dane's last question.
 - Why Sloan believes Ned on the call: "At noon I thought it was. They never told me till they had me aboard." The swell is why the Coast Guard does not take Dane off.
+
+## From Ch 09 revision
+- Tess's story for the village: the tide shifted Beth off the rocks last night. Dane came in by the shore, hooded in Russ's spare coat.
+
+## From Ch 07 dialogue pass
+- Beth to Dane on Monday: "You've got five days" (answers "Ask me in five days"); Ch 13's fifth day is Saturday: keep them in step.
+
+## From Ch 11 draft
+- The kid is "locked in the cabin" while Dane runs to the shore. Dry jeans are in the bag Dane packed. Ch 01 also has Dane swearing, so no chapter counts his swears.
+
+## From Ch 15 beats (state for Ch 16)
+- Sloan believes Beth is on the rocks, so he rings only when he sees her; she walks past him as bait. Ned testifies after her; the vote reaches Dane by text on the bench.
+- Cole says "You think it was just Ned?" to Beth in the hall; Dane's boss tells her to give it to Dane "tonight, over supper", so in Ch 16 Dane already knows it.
+- Dane's boss offers him the Maine desk, and he asks Beth before accepting. The storm passes out to sea. Mercer's crew is alive and in custody, so a deckhand can talk. Nobody has yet said "twenty past nine" or worked out "I only heard tonight."
+- Ch 16 owns the coat hook and the owed dollar; Ch 15 does not use them.
