@@ -4,7 +4,7 @@
 
 Beth Calloway put onions in a pan, turned up the lamp in the front room, and walked out of the house.
 
-She left two old coats sitting by the lamp. They were off the summer people's hooks, buttoned up over two chairs, and from the spruces across from the front door they looked like a couple waiting on supper. She could smell the onions in their butter from out here, flat on her stomach in the snow beside Dane, under one blanket.
+She left two old coats sitting by the lamp. They were off the summer people's hooks, buttoned up over two chairs, and from the spruces across from the front door they looked like a couple waiting on supper. She could smell the onions in their butter, flat on her stomach in the snow beside Dane, under one blanket.
 
 "If one of your three has talked," he said, low, "tonight's the night. I'd like to be outside for it."
 
@@ -16,7 +16,7 @@ He had one gun, and a house with two sides. So he had picked the one spot that s
 
 "Wind. Two branches down. Nobody."
 
-She watched his hands brush the snow off the gun. They knew what they were doing. Beth liked a man who was good at a thing, and she wanted this one so much that it was hard to lie still next to him.
+She watched his hands brush the snow off the gun. Beth liked a man who was good at a thing, and she wanted this one so much that it was hard to lie still next to him.
 
 "These boots have soaked through," he said. "I can't run on feet I can't feel."
 
@@ -36,7 +36,7 @@ The blanket shook with him laughing. Then he was looking at her mouth.
 
 "An hour's not long, Marshal."
 
-The cans rang, and he shoved his boot on and went, and came back, and gave her the other foot. Two hours went by like that. Nobody came up the road. She was cold to the bone, and she was happy, and she let herself be.
+The cans rang, and he shoved his boot on, went, came back, and gave her the other foot. Two hours went by like that. Nobody came up the road. She was happy, and she let herself be.
 
 "That's a dollar," she said.
 
@@ -44,7 +44,7 @@ The cans rang again, all of them at once, and kept ringing.
 
 Dane was already up, one boot on, the gun out. Glass broke behind the house. Then the whole back wall went up orange.
 
-Somebody had set the house on fire, with the lamp lit and supper on. Through the front window Beth could see the two coats sitting side by side in their two chairs, with the flames coming up behind them.
+Somebody had set the house on fire. Through the front window Beth could see the two coats sitting in their two chairs, with the flames coming up behind them.
 
 That was supposed to be her and Dane.
 
@@ -52,15 +52,13 @@ That was supposed to be her and Dane.
 
 Beth had his other boot in her lap, and the laces had frozen in knots.
 
-She tore her gloves off, shoved them in her pocket, and dug at the ice with her fingernails. Dane stood over her with one bare foot in the snow and the gun on the trees, and he talked, low and steady, so she'd know what he saw.
+She tore her gloves off, shoved them in her pocket, and dug at the ice with her fingernails. Dane stood over her with one bare foot in the snow and the gun on the trees, and he talked, low and steady.
 
 "He's through the trees. One light. He's going for the shore. I can't see him, only the light, and I won't shoot at a light."
 
 It took her a minute, and they didn't have a minute.
 
-"Foot," she said, and jammed the boot on and yanked the laces tight.
-
-Then she looked. Below them a flashlight was going away down the hill, and at every other step it dipped on a bad left foot. It was the kid.
+She jammed the boot on him and yanked the laces tight. Below them a flashlight was going away down the hill, and at every other step it dipped on a bad left foot. It was the kid.
 
 "I owe you a dollar," she said. "It's one of mine."
 
@@ -74,17 +72,17 @@ Her voice came out flat. She had never been this angry in her life. Her pan was 
 
 "He knows who told him. I want to hear it."
 
-Dane looked at the ice, and the black water, and then at her.
+Dane looked at the ice and the black water.
 
 "Every rock down there looks the same to me," he said. "You pick the feet."
 
 He was going to put his boots wherever she said. She felt that go in, angry as she was.
 
-They ran. Where the snow stopped she went first, on her heels and her hands, and the ice took the skin off her palms. A glove worked out of her pocket, gray wool, with a thumb she had darned in red. The wind took it away down the rocks. She saw it go and didn't stop. Behind them two sets of tracks ran down the hill through the snow and ended where the rocks began.
+They ran. Where the snow stopped she went first, on her heels and her hands, and the ice took the skin off her palms. A glove worked out of her pocket, gray wool, with a thumb Tess had darned in red. She saw the wind take it away down the rocks and didn't stop. Behind them two sets of tracks ran down through the snow and ended at the rocks.
 
 Halfway over, she heard it.
 
-The sea was pulling back off the shore. It pulled, and went on pulling, building and building. Dane was still looking at his feet. She could hear how big it was.
+The sea was pulling back off the shore, building and building. She could hear how big it was.
 
 She had brought him here.
 
@@ -124,19 +122,17 @@ Beth went quiet when she was scared. Now she screamed his name, and it was the l
 
 Then the cold.
 
-For the first second it was only his chest, locking shut. Then he gasped, and got one mouthful of sea, salt all the way down, and shut his teeth against the rest. He had talked his way through every bad night of nine years, and now he had no voice at all. That frightened him more than the water did.
+For the first second it was only his chest, locking shut. Then he gasped, and got one mouthful of sea, and shut his teeth against the rest. He had talked his way through every bad night of nine years, and now he had no voice at all. That frightened him more than the water did.
 
 His handcuffs tore off the back of his belt and were gone. A rock he never saw hit his hip, and he lost which way was up. He was going to drown here, and she was going to have to watch.
 
 Then two hands closed on his coat collar.
 
-Beth had come down off her rock after him, into the sea to her thighs, and she had his collar in both fists. His head came up. He got half a breath.
+Beth had come down off her rock after him, into the sea to her thighs, and she had his collar in both fists. His head came up.
 
-A light hit him in the eyes.
+The kid had heard her scream. From the bank above, his flashlight found them, two heads in white water. The next swell broke over them both. For a second the sea all around Dane was lit up from above, and her fists were still in his collar. Then it carried them sideways, out of the light and in under the bank.
 
-The kid had heard her scream. From the bank above, his flashlight had found them, two heads in white water. The next swell broke over them both. For a second the sea all around Dane was lit up from above, and her fists were still in his collar. Then it carried them sideways, out of the light and in under the bank.
-
-She got her feet on something. She waited for the next one to lift him, let the sea hand him to her, and hauled with her shoulders and her back, the way she hauled a ferry rope. He came up the rock on his stomach.
+She waited for the next one to lift him, let the sea hand him to her, and hauled with her shoulders and her back, the way she hauled a ferry rope. He came up the rock on his stomach.
 
 She dragged him into the black behind a big rock, and there he coughed it up, with his face in her wet coat. He was shaking so hard his teeth knocked, loud as dice in a cup. Her palm came over his mouth and held his jaw still.
 
@@ -200,13 +196,9 @@ He felt her breathe in, and hold it, and let it go.
 
 It was hours before Dane stopped shaking, and then Beth wouldn't take his word for it.
 
-"Sit up," she said.
-
-She put his back against the wall and her ear against his chest. "Breathe. Again. Bigger than that." He breathed for her in the pitch dark, in a stranger's bed, until she had heard enough.
+She sat him up against the wall and put her ear to his chest. "Breathe. Again. Bigger than that." He breathed for her in the pitch dark until she had heard enough.
 
 "That's clear," she said, and lay back down.
-
-She had put a summer person's socks on him.
 
 "I've been burned out of a house and drowned since dusk," he said, "and somebody's wool socks are the best thing that's happened to me all day, which tells you about my day."
 
@@ -252,7 +244,7 @@ Her knuckles stopped on two sore places under his collarbone, where she had haul
 
 "That's me," she said.
 
-In nine years there had always been something to watch, a window, a door, a road. Here there was her, and he couldn't see her. So he listened.
+He couldn't see her. So he listened.
 
 "Lower," she said.
 
@@ -287,8 +279,6 @@ He held on. He went into her slowly, all the way, and he thought of the rock, an
 Then she rocked against him, once, slow, and he forgot every plan he had ever made.
 
 "Stay there," she said. Then, "Deeper."
-
-He gave her that, and the old bed knocked against the wall.
 
 She found his other hand and pushed it down between them, to her clit, and kept it there.
 
