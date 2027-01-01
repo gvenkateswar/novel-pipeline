@@ -131,3 +131,5 @@ Ten agents (market-analyst, niche-spotter, comp-reader, story-architect, bible-b
 - The story architect now writes a shape label per chapter at the top of any rebuilt outline; no label three times in a book or twice in a row.
 - Same day, first shape-gate run: the sample reader reported that CLAUDE.md, which loads into every agent session, had primed its suspect read (the new "what the system learned" line described one book's early-guessed secret). The line was made generic and a rule added: no plot facts or book-specific diagnoses in CLAUDE.md. Whole-book synopsis reads are given one file per chapter (`reviews/book-synopsis-parts/`) so the reader cannot read ahead.
 
+
+- Audit tool: a book can override a bible motif cap in `motif-caps.txt` (name | cap) when an approved outline changes how often a motif must appear and the bible has not been re-approved.

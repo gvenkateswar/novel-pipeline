@@ -1,0 +1,3 @@
+# Book-level motif cap overrides (tools/audit.py). Outline v5, approved Dec 31, 2026, needs these until the bible is re-approved.
+Fudge | 10
+Good coat | 8

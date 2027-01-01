@@ -96,6 +96,26 @@ def load_motifs(book):
             rows.append((cells[0], cells[1].strip("`"), cap))
     return rows
 
+def apply_motif_overrides(book, rows):
+    """Book-level overrides: motif-caps.txt lines 'Name prefix | cap'. Used when an
+    approved outline changes how often a motif must appear and the bible has not
+    yet been re-approved (the orchestrator may not edit story-bible.md)."""
+    p = os.path.join(book, "motif-caps.txt")
+    if not os.path.exists(p): return rows
+    over = {}
+    for line in open(p, encoding="utf-8"):
+        line = line.strip()
+        if not line or line.startswith("#") or "|" not in line: continue
+        k, v = [x.strip() for x in line.split("|")[:2]]
+        try: over[k.lower()] = int(re.findall(r"\d+", v)[0])
+        except Exception: pass
+    out = []
+    for name, pat, cap in rows:
+        for k, v in over.items():
+            if name.lower().startswith(k): cap = v
+        out.append((name, pat, cap))
+    return out
+
 def scenes_of(t):
     parts = re.split(r"\n\s*(?:(?:\\?\*\s*){3}|#{1,3} [^\n]*|—{3,}|-{3,})\s*\n", t)
     return [p for p in parts if len(words(p)) > 150] or [t]
@@ -142,7 +162,7 @@ def main():
         chapters.append((n, strip_editlog(open(f, encoding="utf-8").read())))
     whole = "\n\n".join(t for _, t in chapters)
     W = len(words(whole))
-    motifs = load_motifs(book)
+    motifs = apply_motif_overrides(book, load_motifs(book))
     out = []
     P = out.append
     P(f"# Audit — {os.path.basename(book)} (chapters {chapters[0][0]}–{chapters[-1][0]}, {W:,} words)\n")

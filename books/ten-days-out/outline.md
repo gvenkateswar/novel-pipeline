@@ -1,1183 +1,1011 @@
-# Ten Days Out: Outline v4, back half rebuilt (Nov 5, 2026), revision 1
+# Ten Days Out: Outline v5 (approved by the author Dec 31, 2026)
 
-*Story-architect, Nov 5, 2026. The author approved changing the shape of the back half (Nov 5: "update the writing based on the above feedback, and finish the book"). Ch 01–09 are written (`chapters/chapter-01..09/final.md`, 19,427 words). Their entries below are the v4 revision-3 entries, corrected wherever the page or `continuity-log.md` differs (marked **[CL]**). The page and the log supersede every Ch 01–09 line here. Ch 10–18 are new. The outline before the rebuild is saved as `outline-v4-pre-backhalf.md`, and its round 1–3 audit table still answers for Ch 01–09. A plain summary of the rebuild is in `reviews/backhalf-change-note.md`.*
+*Story architect. The author approved the v5 direction and the ten Author decisions at their defaults. This final pass makes line-level fixes only, from `reviews/outline-audit-v5-r3.md` and `research/domain-check-v5.md`. No event moved, no scene was added, and the word targets are the same. `outline.md` is unchanged. Where `story-bible.md` disagrees, follow this file and `reviews/bible-update-v5.md` until the author reviews the bible.*
 
-*Revision 1 applies `reviews/outline-audit-backhalf.md` (BLOCKED, 5 blocking, 18 non-blocking). All five blocking fixes are taken as the audit suggested; for Finding 5, all three options are used. Every non-blocking finding is taken too. Each change is marked **[A#]** with its finding number. The unrevised back half is saved as `outline-v4-backhalf-r0.md`. Nobody wins, ends up together or does anything different from r0.*
-
-*Also new in revision 1: every boat is "it," never "she." Ned's line in Ch 16 is now "I've got it, Bethie. Go." Beth's line in Ch 18 is now "It'll take up in a week."*
-
-*Status: for the plot auditor's recheck and the bible review. The bible changes are listed at the end; the orchestrator can't make them.*
+*Chapter numbers are the new ones unless a line says "old" (r1 manuscript). Audit answers are marked [B4], [H2] and so on; domain-check answers are marked [D7] and so on. Word counts for kept chapters are estimates; run `wc -w` before beats.*
 
 ---
 
-## What changed in the back half (short)
+## Shape map
 
-- **The shape.** From Ch 10, Beth and Dane go after the people hunting her. They go to the kid (Ch 10), set a trap together and are in the room when it springs (Ch 11), and go into the kid's last hideout and take him (Ch 13). No two chapters in a row have the same shape.
-- **Dane is good at his job on the page.** He wins the Ch 10 argument on its merits. He reads the trail. He gets to the kid when the kid goes for Beth. He takes the kid's rifle, phone and skiff, and tends Beth's cut. He clears his own boss from the texts. He matches the lawyer's number. He gets a policeman to Ned's son inside the hour. He plans a raid that would have worked, and catches the kid coming out of Beth's window. He takes the last line off the ferry under load. He holds off the big boat at sea.
-- **No more fires and no more rescues from the water.**
-- **Ned is exposed by a confrontation** in Ch 11 (about 63%).
-- **The mystery moves every chapter**, with a new fact or a new question in each.
-- **Act 3's danger changes shape.** Once the kid is caught (Ch 13), a big boat showing one light, sent by whoever supplies the drugs, takes over the threat. Beth beats it at the wheel. **[A20]** The words "no lights" now belong only to the kid's skiff in Ch 01. The big boat is always "the big boat" or "the boat showing one light."
-- **Everything the author asked to keep is kept.**
+| Ch | Title | What happens, in one line | Shape |
+|---|---|---|---|
+| 01 | The Last Truck | Beth sees the drugs, runs from a man in her kitchen, and swings an oar at a marshal. | witness, chased |
+| 02 | First Light | She gives up the last boat out, and Dane jumps onto a runaway ferry for her. | exit refused, stranded |
+| 03 | The Constable's Kitchen | She kisses Dane, and the window is shot in. | kiss, then shots |
+| 04 | The Net Loft | They hide in a cold loft and spend their first night together. | hiding, first night |
+| 05 | Good Till Next August | They find where the kid lives, and he walks up to Beth's truck window. | the hunter's den |
+| 06 | Cold Water | They leave supper on the stove, hide outside to see who comes, and chase him into the sea. | stakeout gone wrong |
+| 07 | Nobody's Looking for Us | The "dead" pair hunt the kid to his boat, and Beth says who sold her. | hunting the hunter |
+| 08 | Somebody's Boy | They bait Ned with a hurt boy, and he comes. | trap for a friend |
+| 09 | The Ice Room | Beth lies on ice as a corpse while Mercer looks her over. | playing dead |
+| 10 | Her Father's Kitchen | Beth gives up being dead to save Russ, and Mercer walks off with Tess. | standoff at home |
+| 11 | What He Packed | Beth lies to the lawyer, Ned walks into the sea, and she and Dane break. | false deal, break-up |
+| 12 | The Wheel | Alone at the wheel in the storm, with the man she left bandaging her hands. | storm and apology |
+| 13 | Supper for Two | He cooks, she says it, and they leave in the dark with Ned beside her. | supper, then leaving |
+| 14 | Inside the Ledges | Mercer chases them onto her father's line, and Ned is left alone at the wheel. | sea chase |
+| 15 | In the Room | The lawyer makes his nine o'clock call, and the phone rings beside him. Then Ned asks to go in. | testify, lawyer falls |
+| 16 | Full Price | Thanksgiving at Beth's table. | home for good |
 
-## Corrections to Ch 01–09 from the page and the continuity log [CL] (short)
-
-- **Ch 02:** Russ's line is "a skiff left Pruett at half past ten with a thin man with a bad leg." The two stuck trucks boarded after Thursday's last crossing for Friday's first run. Dane nailed a board across Beth's back door. The chapter ends on Russ's "Where are you sleeping tonight?" and Dane's "Not there."
-- **Ch 03:** Beth wanted her old ferry bunk, and Dane refused. The Dyer call, relayed by Tess on the radio, was "the Dyers' nephew," out in his own boat, with a tree through the roof and his leg pinned. Beth said the nephew lives in Augusta. Dane said the call could be to get Russ off the porch, and Russ went anyway. Dane's cut is on his left forearm. He didn't fire. There's a dragging-heel print under the window.
-- **Ch 04:** the title is "The Net Loft." They hid under the yacht club boathouse. The loft has a kerosene heater. Russ found them at dawn ("Late."). The Dyer house is on the point across the harbor, an hour round by road. The chapter ends on "Then there's two of them."
-- **Ch 05:** Tess quoted the caller: send Russ, because he "could see his light from there." Tess's cell buzzed while Russ, outside, lowered his phone, and she said "Not now." Russ answered "Nobody. Who'd I tell?" The photo is Tess's copy off her board, gone since the first week of September. The boss asked for the records "in two" days. The chapter ends on "In September I hadn't seen anything."
-- **Ch 06:** the bet is planted ("Dollar says he's at the front door." / "I don't bet on what I can see. Pantry."). There's a watching post by the big spruce. The chapter has "And the fourth one is my boss."
-- **Ch 07:** Dane opened his hand on purpose so the wave wouldn't take her. His gun went in with him and he dried it by feel. "If anybody comes for you now, somebody had to tell them you're alive." Monday is eight days off.
-- **Ch 08:** **Beth** slipped on the walkway, and Dane caught her by the coat. The boat is "the Marine Patrol boat, the state police on the water." Dane offered to run it off his own phone, and Beth won on the merits. Dane set terms she accepted. Russ said he wouldn't leave the harbor road. Only the boss knew the lighthouse. The chapter ends on "And me," his boss said.
-- **Ch 09:** it opens on Ned's lantern at half past two, with a boat hook. Dane's one shot **hit**: blood the size of a hand and a drag line going east. The kid put a shot through the Marine Patrol boat ("We're taking water!"). Beth says "So it's one of your three, or it's one of mine." The wind was down by one. Dane sent Ned home because "the only man on this island I could hand you to is on my list." The chapter ends on "Which one?" Beth said.
-
----
-
-## The book in one line
-
-A ferry deckhand sees fentanyl spill out of a lobster crate, and the U.S. Marshal who falls for her on the first night has ten days to keep her alive on a storm-locked island where someone she loves keeps telling the killer where she is, until she and the marshal turn around and go after them.
-
-## What this outline promises the author
-
-| Brief item | How it is met |
-|---|---|
-| 1. Romance first | Every chapter moves Beth and Dane on the page, including the rupture chapters. |
-| 2. Dual POV | Ch 01 alternates by scene. From Ch 02, Beth has the even chapters and Dane the odd. Ch 17 alternates by scene. Every chapter and every switch names the viewpoint character in its first sentence, and the opening lines vary their shape. |
-| 3. Exciting Ch 01 | Written and approved. |
-| 4. Danger acts | Something physical and bad happens on the page in 01, 02, 03, 04, 06, 07, 08, 09, 10, 12, 13, 14 and 16. In Ch 11 there's a false alarm in the kid's own cove, then the wait, then an arrest. Ch 15 ends on the big boat. Ch 05 and Ch 17 carry tension. **[A6]** Ch 12 now has a shot fired on the page. |
-| 5. Plain language | Jargon budget below. |
-| 6. The mystery is about people | Beth and the reader suspect her people together from Ch 06. They learn about Ned's money in Ch 09 s1 (~49%). The texts narrow it to her three in Ch 10 s5 (~58%). Ned is exposed to her face in Ch 11 s3 (~63%). Six named characters. |
-| 7. Heat | Heat #3 in Ch 10 (~56–58%), #4 in Ch 17 (~93–95%). |
-| 8. One-talk test, no misunderstandings | See the one-talk sentences. |
-| 9. Tropes | See the trope table. |
-| 10. The story moves | Every scene has a one-line **Event**. Every back-half chapter has **Shape** and **New fact** lines. |
-| 11. Dane is good at his job | Shown per chapter under **Dane on the job**. **[A15]** He reads the trail in silence in Ch 10 and says two lines to the kid in Ch 13, so his talking-through-danger is saved for Ch 16, where it pays. |
-
-### Genre-map overrides
-- 18 short chapters (rebuild brief item 11).
-- First intimate scene at ~21–24% (brief item 7).
+Sixteen labels, all different.
 
 ---
 
-## Cast (six names the reader keeps straight)
+## Lengths and positions
 
-| Name | Who, in one plain line | Role |
+| Ch | POV | Words | Runs to | Register | Status |
+|---|---|---|---|---|---|
+| 01 | Beth, then Dane | 2,510 | 7% | tense, then warm | untouched |
+| 02 | Beth | 2,150 | 12% | hungry, then violent | kept, small changes |
+| 03 | Dane | 2,400 | 18% | warm, then violent | kept, small changes |
+| 04 | Beth | 2,600 | 25% | dark, then warm | kept, small changes |
+| 05 | Dane | 2,250 | 31% | comic, then tense | rebuilt |
+| 06 | Beth, then Dane | 2,700 | 38% | playful, violent, tender | rebuilt |
+| 07 | Beth | 2,450 | 45% | bright, then grim | rebuilt |
+| 08 | Dane | 2,200 | 50% | quiet, dark | rebuilt from old 11 |
+| 09 | Beth | 2,650 | 57% | eerie, then warm | new |
+| 10 | Dane | 2,700 | 64% | violent, loud | rebuilt from old 13 |
+| 11 | Beth | 2,200 | 70% | warm, then cold | new |
+| 12 | Beth | 2,000 | 75% | fierce | rebuilt from old 14 |
+| 13 | Dane | 1,900 | 80% | funny, tender, then cold | new |
+| 14 | Beth | 2,650 | 87% | violent | kept, one new scene |
+| 15 | Beth, then Dane | 2,750 | 94% | sharp, sad, then sunny | rebuilt in part |
+| 16 | Beth | 2,200 | 100% | warm, comic | kept, small changes |
+
+**Total: 38,310.** The writer runs about 10 percent either way, so hold Ch 06, 09, 10 and 14 to their numbers. The lines added in this pass fit inside the targets.
+
+| Genre-map beat | Wanted | Lands |
 |---|---|---|
-| **Beth Calloway** (33) | Deckhand on the island ferry for eleven years. Dry, bossy, good with her hands. Closes up a few summer houses every October for extra money. Wants the captain's job in June. | Heroine, witness, POV |
-| **Dane Reyes** (38) | Deputy U.S. Marshal from Lowell, on loan to Portland. Talks when he's scared. Worked two summers on a lobster boat at fifteen and sixteen. Wants a boat nobody can call him off. | Hero, protector, POV |
-| **Ned Haskell** (64) | Ferry captain for thirty years. Beth's late father's best friend. "Bethie." Can't swim. | The traitor |
-| **Tess Marr** (46) | The island store; the emergency director (the fire truck, the island radio). | Suspect; Book 2 heroine |
-| **Russ Whitcomb** (44) | Constable and lobsterman. Secretly with Tess. He had the kid on the back of Cole's boat beside him for two summers and thinks he can still talk to him. | Suspect; Book 2 hero |
-| **Cole Varney** (50s) | The lobster dealer, in jail on her word. | The case |
-
-**Unnamed on purpose** (one marker each):
-- **The kid in the hoodie**: split lip, **drags his left heel**. Hit at the beach (Ch 09). Loses his rifle, phone and skiff (Ch 10). Fires on the east road (Ch 12). Caught coming out of Beth's window (Ch 13). Names names on the ferry (Ch 16).
-- **Dane's boss**, a voice on speaker. On the page in full twice in the back half: Ch 12 s3 and Ch 14 s3 **[A8]**.
-- **Cole's lawyer**, the man in the good coat. The second number on the kid's phone (Ch 10). He texts Ned's phone (Ch 12), is named by the kid (Ch 16), and is arrested at the courthouse door (Ch 17).
-- **The big boat**, the boat showing one light: a big fishing boat, never named. Seen off the point in Ch 14, it follows them out in Ch 15, comes for the ferry in Ch 16, and gets away. Book 2 **[A20]**.
-- **The prosecutor**, **Ned's son**, the **Marine Patrol officers**, the **deputies**: as in the bible.
-
-**Places, plain:** the **east cove** (the one cove on the east side where a skiff can sit) and **the Pruett dentist's summer house** above it, which Beth closes up every October and has the key to **[A5]**; **Beth's house** (the kitchen window, the board across the back door, the chimney, her father's pencil map of the harbor rocks on the pantry door, the fish shack below); the **east road**; the **town office**; the **ferry**; **the ledges off the point**.
+| Spark | first 5% | Ch 01 |
+| Point of no return | by 20% | Ch 02 |
+| First kiss | by 35% | Ch 03, about 15% |
+| First love scene | brief overrides: before the midpoint | Ch 04, about 23% |
+| Midpoint reversal | 45 to 55% | Ch 08, Ned caught at about 49% |
+| Rupture | 65 to 78% | Ch 11, about 69% |
+| Repair | 75 to 88% | Ch 12 s2 to Ch 13 s1, about 73 to 78% |
+| Ordinary scene | before the declaration | Ch 13 s1 |
+| Declaration | 88 to 95% | Ch 15, the bench, about 91%. Beth's "I love you" comes earlier, in Ch 13 |
+| HEA | last 5% | Ch 16 |
 
 ---
 
-## The case and the clock
+## The people
 
-Unchanged from the bible's CASE FACTS for Ch 01–09. Back-half changes:
-
-- **Ned's phone [A11].** It's the cheap phone Cole gave him two years ago for the night runs, the only number Cole ever called him on. It's kept in the captain's cabin and carried on him since the storm. Every leak went out on it.
-- **The kid's phone [A10].** It has two threads. One is the leak's: three texts, plus a fourth at two a.m. Tuesday night. The other is a second number that has called four times since the beach and never texted. That's who the kid was trying to call at the skiff, and nobody answered. On Wednesday the same number texts Ned's phone, and Dane matches them. It's the lawyer's.
-- **Phones only on to text [A13].** The leak's phone, like the kid's, is switched on only to send or to wait for an answer. Ringing it at a door gets nothing.
-- **Who warned Cole** is answered in Ch 11 (to Beth's face) and Ch 12 s1 (the warning call).
-- **The lawyer walks until Monday [A14].** A text from a phone in nobody's name, plus the word of a man in cuffs who ran drugs for two years, isn't enough to arrest a lawyer (the boss, Ch 14 s3). The kid's sworn statement after Ch 16 is the second witness that is enough. That's why the arrest is Monday, at the door. *(For the domain checker.)*
-- **After she testifies.** New Bedford plus the lawyer's reach make the case for the program (Ch 12 s3). **[A23]** A trial is still ahead in the spring, and she'll testify again (Ch 17 s2). "After Monday nobody needs me dead" (Ch 09) was wrong, and the book says so.
-- **The supplier.** "It comes in from offshore. A boat. I never saw it." (Ned, Ch 12 s1). The kid confirms it in Ch 13, it's seen in Ch 14, it follows them out in Ch 15, and it comes for them in Ch 16.
-- **The clock** is unchanged: the grand jury Monday the 23rd at ten, the hearing at two.
-
-## Calendar
-
-| Day | Date (2026) | Chapters |
-|---|---|---|
-| 0 | Thu Nov 12, night | 01 |
-| 1 | Fri Nov 13 | 02, 03, 04 |
-| 2 | Sat Nov 14 | 04 (dawn), 05 |
-| 3 | Sun Nov 15 | 06, 07 |
-| 4 | Mon Nov 16 | 08 |
-| 5 | Tue Nov 17 | 09 (half past two to dusk); 10 (dusk: the trail, the cove; night: the dentist's house, heat #3, the phone; about two a.m. the fourth text) |
-| 6 | Wed Nov 18 | 11 (half past two to about four a.m.); 12 (first light: the walk in and the shot on the east road; morning: Tess's door, the lawyer's text, the son; late morning: the rupture; dusk: smoke from Beth's chimney) |
-| 7 | Thu Nov 19 | 13 (first light: Beth's house). Day, off page: Beth starts on the steering |
-| 8 | Fri Nov 20 | 14 s1–s2 (night, the storm at its peak) |
-| 9 | Sat Nov 21 | 14 s3 (dawn: the big boat; the boss on speaker; on the record). Night aboard at the pier, off page |
-| 10 | Sun Nov 22 | 15 (afternoon: ham, condition; eight to ten p.m. the search and loading; ten, cast off); 16 (from about eleven) |
-| — | Mon Nov 23 | 16 (about four a.m., Pruett); 17 |
-| — | Thu Nov 26 | 18 |
-
-**The crossing's length [A17]:** an hour on a normal night. In what's left of the sea the ferry can only crawl, so it's three hours at best the short way (Ch 15 s2). The chase drives Beth the long way, inside the ledges and round the point, and they land at about four. **Where they sleep:** Tue, the dentist's house above the east cove; Wed and Thu, the town office; Fri, aboard, at the wheel all night; Sat, aboard at the pier; Sun, at sea. Eight places in ten nights.
+- **The kid.** About nineteen. Thin face, split lip, drags his left foot. He can shoot at a shape, and he can't shoot at a face. Nobody on Cutter knows his name until Ch 16. He doesn't know who sends the texts.
+- **Ned Haskell.** Beth's captain. Kind to whoever is in front of him. He sells the ones he can't see. When he is hiding something, he tells you the weather. For thirty years he has done the island's stitching and bandaging.
+- **Hal Mercer.** Skipper of the big boat that brings the drugs in. Big, slow, sixties, gray beard, gold tooth, a stiff new orange float coat. He calls Beth "Captain."
+- **Martin Sloan.** Cole's lawyer, the man in the good coat Dane has pictured since Ch 03. On the phone he gives no names, his own or anyone's. He asks how the weather is. He says only kind things. He rings on the stroke of the hour.
+- **Danny.** Ned's son, late twenties. He uses. Heard in Ch 09 and 14, seen in Ch 15.
+- **Cole Varney.** In jail on Beth's word. Seen once more, in Ch 15.
+- **Walt**, who runs the co-op and can't stand blood. **Joan**, who runs the ferry office. Both are in the store in Ch 05, both help, and both know the hour.
 
 ---
 
-## Positions
+## Who knows what, day by day
 
-| Ch | Title | POV | Words | Runs to | Shape | Danger on the page | Heat |
-|---|---|---|---|---|---|---|---|
-| 01 | The Last Truck | Beth, then Dane | 2,510 written | 7% | attack at night | break-in, chase | — |
-| 02 | First Light | Beth | 2,215 written | 13% | storm, the boat | the ferry breaks loose | — |
-| 03 | The Constable's Kitchen | Dane | ~2,150 written* | ~19% | kiss, then shots | shots through the window | **first kiss** |
-| 04 | The Net Loft [CL] | Beth | 2,481 written | 26% | escape, heat | shots as they run | **#1** (3) |
-| 05 | Good Till Next August | Dane | 1,833 written | 31% | comedy, search | (the camp, warm and empty) | — |
-| 06 | Who Knew | Beth | 1,850 written | 36% | fire, chase | the summer house burns | — |
-| 07 | Cold Water | Dane | 2,352 written | 42% | the sea, heat | the sea takes Dane | **#2** (4) |
-| 08 | The Tower | Beth | 1,963 written | 48% | love, a fight | Beth slips on the walkway [CL] | — |
-| 09 | The North Beach | Dane | ~2,070 written* | 53% | goodbye, ambush | officer shot; the kid hit | — |
-| 10 | The Blood Trail | Beth | 2,300 | 59% | **the hunt** | the fight at the cove; Beth cut, Dane hit | **#3** (4) |
-| 11 | Somebody's Boy | Dane | 1,800 | 64% | **the trap and the face-down** | a sound at the wrecked skiff; the wait; the arrest | — |
-| 12 | She'll Go | Beth | 1,900 | 69% | **the reckoning**: a shot on the walk, a rescue by phone, the rupture | the kid fires on the east road | — |
-| 13 | Her Father's Kitchen | Dane | 1,900 | 75% | **the raid** | a shot through the door; Russ hit | — |
-| 14 | The Wheel | Beth | 1,700 | 79% | **against the storm**, no villain | the steering jams toward the rocks; her palms torn | — |
-| 15 | Eleven Pounds | Dane | 1,700 | 84% | **supper, then departure** | (the big boat, last line) | — |
-| 16 | Inside the Ledges | Beth | 2,200 | 90% | **the chase at sea** | shots at the wheel; Dane hit | — |
-| 17 | In the Room | Beth, then Dane | 2,000 | 95% | **the courthouse** | the lawyer at the door | **#4** (4) |
-| 18 | The Right Boots | Beth | 1,700 | 100% | **the holiday table** | — | — |
+| Day | Sloan | Mercer | The kid | Ned | The police and Dane's office | The island |
+|---|---|---|---|---|---|---|
+| **Thu 12** | Cole rings him after Ned's warning. Beth saw. | At sea. | Told by Cole at Pruett: she's home, up, in her kitchen. | Rings Cole from Pruett: she'll call, and where she'll sit. | Beth's call at midnight. Dane is sent. | Ned, Tess and Russ know she saw it. |
+| **Fri 13** | Rings Ned and names the street Danny sleeps on. | At sea. | Shoots at Russ's house on Ned's text. | Texts Russ's house. Makes the Dyer call. | The truck was clean. Beth is the whole case. | Everybody knows she's the witness. |
+| **Sat 14** | Moves Danny to a motel. Danny thinks it's a favor. | At sea. | Leaves his den. Gets the north-side house by text. | Drives Beth and Dane there. Texts it that night. | Dane texts the house to his boss. | Tess, Russ and Ned know the house. |
+| **Sun 15** | Told "both in the water." Wants proof. | Called in ahead of the second storm. | Sees them go under. | Told they're dead. Asks, "was it quick." | Hears from Russ: house burned, two missing. | Believes they drowned: a burned house, tracks to the sea, none back. |
+| **Mon 16** | No body. Tells Ned, in soft words, to deal with the kid. | Tucks in behind the point. Won't take the kid. | Learns at dusk they're alive. Hurt, no phone, no boat. | Sure she's dead until about half past three that night. | Knows they're alive from ten. Gets Sloan's name that night. | Russ finds her glove. |
+| **Tue 17** | Told at six that her body was found wedged in the rocks. Believes it when Mercer sends the photo. | Sees the body at noon. | Hides in Beth's cold house. | Prisoner. Lies to Sloan. Tells Mercer where the kid would hide. | Danny's room is empty. The phone company says Sloan's phone was on for two minutes, downtown, and rang a second phone. Two people start following him. | Tess tells the store the body came in. Tess and Russ know the truth. |
+| **Wed 18** | Mercer rings at half past eight: she's alive, and the marshal has Ned. Gives Danny's minder a new phone. | Sees her alive. Breaks Tess's hand. His man is shot. | Caught. Shouts it all. Picks out Sloan's face. | Admits the night runs and the money. Lets the strap off Russ's leg at half past eight. | Could arrest Sloan. The prosecutor waits for Danny. Tuesday's second phone was in a car on Route 1, and it's been off since. Six people go desk to desk there, out of uniform. | Knows everything the kid shouted. Turns out with shotguns. |
+| **Thu 19** | Beth says she'll stay home. He believes it that evening, from Mercer. | Hears from Ned, alone: the wheel is past mending, she's staying, leave her be, and there'll be a sign if that changes. Takes a shot at her anyway. | On the ferry. Seen by a judge over Dane's phone. | The same judge, and a lawyer in Portland. Saves Russ's leg. Walks out to Mercer. Tells nobody about the sign. | Have watched Sloan make two of his calls. Still going desk to desk. | Guards the pier and the road. Walt makes a new steering rod for Beth. Nobody outside hears of it. |
+| **Fri 20** | Nothing new. | His men cut the ferry's ropes at dusk. Then he runs from the weather, and his light is gone all night. | Tells Dane about New Bedford. | On the ferry. Explains the knife. | Hears about New Bedford. Dane goes on the record. | Tess lights the rocks. |
+| **Sat 21** | Told "blowing" at noon. Content. | Back at dawn. Sees the ferry drift in, hit the pier, and a bent steering rod thrown down on its deck. Sure the wheel is past mending. | On the ferry. | Gives the "staying" sign. | Moves the New Bedford woman. The Coast Guard agrees to Sunday at ten, one boat, four men. | On porches with shotguns. |
+| **Sun 22** | Told "blowing till Tuesday" at noon. Told by Mercer at half past nine that she's going. Hears Ned at about half past twelve: ferry on the rocks, marshal shot, she'll miss Monday. | Told by radio from Cutter at twenty past nine: she's going, and the wheel was mended days ago. Sends a false distress call and goes after her. | On the wheelhouse step. | Tells Beth about the sign. Alone with the ringing phone. | Gets "boots and fudge" from Dane. Has Danny eleven minutes later. | The pier guards and the grieving father are sent home at dusk. Tess, Russ, Walt and Joan hear the hour at nine. One of them has known things Mercer wanted all week, and has kept quiet till now. |
+| **Mon 23** | Has heard nothing since half past twelve. Mercer doesn't answer. Comes to court because staying away would look like running. | Wrecked. Taken off at first light. | Sworn statement at dawn. | In custody. Knows Danny is safe. | Has Danny, the minder and the minder's phone. A judge signs Sloan's warrant at seven. Wants him holding his own phone. | Hears she landed. |
 
-*\*The log gives Ch 01–09 as 19,427 words in all; the Ch 03 and Ch 09 split is estimated.*
+### Every lie, why it's believed, and when it stops working
 
-**Back half about 17,200; book about 36,600.** The writer runs ±10% either way.
-
-| Genre-map beat | Required | Lands |
-|---|---|---|
-| Relationship point of no return | ≥ 60% | Ch 14 s3 (~78–79%) |
-| Rupture | 65–78% | Ch 12 s3 (~67–69%) |
-| Repair, four beats in order | 75–88% | Accountability and verification: Ch 14 s3. Condition and the ordinary scene: Ch 15 s1 (~80–82%) |
-| Declaration | 88–95% | Ch 17 s2 (~92–93%) |
-| HEA | last 5% | Ch 18 |
-| Ned exposed | ~60–65% | Ch 11 s3 (~62–64%) |
-| Heat #3 | around Ch 10 | Ch 10 s4 (~56–58%) |
-
----
-
-## Jargon budget
-
-Unchanged (bible, PLAIN LANGUAGE). Watch points: **Ch 14** and **Ch 16**. Use plain verbs: "took it off the pier," "held its nose into the wind," "the rocks just under the water," "the narrow way between them," "it hit and stopped." **Every boat is "it."** No anchor terms, compass points or engine terms. In Ch 16 Dane's radio talk tells the listener where the big boat is.
+| Lie | Told to | Why they believe it | Stops working |
+|---|---|---|---|
+| "Both drowned" (the kid's honest mistake) | Ned, Sloan, the island | The kid saw it. Tracks end at the sea. | Kid: Monday dusk. Ned: Monday night. The rest: Wednesday. |
+| The hurt-boy text | Ned | The kid's phone and spelling. | When she sits up |
+| "She was wedged in the rocks. She's in the ice room." | Mercer, Sloan | Mercer sees her, photographs her, and sees neighbors crying at the door. | Wednesday, first light |
+| "I'll stay home" | Sloan | He doesn't, from her. He does once Ned says it to Mercer alone. | Sunday, twenty past nine |
+| "The wheel's past mending" | Mercer | Ned says it with no marshal near. He cut the ferry loose himself on Friday. At dawn he sees it drift in and hit, and the bent rod on deck. | Sunday, twenty past nine. From then he knows it's patched. |
+| "Blowing till Tuesday" (the sign) | Sloan | He thinks the marshal doesn't know there is a sign. | Sunday, twenty past nine |
+| "Nothing moves till Tuesday" | The men on the pier | They saw her land it. | Monday morning |
+| "The steering's gone" | Mercer | A patched rod breaks. She lets the ferry fall off toward the rocks. | When he hits |
+| "We're stuck on the rocks. She'll miss Monday." | Sloan | Most of it is true: the marshal is shot, she's up top with him, Mercer has gone quiet. Ned is whispering. | When he sees her, just before nine |
 
 ---
 
 ## Chapters
 
-### 01–09 (written)
+### 01 · The Last Truck · kept, untouched
 
-The Ch 01–09 entries are unchanged from `outline-v4-backhalf-r0.md`, with the [CL] corrections listed above. They're summarized here so the plants are in one place.
+Now on the page: the silent truck. The kid in the back, stacking crates with his head down. Cole in the cab. The kid pushes the bricks back in with his bare hands. Ned: "Go home when we dock. Lock your door. Then you do what's right, from your own kitchen." The midnight call. The break-in. The oar. Dane, in boots he bought "at a place on Route 1 that also sold fudge." "Ask me again in ten days."
 
-- **01 · The Last Truck** (Beth, then Dane, 2,510). Fentanyl in the crate; Cole at the wheel; "Then you didn't see it. Not tonight." The plate photo; the midnight call; the break-in a little before three; out the kitchen window in her socks to the shack; the oar; Dane; the kid's skiff with no lights; "Ask me again in ten days."
-- **02 · First Light** (Beth, 2,215). She refuses the police boat and Dane stays. The skiff left Pruett at half past ten. The ferry breaks loose; Ned pulls her clear; the float is smashed; the steering is gone; the lobster boats go up on the rocks. Dane's board across her back door. "Not there."
-- **03 · The Constable's Kitchen** (Dane). The first kiss and "I voted." The Dyer call; the window shot in; "I know a place."
-- **04 · The Net Loft** (Beth, 2,481). The boathouse; the loft; heat #1 ("It's a very disappointing kit"); Russ at dawn, "Late."; "Then there's two of them."
-- **05 · Good Till Next August** (Dane, 1,833). The condoms; "could see his light from there"; Tess's hang-up; Russ's "Nobody"; the camp; the September photo.
-- **06 · Who Knew** (Beth, 1,850). The fire; the bet planted; "Somebody told him." / "I know."; "And the fourth one is my boss."
-- **07 · Cold Water** (Dane, 2,352). The wave; he opens his hand; the keeper's house; heat #2; "…lose you, aren't I?"
-- **08 · The Tower** (Beth, 1,963). "I'm in love with you." / "Ask me in five days." The ham. Beth slips and Dane catches her. The calls. "And me."
-- **09 · The North Beach** (Dane). The job is hers in June. Ned's confession. The ambush; the Marine Patrol boat holed; Dane's shot hits; "Which one?" Beth said.
+**Used later:** "your own kitchen" (Ch 07). The boots and the fudge (Ch 06, 13, 14).
 
 ---
 
-### 10 · The Blood Trail · Beth · 2,300 · Heat #3
-**Shape:** The hunt. They go to him for the first time.
-**Purpose:** Offense begins. Dane wins an argument on its merits and is good at his job where she can see it. They take the kid's rifle, phone and boat. This time she's the one hurt, and he tends her. The texts clear his boss and leave her three.
-**Opens with:** "'Not Ned,' Beth Calloway said, and heard how it sounded out loud."
+### 02 · First Light · kept · Beth · 2,150
 
-- **s1 (350), the split rock, Tuesday dusk, the second storm coming in black from the south.** **Event:** Dane decides they go after the kid tonight, and she agrees. **[A19]** The Ned exchange is four lines and no more. Beth: "Not Ned." Dane: "He knew the hour. So did two other people you love." Beth: "He stood in the sea for me." Dane: "I know. Every night so far the kid's picked the place. Not tonight." Then the hunt argument, whole. His case: the kid is hit and bleeding, the snow holds his trail until the storm covers it, and tonight is the one night he's weaker than they are. Her case: nearly dark, a storm, a gun. He answers each point: he goes first, and if the trail heads for houses, they stop. She leads along the shore, because it's her shore. "Fine." It's her choice too.
-- **s2 (700), the trail and the east cove, last light.** **Event:** Dane reads the trail without a word, they catch the kid at his skiff, the kid goes for Beth, and Dane gets there first. **[A15]** Dane reads the trail in silence and shows her with his hand: a stop, a fall, a turn downhill away from the houses. Beth says it out loud: "He's going to his boat. There's one cove on this side a skiff can sit in." At the cove the kid is dragging his skiff down the stones one-armed, his long gun on his back. His phone is lit in his hand: he has turned it on to call a number that doesn't answer. Dane comes down the rocks with one order: "Put it down." The kid drops the phone and swings the rifle round, and Dane is on him. The rifle goes onto the stones. The kid tears loose and goes up the rocks at Beth with a pistol out. She goes down hard on the stones, and her knee is laid open **[A5a]**. Dane catches the kid by the back of the hood a step short of her and drags him down. The kid hits Dane across the head with the pistol and gets into the spruce, going east and inland. Dane goes to Beth, not after him. Dane's second swear of the book is here (bible flag).
+**What leads: the couple, and a choice with a price.** She wakes wanting him. Her thumb on his bruise, and "She wanted them on her." One foot on the last boat, and then off it. He never once looks at the boat. The rope goes like a shot, Ned hauls her up by the collar, and Dane jumps onto a ferry swinging loose. "I'm right here, Beth. I'll keep talking till you tell me to stop." Being stuck is what it costs them, in the last half page.
 
-  Then the skiff **[A2]**. Beth looks at the sky to the south: "He'd have been swamped at the ledges. An hour across is the ferry. In that, it's three, and the storm's here in one." / "He was going to try." / "He's got nothing to lose." Dane puts a rock through the bottom of the skiff. "Now there's one way off this island." / "And it's my boat." Both are right.
-- **s3 (200), the dentist's house above the cove.** **Event:** they get inside, and she starts it at the door. **[A1]** Why this house: the storm hits as they climb, and the shore path back to the village is two hours in the dark, along rocks the kid could shoot down onto. The kid's blood went east and inland, away from the cove. Dane: "He won't come back to a boat with a hole in it, toward a man who's got his rifle." **[A5b]** Beth has the key on her own ring; she closed this house up for the summer people in October. **[A5c]** At the door, before the stove is lit, out of the fear at the cove, she kisses him. He says "Door first." He wedges the one door and stands the rifle by the bed. Then he sees the blood through her torn knee and sits her down. He cleans and closes the cut with the trauma kit, quick and sure, and she watches him be good at it **[A5a]**. That's what she'd been waiting for. No gloves-off beat here; it pays in Ch 13 **[A5]**.
-- **s4 (800+), the same room.** **Event:** heat #3 (level 4, slow and tender, Beth's POV), out of the fear: the pistol came up at her, and then came down across his head. **[A1]** He won't lie with his back to the door. She turns him so he can see it, and that becomes theirs. Their bodies are specific: her knee, his scalp, the cold room, the stove starting to tick. He starts to tell her again that he loves her. "Don't say it yet." He doesn't. **No parent, no father, no Ned, nothing of her father's in the scene or the lines leading into it.** Consent and protection plain.
-- **s5 (250), later, the phone.** **Event:** they read the kid's phone, and it clears his side; then the fourth text comes. Ned and her people come into the book again only now, after the love scene. **[A19]** The texts are on the page and the deduction is two sentences. Three texts from one number, no names: *constables. ill get him off the porch.* / *north side house. russ has the key.* / *north beach 3.* Dane: "My boss knew the lighthouse on Monday. This never sent it." Beth knows all three of her people's numbers by heart, and it's none of them. Everything after that is Beth's face. Under it **[A10]**, a second number has called four times since the beach and never texted. Dane turned off the phone's lock in the first minute at the cove. He texts his boss in front of her. Her answer, reported in one line **[A8, A12]**: "Keep it on. Don't answer it without me." **[A23]** At two the fourth text from the leak's number comes in: *where r u. answer me.* Beth, awake: "Answer him."
+**Three people were told:** Ned. Tess said sleep on it, and Cole holds the loan on Tess's store. Russ said leave it till morning. Dane: "So that's three."
 
-**Romance beat:** An argument he wins and she agrees to; his body between her and a gun; she starts it; he tends her.
-**Danger beat:** The cove: the pistol, her knee, his head.
-**Dane on the job:** wins the argument; reads the trail in silence; takes the rifle; gets to the kid first; doesn't chase; picks a safe house and secures it; tends her; clears his office from evidence; reports.
-**New fact:** the leak's texts never sent the lighthouse, so it isn't the boss; it's one of her three. A second number is calling the kid.
-**What changes:** The kid has a pistol and nothing else. The only boat off is hers. They hold the leak's line.
-**End question:** *Answer him how, and who's on the other end?*
-**Say it twice:** one of her three; the kid's phone; one way off. (Restated in Ch 11 s1.)
-**Laugh:** Beth, as he works on her knee: "You're good at this." / "I've been good at this the whole time. You've only seen the bad days."
-
-### 11 · Somebody's Boy · Dane · 1,800
-**Shape:** The trap and the face-down.
-**Purpose:** They set the trap together, with his boss's go, and are in the room when it springs. Beth faces the traitor down.
-**Opens with:** "The kid wrote the way kids wrote, all small letters and no names, and by half past two in the morning Dane Reyes could write it too."
-**The room looks different [audit note]:** the stove has gone out and the house is black. The only light is the phone, kept face down.
-
-- **s1 (450), half past two.** **Event:** they build the bait together, his boss says go, and he sends it. **[A13]** Dane rang the leak's number at a quarter past two, and it was off. It's only ever on to send or to wait for an answer, so the only way to get it switched on, in someone's pocket, in a room with them, is to give the leak something to answer. Dane has the kid's way of writing from the thread. Beth knows what brings an islander out: "Nobody on this island lets a boy bleed to death in the snow." Dane names the cost to her face: whoever comes will be one of hers, brought by their own kindness. She knows. They argue the room to their faces and settle it: she's at the dead stove under a blanket where a hurt man would lie, he's behind the door, and if it's the kid, she goes out the back when he says go. He names the other risk: it's the kid's cove. **[A12]** He texts his boss the plan and waits. The answer: "Go." The bait: *marshal shot me. bleeding bad. cant walk. east cove the house up the hill. back door open. come alone. bring something for blood.* Four minutes later: *coming.*
-- **s2 (600), the wait in the black.** **Event:** a sound down at the cove freezes them, and then a lantern comes up the hill on a walk they both know. **[A6]** First the false alarm: a knock and a scrape on the stones below. Dane is at the window with his gun, and Beth is not breathing. It comes again, and again, in time with the sea: the holed skiff, lifting and dropping on the tide. They don't laugh. Then, in the dark, for the one time in the book, Beth asks for his talking: "Talk to me." He tells her about the boat he means to buy: the kind, the price, what he'd fix first. In his head, plainly, how much he loves her. Then the lantern on the hill below, slow, a big man favoring one hip. They both see the walk. Beth: "I know whose it is." She gets under the blanket.
-- **s3 (750), the kitchen.** **Event:** Ned comes in to save the boy, finds Beth, and she faces him down. He comes in saying "Son? It's all right, son," with his lantern, the ferry's first-aid box and his good blanket. He kneels at the stove and lays the blanket over the shape. Beth sits up. "Hello, Ned." Dane shuts the door and calls the number from the kid's phone, and Ned's coat buzzes. "Take it out." Dane takes the rope knife off Ned's belt in one move and says nothing else: this is hers, and he notices himself keeping quiet. Beth, plainly, one place at a time: Russ's porch, the north-side house, the beach at three. The Dyer phone, and Ned owns it: "I could see his light from there. I told Tess so. I wanted Russ off that porch, and I didn't want him hurt." "You stood in the water." / "I did that too." Why he came tonight: "He's somebody's boy, Bethie." "Ned, you're under arrest." **[DC]** Ned holds his wrists out to Beth, and Dane cuffs them.
-
-**Romance beat:** "Talk to me"; he keeps quiet for her when it counts.
-**Danger beat:** The false alarm; the wait; who comes, and what they carry; the knife.
-**Dane on the job:** rings the number first; builds the bait; gets the go; runs the room; disarms Ned; makes the arrest.
-**New fact:** Ned is the leak, and he made the Dyer call.
-**End question:** Beth: "Why?"
-**Say it twice:** Ned's phone; the three places; the Dyer call. (Restated in Ch 12 s1.)
-**Laugh:** "If it's the kid, the plan is I shoot him. If it's Tess, the plan is you explain." / "If it's Tess, the plan is run."
-
-### 12 · She'll Go · Beth · 1,900 · Rupture
-**Shape:** The reckoning: a shot on the walk, a rescue by phone, an adult fight.
-**Purpose:** Ned's reasons, given under fire; the kid shows his hand and his direction; Tess and Russ out in the open; Dane beats the lawyer to Ned's son; the rupture.
-**Opens with:** "'They have my boy,' Ned said, and the shot came out of the trees before Beth Calloway could ask him anything else."
-
-- **s1 (700), the east road, first light Wednesday, snow.** **Event:** the kid fires on them from the trees, and Ned answers her from the ditch. **[A6]** One shot, wild and one-armed. Dane gets Beth and Ned down into the ditch and fires back, and the kid breaks off inland toward the village. That's the way he ran, which is why he ends up at her house. Ned's answers come under fear, each landing before the next. **"Why?"** "They have my boy. Cole's lawyer called me the morning after, on the phone Cole gave me for the night runs. It was the only number Cole ever called me on **[A11]**. He told me where my boy sleeps." **"Why was the truck clean?"** "I called Cole from the boat before you'd got your phone out. I told him you'd call. I know you." Beth reacts at true size: her eyes are the whole case because of him. **"Why was my picture on that wall in September?"** "In September Cole asked me who'd have the boat after me. I told him you. I was proud of it." **[A-flag 4]** "It comes in from offshore. A boat. I never saw it." Unasked, the beach: "So I came to stand where he'd have to shoot me first." They get up and walk on. Dane's hand is on her back once.
-- **s2 (550), the harbor road and the town office.** **Event:** Russ comes out of Tess's door at dawn with Tess behind him in his jacket, and then the lawyer texts Ned's phone and Dane beats him inside the hour. "Late." / Russ, cap off and on: "Later than that." / Tess: "Not one word, Calloway." The secret in two lines: Russ told Tess where Beth slept, he went to Tess's after the Dyer house, Tess's phone was him, and he kept the harbor road on Tuesday because every house on it stood empty. Russ takes Ned into the back room in his own cuffs **[DC]**. Ned looks back once. Then Ned's phone buzzes in Dane's pocket: *the kid isnt answering ned. your son is. go finish it.* **[A10]** Dane holds it beside the kid's phone. It's the same number that called the kid four times: the lawyer's. **[A8]** Dane calls Portland police himself, with no speaker. Ned gives his son's address from the back-room floor. The eleven minutes play on Ned's face, and then: alive, taken somewhere safe.
-- **s3 (650), the town office.** **Event:** Dane tells his boss Beth will go into witness protection, Beth refuses, and she ends them. This is boss speaker call one of two. A lawyer who can find a man's son in a morning can find a woman on an island. After Monday, the program: "A new name in a new state. She can't come back here, and she can't tell anyone from here where she is. Not her friends, not this island, and not you." **[DC]** Dane: "She'll go." The fight, face to face, both right. Dane: New Bedford; the pistol at her on Tuesday and the shot from the trees this morning; the man who loved her most sold her for his son, and the next one will sell her for less; he'd rather lose her than bury her. Beth: he has decided her life is worth more than her life, and the program is Cole winning slower. "Then they stop. And so do we." He stays her guard until Monday. **End beat:** on the steps at dusk, smoke is rising from her own chimney.
-
-**Danger beat:** The shot on the east road; the threat to Ned's son, beaten on the page.
-**Dane on the job:** the ditch and the return fire; the number match; the son reached inside the hour.
-**New fact:** the truck, the September photo, "it comes in from offshore," the lawyer's number, Tess and Russ.
-**End question:** *Who's in her father's house?*
-**Say it twice:** Ned's warning call; no way back; the smoke. (Restated in Ch 13 s1.)
-**Laugh:** "Late." / "Later than that." / "Not one word, Calloway."
-**No intimate scene.**
-
-### 13 · Her Father's Kitchen · Dane · 1,900
-**Shape:** The raid.
-**Purpose:** A good plan; Russ makes his own choice and pays for it; Dane takes the kid in the act; Beth's bare hands; the threat changes shape.
-**Opens with:** "Dane Reyes lay in the snow under Beth's kitchen window at first light and watched the kid wash her dishes."
-
-- **s1 (500), Thursday first light.** **Event:** the plan goes in. **[A21]** In Dane's head: the kid lit the stove half an hour before full dark, because he has been bleeding for a day and a night and the cold is winning. That's how Dane knows he's weaker. He knows this house in the dark, so they wait for light. Beth gave Dane the creaking boards and the window, her family's way out of that house (Ch 01). Dane's board has been across the back door since Ch 02. **[A3]** Russ is to bang on the front door from the side, behind the stone of the chimney, never in front of it, and Dane says so twice. Beth is at her father's fish shack below, because Dane asked and she agreed coldly: "Not for you." Through the glass: the kid at her sink, one arm bound, washing a mug, his pistol on the drainboard. In Dane's head, plainly: he wants her, and he has lost her.
-- **s2 (700).** **Event:** Russ steps into the doorway to talk the kid out, takes a bullet through the door, and the kid comes out Beth's window into Dane. **[A3, version b]** Russ bangs from behind the chimney, as told. Then he steps square into the doorway and shouts the kid's name. He had the kid on the back of Cole's boat beside him for two summers, he drove him home from the dock, and he thinks he can talk him out. It's his own choice and it costs him: the kid fires through the door and Russ goes down in the thigh. The kid comes out of the window where Dane is standing. This fight doesn't repeat Ch 10's moves: Dane takes the gun hand first, puts him face down in the snow and cuffs him. **[A15]** Dane says two lines to the kid and no more.
-- **s3 (700), the front step and the kitchen.** **Event:** Beth saves Russ's leg on her front step with her bare hands, and the kid tells them what's coming. She comes up from the shack running and pulls her gloves off. **[A5]** The bare-hands plant pays here. Trauma kit; she packs the wound and ties it. Tess arrives in the fire truck as the ambulance and doesn't speak to Beth. Russ, grey, to Dane: "You said the side." / "I did." Dane watches Beth work: a new name in a strange state would keep her breathing and kill her. He doesn't say it. The kid is cuffed on her kitchen floor. Beth looks at the drainboard: "You put the mugs away wrong." On the pantry door, her father's pencil map of the harbor rocks has one line inside the ledges. Dane asks. "My father's way home. Nobody's taken it since him." It's the first thing she's said to him since Wednesday that isn't business. The kid: "You think I was what's coming? They've got a boat."
-
-**Danger beat:** The shot through the door; Russ down; the fight.
-**Dane on the job:** reads the smoke; a sound plan; takes the kid alive.
-**New fact:** the kid was living in her house; "They've got a boat," the second time it's said, after Ned's.
-**What changes:** Both prisoners are in the town office back room. Tess guards them with Russ's shotgun, and Russ is on the couch.
-**End question:** *What boat?*
-**Laugh:** "You put the mugs away wrong."
-**Father, outside love scenes:** his house, his window, his shack, his map.
-
-### 14 · The Wheel · Beth · 1,700 · Repair: accountability and verification
-**Shape:** Against the storm, no villain. Then the threat is seen and named.
-**Purpose:** Beth's first time at the wheel. Dane's skill, shown as skill and not as a rescue. At dawn the big boat, the no-escort answers, and Dane gives up the decision while keeping his view.
-**Opens with:** "The kid wouldn't say what boat, and by Friday night Beth Calloway had stopped asking, because her own was breaking itself against the pier."
-
-- **s1 (500), the pier, Friday night, the storm at its peak.** **Event:** the wind comes round and grinds the ferry on the bare stone pier, and Beth decides to take it off. There's no float between steel and stone (Ch 02). By morning it's holed, and nobody crosses Sunday. She has had the steering in pieces two days, fixing the nearest broken thing; she finishes it now with Dane holding the light. Dane checks the prisoners' cuffs and Tess's shotgun before they go aboard. He asks what she needs. "Two hands on the ropes that know what they're doing." "I worked the back of my mother's cousin's lobster boat two summers. I'm good at exactly this."
-- **s2 (650), the car deck, the captain's cabin, the harbor, all night.** **Event:** Dane takes the last rope off under load his way, the steering jams toward the rocks, and Beth holds the wheel through it. **[A7]** No snapping rope and no pull-clear. Dane, on the car deck, sees the last rope going bar-tight. He calls it before she does, and at the right moment he cuts it with his knife instead of fighting it. She watches him do it right. Then the different risk, at the wheel: as the ferry swings off, the steering she rebuilt jams hard over, and the boat turns toward the rocks at the harbor's edge. She throws her whole weight on the wheel. It frees, spins back, and tears the skin off both palms. She holds it anyway. It's her choice and her cost: the palms she carries to Ch 17. Dane says nothing; he wraps her hands in his shirt while she steers. All night she holds its nose into the wind inside the harbor. The harbor mouth is white water all the way across. "Dollar says it holds till light." / "I don't bet on—" She stops, because she can't see it. In her head, plainly: she wants him, she's angry, and both are true.
-- **s3 (550), the car deck at dawn, Saturday.** **Event:** they see the big boat, Dane calls it in in front of her, and he gives up the decision without giving up his view. **[A23]** Off the point, visible past the harbor mouth, out of the wind where no boat should be lying in November: a big fishing boat showing one light. "That's not from here." **[A16, A4, A14]** This is boss speaker call two of two, made the minute they see it. Four short lines:
-  - The Coast Guard is on the storm's distress calls and won't come for a boat that hasn't done anything. If it comes at them, that's a distress, and the Coast Guard will come from an hour off.
-  - The Marine Patrol boat on this stretch is the one the kid put a hole in on Tuesday, and after an officer was shot the state won't send the next nearest one out at night into what's left of this sea.
-  - A text from a phone in nobody's name, plus Ned's word, won't arrest a lawyer. The kid's would, and the kid isn't talking.
-  - Cole walks at two Monday if she isn't in the room.
-
-  **[A9]** Then the repair, in his words: "I decided your life for you because I was scared, and I called it my job. I still think you should go. It was never mine to say." On the record: "She doesn't go into the program unless she says so. Write that down." The boss: "Then she's on her own after Monday." "Not all of her." He has put in for the Maine office. Dane makes the boss speak to Beth directly. Beth answers with the risk priced in: "I know what I'm choosing. Say it to me, not to him." It's five days since "Ask me in five days," and he doesn't ask. She notices. "What do you want, Dane?" / "I'll tell you on the other side."
-
-**Romance beat:** The point of no return: two equals, each keeping their view.
-**Danger beat:** The boat on the stone; the jammed wheel toward the rocks; the big boat lying off.
-**Dane on the job:** her crew; the knife at the right moment; checks the prisoners; reports the boat the minute it's seen.
-**New fact:** the big boat is real; nobody is coming to escort them.
-**End question:** *Will she get to the other side?*
-**Say it twice:** the boat showing one light; no escort; the program off. (Restated in Ch 15.)
-**Laugh:** "I'm good at exactly this."
-
-### 15 · Eleven Pounds · Dane · 1,700 · Repair: condition and the ordinary scene
-**Shape:** Supper, then departure.
-**Opens with:** "Dane Reyes was trying to fit an eleven-pound ham into the town-office oven when Beth gave him her condition."
-
-- **s1 (900), the town office kitchen, Sunday afternoon.** **Event:** she sets her condition, takes her first bet and wins it, and says yes in front of Russ and Tess. In one line, the ferry board gave Beth the boat by phone **[DC]**. Her condition: "You ask me. Every time. Even when you're sure. And you never tell anybody I said yes when I didn't." The ham: "The ham is eleven pounds, and there are three of us." / "Four." / "Tess doesn't count. She's not talking." (The two in the back room are never counted.) The bet: a dollar the ham won't fit; she makes it fit. **[A16]** One look out the town-office window, under the comedy: the one light is still out there off the point. "Can I kiss you? I'm asking." Yes. Tess leaves the room. Russ: "Well."
-- **s2 (800), the ferry, eight to ten p.m.** **Event:** the search is already under way, Beth asks for Ned at her shoulder, Dane asks before they go, and past the harbor mouth the one light falls in behind them. **[A16]** The scene opens on the search under way: every space and both trucks. Where everyone is, said once:
-  - Beth at the wheel, with Dane as her second crew ("The certificate says two. You're the other one.") **[DC]**.
-  - Ned in cuffs and a life jacket Dane puts on him.
-  - **[A23]** The kid in cuffs and a life jacket, on a bench in the passenger cabin.
-  - Russ on a stretcher, and Tess with him and the shotgun.
-
-  Nobody is left ashore to guard the prisoners. **[A23]** Beth asks, to Dane's face: if anything happens at the ledges, she wants Ned in the cabin at her shoulder, because he's the only other person aboard who knows them. Dane doesn't like it and says so, then agrees to her face. He cuffs Ned to the rail behind her. **[A17]** One line: in what's left of the sea the ferry can only crawl, three hours at best the short way. Dane brings the kid's rifle. At the cabin door: "There may be a boat out there. I'm asking." "Go." They cast off at ten and slow for the ledges at the harbor mouth. On the far side, behind them: one light and a big engine, keeping pace.
-
-**Danger beat:** The last line.
-**Dane on the job:** the search; the life jackets; agrees to Ned in the cabin on her reason; asks.
-**New fact:** the big boat is following them out.
-**End question:** *What does it want?*
-
-### 16 · Inside the Ledges · Beth · 2,200 · Climax
-**Shape:** The chase at sea.
-**Opens with:** "The boat showing one light came up on them fast, and Beth Calloway knew in the first minute that she couldn't outrun it."
-
-- **s1 (800), the captain's cabin, open water.** **Event:** the big boat comes alongside to take them, and Dane goes up top to keep it off, after he asks. Men on its deck; the first shots break the cabin glass beside her; she can't leave the wheel. "I'm going up top. Say go." The ask costs seconds. "Go." **[A15]** This is the payoff for his talking. On the upper deck with the kid's rifle and the handheld radio, Dane talks to her the whole time: where the big boat is, where he is, what it's doing. She steers by his words. He fires, it falls back, it comes again. One line: out here in the dark, a lost ferry looks like the storm. Beth calls the Coast Guard on the radio in plain words. **[A17]** The chase drives her the long way, toward the point.
-- **s2 (800), the ledges off the point.** **Event:** Beth takes her father's way inside the ledges in the dark, the big boat follows and strikes, and Dane stops talking. Ned, cuffed to the rail at her shoulder: "Alton's way, Bethie. You've seen it on the door." She has never taken it. In her head: her father did everything right and lost anyway, and she does it anyway. She goes by the sound of the sea breaking white on both sides and by Ned at her shoulder. Plain words: "a narrow way between the rocks; you have to know it to the yard." The big boat follows close and blind, hits, and its one light swings away and goes off limping into the dark. On the radio, Dane has stopped talking.
-- **s3 (600), the upper deck, then Pruett at about four.** **Event:** Beth gives Ned the wheel and goes to Dane, the kid names names, and she lands. One line in her head: they're clear of the rocks, Ned is the only other person aboard who can hold it, and **[A23]** everyone he has wronged is aboard. Dane uncuffs one of Ned's hands to the wheel. "I've got it, Bethie. Go." Dane is on the upper deck, a bullet torn along his ribs **[DC]**, awake. "You came down." / "You stopped talking." Below, the kid has watched his own people shoot at the boat he was cuffed in. He talks to Dane: Cole, through the lawyer in the good coat; the big boat; and the September photo. Cole had him take it off Tess's board so he'd know "the girl on the boat," the one who'd have the ferry in June. "I want that written down." Beth takes the wheel back and lands at Pruett. The first thing a deputy takes is Dane's gun. Ned looks back once. The ambulance goes to Maine Medical Center **[DC]**.
-
-**Dane on the job:** holds a faster boat off with a rifle and a radio; takes the hit.
-**New fact:** the kid's statement.
-**End question:** Six hours to the grand jury, and Dane is in an ambulance. *Will she go in alone?*
-**No water rescue:** nobody goes into the sea, and the big boat leaves under its own power. The Coast Guard finds nothing by morning.
-
-### 17 · In the Room · Beth, then Dane · 2,000 · Declaration, heat #4
-**Shape:** The courthouse.
-**Opens with:** "Beth Calloway walked into the federal courthouse in borrowed shoes, with a marshal's blood still under her fingernails."
-
-- **s1 (700), Beth, the door and the grand jury room.** **Event:** Cole's lawyer stops her at the door, two deputies arrest him in front of her **[DC]**, and she says yes in the room. He says quietly that he hears the marshal has been keeping her warm. She answers straight: yes, and she'll say so in there. **[A14]** The deputies arrest him on the kid's sworn word, the second witness. **[A22]** The testimony itself is one sentence: she tells them what she saw that Thursday night in plain words, and the narration moves on. **[A18]** The scene's event: the prosecutor asks whether she's involved with the deputy who protected her, because the defense will raise it at trial and she wants it on the record first *(for the domain checker)*. Beth says yes, and that it doesn't change one thing she saw. It costs her, and she says it.
-- **s2 (500), Dane, the park across the street.** **Event:** the declaration. Eleven stitches; at nine he signed himself out against the doctor's advice; a bench in the park **[DC]**. She asks: "Will you stay? I'm asking. I don't, mostly." **[A23]** That's seven days after "Ask me in five days," two days late, and she asked first. He says what he wants: the Maine office, a worse boat, her. He names the risk plainly: the big boat is still out there, **[A23]** and there's a trial in the spring where she'll say it all again. Keeping her condition, he asks whether she'll let him be the one who watches the door.
-- **s3 (800), Dane, a Portland hotel room.** **Event:** heat #4, chosen with everything known. Their bodies are specific: his stitches and the orders she enforces; her palms, torn by the wheel and taped. She does the work, and he hates lying still. Only the two of them are in it.
-
-**End question:** *Will the island take her back, and take him?*
-
-### 18 · The Right Boots · Beth · 1,700 · HEA
-**Opens with:** "Beth Calloway bailed out Dane Reyes's brand-new old boat on Thanksgiving morning, laughing too hard to do it well."
-
-- **s1 (650), his boat at the mooring.** **Event:** it leaks, she bets it floats till noon, and she loses. It's a 1981 wooden lobster boat, bought by phone the day after Portland **[DC]**. "It'll take up in a week. Till then you bail." The captain's job in June; the Maine transfer; the right boots. A letter from Ned in jail; his son is in treatment.
-- **s2 (1,050), Beth's house, Thanksgiving.** **Event:** Tess and Russ come in together, out in the open, and Tess hands Beth a pie and says "Calloway." What Tess hasn't forgiven yet: the list, the records, and Russ shot on Beth's step. Russ is on a cane. After dinner, at the window, there's one light far offshore. Russ and Tess look at each other. The ham, too big, everyone fed.
-
-**Series hook:** the constable and the store owner, and the big boat that came for the ferry.
+**New plant:** the two radios over the ferry's wheel, one that talks to the Coast Guard and one only the island uses. [D21] The exact edits are in the last section.
 
 ---
 
-## The one-talk sentences
+### 03 · The Constable's Kitchen · kept · Dane · 2,400
 
-- **The hunt (Ch 10):** going is a risk and waiting is a risk. He's right about the odds and she's right about the dark, and she chooses to go.
-- **The skiff (Ch 10):** Beth says why she won't take it; Dane says why he wrecks it; both say what it costs.
-- **The bait (Ch 11):** whoever comes will be someone she loves. The room is settled to their faces, with terms and his boss's go.
-- **The rupture (Ch 12):** the people behind Cole reach into families and burn witnesses' houses. The only protection Dane's job can give her is a new name with no way back to the island or to him, and that's the one life Beth won't live.
-- **The storm night (Ch 14):** taking it off might lose it, and leaving it loses it by morning. It's her call.
-- **The repair (Ch 14 s3):** he keeps his view and gives up the decision. She takes the risk with it named. Neither one gives in.
-- **Ned in the cabin (Ch 15):** he's the only other person who knows the ledges, and he's the man who sold her. She asks, Dane objects to her face, and then agrees.
-- **No misunderstandings anywhere.** Dane reports to his boss in front of her (Ch 10, 11, 12, 14). Every disagreement is argued in the scene where it starts.
+Packing, the pencil line inside the pantry door, Russ's lit kitchen, the three-second kiss, "I voted," the Dyer call, the window. Russ's low phone call on the porch is cut, and nothing in the text leans on his twenty minutes. The exact edits are in the last section.
 
-## Tropes, and the turn each one takes
+---
 
-| Trope | Their way |
+### 04 · The Net Loft · kept · Beth · 2,600
+
+The iced rocks, the dragging step, the loft, "a very disappointing kit," Russ at dawn. His "Late" is cut. The list of shut houses goes in. The exact edits are in the last section.
+
+**Love scene one. Why danger can't reach them:** one open stair, with Dane's gun at the top and a lame man at the bottom. **What is different afterward:** on Friday Dane argued that a jury must never know. On Saturday he stands behind her while she buys condoms in front of the island, and he isn't sorry.
+
+---
+
+### 05 · Good Till Next August · rebuilt · Dane · 2,250
+
+| Field | |
 |---|---|
-| Protector and witness | In the back half he gets to the gun first, tends her, takes the kid, cuts the line at the right moment and holds the big boat off. She saves the ferry and everyone on it. His talk is how she steers in Ch 16. |
-| Forced proximity | From Ch 10 they choose where to go, because they're going after someone. |
-| Arguing into flirting | He wins the hunt argument; she wins the room. |
-| Hero falls first | He says it in Ch 08; she asks him to stay in Ch 17. |
-| The traitor revealed | Caught by his own kindness. |
-| The heroine at the wheel | Her first time is to save the boat (Ch 14); her second is her father's way in the dark (Ch 16). |
-| The bet | Nearly in Ch 14; her first in Ch 15; her first blind one in Ch 18. |
+| Purpose | The kid becomes a person. The one honest telling. |
+| Register | Comic, then tense |
+| Opens with | Beth sets a box of condoms on Tess's counter in front of Walt from the co-op, Joan from the ferry office, and God. |
+| The turn | Three people she loves each give her one thing, and now they know where she'll sleep. |
+| The longing | The counter. Her thigh against his in the truck. His hand at the small of her back. He wants one whole night with her in a bed. |
+| The laugh | "Do I get a receipt, or do I explain this to accounting from memory?" / "You can expense it, Marshal." |
+| What changes | Start: the kid is a footstep. End: he's a scared boy who couldn't pull the trigger. |
+| Chapter promise | Why did anybody want her picture two months before she saw a thing? |
+| Cost | Russ's truck, and Dane's belief that a locked truck keeps her safe |
+| Plants | The photo; Walt and Joan; half the island owes Cole money; the job; the north-side house; the kid and faces; the two phones; the condoms in her coat |
+| Ending type | Reversal |
+
+**s1 (500), the store, Saturday nine a.m. Event:** she buys them. The whole road already knows who she is and whose windows went last night, so she doesn't lower her voice. Tess reads out the date. Tess hugs her hard. The one suspicious beat for Tess and Russ is shared: her phone buzzes, she says "Not now" and turns it face down, and through the window Russ is lowering his. Walt teases, Joan clucks, one line each. One of those lines: everybody in here has owed Cole Varney something. [H5] Russ comes in: a shut house up the east road has a broken window. Dane won't leave Beth in the store. "Somebody in this village sold you on Thursday. I don't know who's buying milk."
+
+**s2 (850), the summer house. Event:** the kid walks up to Beth. Dane and Russ go in. Beth is in the truck, locked, engine on. Inside: a warm stove, washed dishes, socks in a row. Russ: "He washed up. I don't wash up." Her picture is pinned to the wall. Dane looks from her face on the wall to the window. The kid is at her truck door with a pistol against the glass, talking. Dane can't fire, because she's behind him. Beth looks straight at the kid and doesn't look away. Then she throws the truck into reverse and puts it in the ditch. The kid shoots the engine and runs into the trees. Dane runs thirty yards and stops, because every yard is a yard away from her.
+
+Beth, shaking: "He asked me why I didn't get on the police boat. He said, 'Why didn't you just go?' He had it on me the whole time, and he couldn't look at me." She sees the photo. "I look like I'm being arrested." / "You look like you're about to tell somebody to move."
+
+**s3 (900), the store, afternoon. Event:** the job, and then the telling. There's a pale square on Tess's board. Gone since the first week of September. Anybody who ever bought a stamp could have reached it. Ned is at the counter. He looks at the photo in her hand, her at the wheel. "I want your job in June, Ned. I'm asking for it." / "It's yours. I've had the letter written since the day you got your license. I was waiting on you to ask." / "You could have offered." / "You could have asked."
+
+Dane wants nobody told. Beth wants to know how, then. Russ has the only key left to a house with wood in it. Tess has the food. Russ's truck is dead in a ditch, and it's four miles in the snow with a gunman on the road. Ned's truck is at the door. Dane: "Tell each of them a different house." / "One of them is driving us to it." So all three know, because each of them helped. Dane says his price aloud: "Then it's three. If he finds us there, it's one of them, and you'll have to say so." / "Fine."
+
+Ned drives them up and carries in the wood. When he's gone, Dane says, "Somebody wanted your face on a wall in September." / "In September I hadn't seen anything."
+
+**Choices and cost:** Beth asks for the job, and she takes help from the people she loves. Dane goes along. It costs the house, and nearly him.
 
 ---
 
-## Heat map
+### 06 · Cold Water · rebuilt · Beth, then Dane · 2,700
 
-| # | Ch | Position | POV | Level | Grows out of | What makes it its own **[A5]** |
-|---|---|---|---|---|---|---|
-| kiss | 03 | ~14% | Dane | — | Want; the jury argued | — |
-| 1 | 04 | ~21–24% | Beth | 3 | Fear under fire | She tapes his arm; the disappointing kit |
-| 2 | 07 | ~38–41% | Dane | 4 | The sea | She warms him; she asks |
-| 3 | 10 s4 | ~56–58% | Beth | 4, slow | The pistol at the cove | **She starts it at the door; she's the one hurt and he tends her; her key, no breaking in; she turns him to face the door** |
-| 4 | 17 s3 | ~93–95% | Dane | 4 | The declaration | His stitches, her palms; she does the work |
+| Field | |
+|---|---|
+| Purpose | Their first try at hunting him. It goes wrong. Love scene two. |
+| Register | Playful, then violent, then tender |
+| Opens with | Beth puts onions in a pan, turns up the lamp, and walks out of the house. |
+| The turn | Dane opens his hand so the wave won't take her too. |
+| The longing | His bare foot against her stomach under her coat, in the snow. "Off this hill, I kiss you for an hour." / "An hour's not long, Marshal." Then the whole last scene. |
+| The laugh | "Where did you buy these?" / "A place that sells fudge." / "That explains the boots." |
+| What changes | Start: she bets her people won't sell her. End: she has lost the bet, and the kid thinks they drowned. |
+| Chapter promise | If he keeps her alive, does he lose her anyway? |
+| Cost | Her phone, his cuffs, her palms, and her faith in all three |
+| Plants | Boots and fudge; the glove; the kid sure they're dead; "You don't get to decide what I can hold" |
+| Ending type | Question |
 
-Consent and protection are plain on the page in every heat scene. No love scene is interrupted (Ch 10's phone comes in s5, after). **No parent, father, sibling or Ned inside a love scene or the lines leading into one.**
+**s1 (500), Beth, Sunday dusk. Event:** they set a watch on their own front door. Dane says that if one of the three has talked, tonight's the night, and he'd like to be outside. Beth bets him a dollar nobody comes. So the lamp is lit, the onions are on, two coats sit in two chairs. Dane has one gun and a house with two sides. He picks a spot where he can see the road and the front, and he has strung her empty stew cans on twine through the woods at the back. The wind keeps ringing them. Each time he gets up and goes to look. They lie in the spruces under one blanket, and it's cold, and it's funny, and it's close. His new boots have soaked through. "I can't run on feet I can't feel," he says, so it's one boot at a time. She puts his bare foot on her stomach. Fudge line here. Two hours. "That's a dollar," she says.
+
+The cans ring again. He's already up, one boot on, gun out. It isn't the wind. The back wall of the house goes orange. For a second Beth watches the two coats in the two chairs.
+
+**s2 (450), Beth. Event:** the bootlaces, and the chase. The laces of the other boot have frozen in knots. She tears off her gloves and digs them out with her nails, and it takes a minute they don't have. Below them a light is going away toward the shore on a dragging foot. They could follow his tracks and be a minute behind him all the way to his skiff. "It's one of mine," she says. She's so angry that she doesn't wait to hear him say it. She knows how to be there first: straight across the low rocks. The sea is breaking on them. Dane: "Every rock down there looks the same to me. You pick the feet." She loses a glove going down. "Hold my hand and do exactly what I do."
+
+**s3 (600), Dane. Event:** the wave, his open hand, her two fists in his collar. Keep the page text closely; he coughs up a mouthful of sea, no more. Above them the kid has heard the shout. His light finds the white water where they went in and stays there a long time. Then it goes away. "He thinks we drowned."
+
+**s4 (350), Dane. Event:** she walks him a mile to the keeper's house. The dating-app line. The window every kid on the island has used. "You warm the middle first." "I was holding the rock. You don't get to decide what I can hold." And: "It was my shortcut. That's mine." Room for each line to land.
+
+**s5 (800), Dane. Event:** love scene two, in the dark, steered by her words. **First a gap.** He has stopped shaking. She makes him sit up against the wall, puts her ear to his chest, and listens till it's clear. [D12] Then he says why they're safe: "He watched that water till he was sure. Nobody hunts two people he's seen drown." Keep "The condom box is soup. These are fine" and "Then I'll tell you." It ends on "I'm going to get you off this island alive, and then I'm going to lose you, aren't I?"
+
+**Love scene two. Why danger can't reach them:** the one man hunting them saw them go under. **What is different afterward:** Dane, who says nothing he couldn't put in a report, tells her he loves her in daylight. He also stops telling her to stay behind.
+
+**Choices and cost:** Together they choose to lie in wait, and it costs the house and her faith. Beth chooses the shortcut, and it nearly kills him. Dane chooses to let go.
 
 ---
 
-## The traitor's path (Ned Haskell), back half
+### 07 · Nobody's Looking for Us · rebuilt · Beth · 2,450
 
-| Ch | Place | Ned's act | What the page shows |
+| Field | |
+|---|---|
+| Purpose | Being dead is useful. Mercer gets a face. Beth says the name. |
+| Register | Bright and funny, then grim |
+| Opens with | Beth on a back step in the sleet, pulling the cord of somebody else's generator. |
+| The turn | Beth says "Ned." |
+| The longing | "I'm in love with you," to the back of her head. The red back of his neck on the ladder, and her wanting her mouth on it. Flat on the rocks together, his breath in her ear. |
+| The laugh | "That ham is load-bearing." |
+| What changes | Start: dead and hiding. End: they have the kid's phone and rifle, his boat is sunk, and she has said it. |
+| Chapter promise | What will she do about Ned tonight? |
+| Cost | Tess's grief, which she watches and lets stand. Her knee. Dane's scalp. Ned. |
+| Plants | Mercer, his coat, his one light; the glove; New Bedford; "cook for two"; the boughs; the lawyer |
+| Ending type | Consequence, on one word |
+
+**s1 (400), the keeper's back step, Monday morning. Event:** the generator catches, and he says it. "I'm in love with you." / "Ask me in five days." / "Last night I hauled you out of the sea. I don't trust a word I'd say the morning after that." He fries the one tin of ham for a crowd. "I never learned to cook for two."
+
+**s2 (850), the tower. Event:** Beth watches Tess bury her, and lets her. On the stair she says nobody will need her dead after Monday. Dane: a woman in New Bedford testified against Cole's people. Everyone was locked up. Then somebody burned her house down. "We had to give her a new name in a new state."
+
+At the top he rings his boss. His phone lived through the sea in its rubber case. It's the only boss call in Ch 05 to 08, eighty words. Russ has told her the house burned and two sets of tracks go down to the rocks and don't come back. Nothing can cross today; a second storm is right behind the first. "Then stay dead," she says. She'll tell the prosecutor and nobody else.
+
+Below is the north beach. Through the keeper's field glasses: the red fire truck, and Russ walking the tide line with a pole. He picks up her glove. Tess takes it and sits down in the wet sand. Russ gets down beside her, holds her face, and kisses her, and it is plainly not the first time. Beth: "Oh. That's who was on the phone." She watches them a long while. People who had sold her wouldn't sit in the sand like that. Dane doesn't say it. He watches her get there. Three people knew that house. "Don't," she says. He doesn't.
+
+He puts the choice to her. One shout. She has both hands on the rail. Tess would be at *his* door with the good news inside the hour. She says "his" and hears herself. Dane: "I could ring Russ. Just Russ." / "Look at him," she says. "He couldn't keep it off his face, and she'd have it out of him before they got to the truck." She doesn't shout.
+
+Then snow drops off a spruce bough, and the next, and the next: a line of falling snow moving east along the trees. Somebody is walking under it. "He's leaving. He thinks it's done." / "There's one cove that way a skiff can sit in." Dane: right now it all stops if she stops. With the kid in a cell and talking, killing her wouldn't shut it up. "Nobody's looking for us. For once we get to go first."
+
+**s3 (500), the east cove, late afternoon. Event:** Mercer comes ashore. They lie on the rocks above. A big fishing boat sits behind the point showing one light. A big man stands over the kid in a stiff new orange coat. Beth, low: "That coat's never been wet." The kid wants to be paid and taken off. Gold tooth: "Where's the body?" / "The sea's got it, Mr. Mercer." / "The lawyer doesn't pay for the sea. He wants to see her face." Dane, in her ear: "Cole's only got one lawyer. Martin Sloan." Mercer won't take the kid. "Find her, or stay here with her." He goes.
+
+**s4 (450), the cove. Event:** they start the fight. "Put it down." The kid swings the rifle, and Dane fires and hits his left arm. The kid runs up the rocks with a pistol, straight into Beth. He stops two feet from her face. "You're dead. I said you were dead." / "Said to who?" / "I don't know! It's just a number! They said you'd be in your kitchen!" She throws herself off the rock, and her knee opens. Dane gets him by the hood. The kid hits him across the head with the pistol and gets away, bleeding. They have his phone and rifle. Dane puts a rock through the skiff. "Now there's one way off this island." / "And it's my ferry, once I fix the steering."
+
+**s5 (250), the stones, last light. Event:** she says it. He's pressing snow to her knee. She has carried it since the tower. "In your kitchen." Tess had said sleep on it. Russ had said leave it till morning. Either of them would have said she was in bed. One man told her to go home, lock her door, and do it from her own kitchen. She's known him all her life, and she has to hear herself say it. "Ned."
+
+**Choices and cost:** Beth chooses to let Tess grieve, and it costs the friendship. Together they choose to hunt, and it costs blood.
+
+---
+
+### 08 · Somebody's Boy · rebuilt from old 11 · Dane · 2,200 · MIDPOINT
+
+| Field | |
+|---|---|
+| Purpose | Beth catches Ned. The book turns over. |
+| Register | Quiet, dark, sad |
+| Opens with | The kid wrote the way kids wrote, all small letters, and by midnight Dane could write it too. |
+| The turn | Beth ties Ned's wrists with the knot he taught her. |
+| The longing | His mouth on her knee above the tape. "Talk to me." Under every word about the boat is how much he loves her. |
+| The laugh | "And if it's Tess?" / "Then I'm going out the back. I've been dead since yesterday. She'll kill me." |
+| What changes | Start: a name. End: Ned is tied up, and a man will ring him at six. |
+| Chapter promise | What happens when that phone rings? |
+| Cost | Ned. The safety of being dead now rests on his tongue. |
+| Plants | The texts; the blanket, the box, the dry socks, the knife; Ned gives the weather; the six o'clock call; the boat Dane wants |
+| Ending type | Reversal |
+
+**s1 (600), the dentist's house above the cove, Monday night. Event:** they build the bait and send it. Beth has the key; she closes the house every October. Dane tapes her knee. The kid's phone is a cheap one with no lock. One thread matters. *constables. ill get him off the porch.* / *north side house. lamp in the front room.* / *look at this on the hour. leave it off the rest.* Then the kid, Sunday: *its done. both in the water.* An hour later: *was it quick.* The kid never answered. Beth reads that one twice.
+
+She wants to be wrong. They can't walk to Ned's: it's a phone in nobody's name, and he'd put it in the stove. And the kid is out there bleeding, and he knows they're alive. He might knock on any door on the island. So it's tonight. "What gets Ned out in this?" / "A hurt boy." She'll lie on the daybed herself. "It's my face he finds." Dane texts Sloan's name and the plan to his boss. Her answer: *I've got the prosecutor on the other line. Go.* [D5] At ten to one: *gun went off. my arm. bleeding bad. cant walk. east cove the house up the hill. back door open. come alone.* At one exactly the kid's phone rings. Dane lets it ring, and types: *cant talk. somebody on the road.* A minute, and then: *coming.*
+
+**s2 (500), the wait. Event:** it takes him two and a half hours on that hip. Something knocks on the stones below, and it's the sunk skiff lifting on the tide. "Talk to me." He tells her about the old wooden lobster boat. Then a lantern on the road, dipping on every other step. "I know whose it is."
+
+**s3 (900), the kitchen. Event:** Ned finds her alive. "Son? It's all right, son." Lantern, the ferry's first-aid box, his good blanket, dry socks. He kneels, lays the blanket over the shape, takes hold of the sleeve, and his rope knife comes out. Dane's gun comes up. Beth sits up. "Hello, Ned."
+
+He drops the knife. He puts his big hand on her face. "You're warm," he says, three times. He is crying, and he is glad, and Dane has never seen anything worse. Dane rings the number, and Ned's coat buzzes. Ned takes his hand away.
+
+"Russ's porch." / "Wind's going round to the west." She waits. "That was me." The north-side house. "Me." The Dyer phone: he drove out early and hid his truck in their barn. "You asked him was it quick." He can't answer. "And you walked out in this. What for?" / "He's somebody's boy, Bethie." He holds his wrists out to her. She ties them.
+
+**s4 (200). Event:** the cost arrives. "What time is it?" Ten to four. "There's a man rings me at six. On the stroke. He's got my boy. He's only keeping him alive because you're dead, Bethie."
+
+**Choices and cost:** Beth chooses to be the one he finds, and it costs her Ned. Dane keeps his mouth shut and lets it be hers.
+
+---
+
+### 09 · The Ice Room · new · Beth · 2,650
+
+| Field | |
+|---|---|
+| Purpose | First round of the new game. They win it. Love scene three. |
+| Register | Eerie, then warm |
+| Opens with | The phone on the dentist's table, at two minutes to six, and nobody touching it. |
+| The turn | Beth lies down on the ice and lets Mercer look at her. |
+| The longing | Dane warms her hands before he has to let them go cold. "Squeeze if you're in there." Then the whole love scene. |
+| The laugh | Tess isn't speaking to Beth. There's a box on the pillow with a slip of paper: *$4.79.* |
+| What changes | Start: two hours to save a lie. End: the enemy believes it, and Ned has sold someone else. |
+| Chapter promise | Who gets to the boy first? |
+| Cost | Tess's voice. And Beth hears the island cry for her. |
+| Plants | The soft voice, the weather, the stroke of the hour; Danny is eating; the knife; "Captain. Come June."; the two minutes outside; the gun in Beth's hand |
+| Ending type | Cut, on a discovery |
+
+**s1 (500), the dentist's kitchen, Tuesday, just before six. Event:** Ned has to lie. At four he gave them Danny's street. The boss's answer comes now: the room is empty, and a man in a good coat paid the rent to the end of the month. Dane holds up Ned's phone. Last night, nine o'clock: *The young man shouldn't travel. See to it, Captain.* "What was the knife for, Ned?" / "His sleeve." / "There's scissors in that box." Ned opens his mouth. Dane looks at the clock. "I'm recording this. All right?" Ned nods. [D4] The phone rings. Six, on the stroke.
+
+"Good morning, Captain. How's the weather out there?" A soft, kind voice. It gives no name. The voice puts Danny on; there's a click, and a different hum behind him. "Dad? It's all right here. I've got a TV. I'm eating and everything." He sounds happy, and that's the worst part. The voice would like to be sure about the young lady. Ned looks at Beth, alive, a foot away. "She never went out," he says. "She was wedged in the rocks. The tide shifted her. She's in the co-op ice room." [D10] Nobody told him to say it. "I could send you a picture." / "I've seen a lot of pictures, Captain. Our friend on the boat will look for me. He'll bring his own camera." Noon.
+
+Half an hour later they're at the door with their coats on when Dane's own phone lights. The phone company has been sitting on Ned's number since four. [D1] He reads it out while Beth ties Ned's scarf. "On for two minutes. Downtown, somewhere in six blocks. Ten thousand people, and Sloan's office is one of the doors."
+
+**s2 (400), Tess's back door, past seven. Event:** they come along the shore in thick snow. Tess holds on to Beth so hard it hurts. Then she slaps her. "I picked your hymns." Beth tells her all of it, and doesn't leave out the tower. "I saw you with my glove. I didn't call out." Tess looks at Ned's tied hands. If Mercer asks anyone on the road, they have to believe it. So Tess has to go out front and tell the store the body came in. She gets the key and a tin of flour. Russ: "She'll do it. She just won't be talking to you."
+
+**s3 (750), the ice room, noon. Event:** Mercer looks at her. A little flour, rubbed dry into her cheeks. Ice in her lashes, which holds them shut. Dane holds her hands until the last second. "Squeeze if you're in there." She squeezes. He goes behind the inner door with the rifle. In that cold, every breath shows, and the harder thing is not to shiver. Ned has his phone in his pocket, switched on, with Dane listening on the kid's.
+
+Ned walks Mercer in. His hands are free, and he can end her with a word. He hangs the one lantern behind himself, so his own shadow falls on her face. [D10] Mercer draws back the sheet. "Captain," he says kindly. "Come June, wasn't it." He asks about the marshal. "Sea kept him," Ned says. Her chest starts to hurt. Ned leans in, and his breath covers hers. The cut on her knee opens, and she feels it, warm. The dead don't bleed. Ned shakes out his blanket and lays it over her legs. Then a white flash through her eyelids. Mercer puts his camera away, and two fingers come down toward her throat.
+
+The outer door opens. Tess, and eight or nine people behind her with their hats off. "You take your hand off her." Mercer looks at the faces. He has his picture. He puts his hand in his pocket. Tess stands in the doorway with her arms out. "That's near enough. One minute, and then you go home." Nobody gets past her but Joan, who comes as far as the foot of the table, lays her own scarf over Beth's boots, and goes. Beth hears the mother of the boy she taught to row. Then the door shuts, and she breathes.
+
+Ned and Mercer are out on the steps. Dane has heard it go dead. Mercer had put out his hand for the phone, and Ned had ended the call with his thumb before he gave it up. "He asked for it," Ned says after. "He'd have seen it was lit." That's true. They were out there two minutes. Beth goes straight at him. "What did he want?" / "The boy. I said I don't know where he is." / "Do you?" / "No," Ned says. "He says it'll clear by Sunday." It sounds like the truth. At one, on the stroke: *My condolences. Your son is comfortable.* It worked.
+
+Dane and Russ go out in the last light to look for the kid, and find two empty houses. Beth's own house sits up on its hill in plain sight of the whole road, dark, no smoke, no tracks on the lane. Nobody hiding would pick it, Dane says.
+
+**s4 (800), the room over Tess's store, Tuesday night. Event:** love scene three. The box on the pillow. Before it, Dane says why tonight is safe: to everyone who wants her dead, she is. The kid has one arm and is hiding from Mercer. Russ is at the bottom of the only stair with a shotgun. She is warm and alive, and he can't stop checking. She puts his hand on her chest and lets him count. He keeps looking at the door. "Then look at it." She turns them so he can. Consent and protection are plain. No Ned, no father, no Tess inside the scene. Afterward a broom handle knocks twice on the ceiling below.
+
+Then he turns his back to the door and puts the gun in her hand. "Your watch." He sleeps.
+
+**s5 (200), before dawn Wednesday. Event:** smoke from her own chimney, and a skiff with an orange coat in it, crossing toward her shore. And now she hears it. *He says it'll clear by Sunday.* Ned only ever gives you the weather when there's something under it. She'd had the answer since noon. She wakes Dane. "Ned's sold somebody." / "Who?" / "The boy."
+
+**Love scene three. Why danger can't reach them:** they have just won, and Dane says how, in three lines. **What is different afterward:** Dane has never slept by choice while guarding someone. He gives her his gun and sleeps. She's the one who sees the smoke.
+
+**Choices and cost:** Beth chooses to play dead and tells Tess the truth. It costs her Tess. Dane chooses to let her do it, and then to let her stand watch.
+
+---
+
+### 10 · Her Father's Kitchen · rebuilt from old 13 · Dane · 2,700
+
+| Field | |
+|---|---|
+| Purpose | The win is spent. The kid is caught and tells it out loud. Mercer hurts someone with his own hands. |
+| Register | Violent, loud, public |
+| Opens with | Dane in the snow under Beth's kitchen window, watching the kid wash her dishes. |
+| The turn | Beth runs out in front of Mercer to save Russ's leg. |
+| The longing | She comes up off the step on two fistfuls of his coat. "I'm not sorry," she says, a foot from his mouth. "I'd have been ashamed of you if you were." He wants to kiss her in front of the whole road. Her red handprints stay on the wool. *(The only romantic beat here. Don't trim it.)* |
+| The laugh | "You put the mugs away wrong." |
+| What changes | Start: dead, and winning. End: alive, with two prisoners, two friends hurt, and an offer. |
+| Chapter promise | Will she trade her testimony for Ned's son? |
+| Cost | Russ's leg, Tess's hand, the whole trick |
+| Plants | The rusted scissors; the wrench; the kid's story; the pencil line, second look; the fathers; Ned took money; Route 1; "I always ring when I say" |
+| Ending type | Question, an offer with a clock |
+
+**s1 (400), first light Wednesday. Event:** a race. Mercer's skiff has landed down the shore, and two men are walking up. Dane and Russ have ten minutes. The kid is at her sink, one arm bound in a dish towel, washing a mug. He sat in the cold all Tuesday and lit the stove when he couldn't stand it. Beth is in Tess's delivery truck behind the rise, because she's supposed to be dead. Dane tells Russ twice to stand to the side of the door.
+
+**s2 (350). Event:** Russ steps square in front of it to talk the boy out, and shows his empty hands to a shut door. The kid can't see a face. He fires. Russ goes down. The kid comes out of the window over the sink, into Dane. Pistol in the snow. Cable ties. Dane: "Why here?" / "Everybody thinks she's dead. Who checks a dead lady's house?" Then boots on the shore path. "That's him. Don't let him."
+
+**s3 (700), the front step. Event:** Beth breaks cover. Russ is bleeding hard. The truck comes up the lane. The scissors in the first-aid box are rusted shut, and she throws them in the snow. "Knife." She packs the wound and twists the strap tight with the wheel wrench from the truck. Longing beat here.
+
+Mercer comes round the corner of her house with his man behind him, and stops. "Captain," he says. "You're looking well." Dane has the rifle on him from behind the chimney stone. He does the sum out loud, low, to Beth: nobody on that side knows she's alive but this man. If he gets back to a phone, Danny's finished. "So he doesn't get back." "On your knees, Mr. Mercer."
+
+Doors are opening all down the harbor road. The kid, on his knees, starts to shout. "That's him! It comes in on his boat! The lawyer paid me, two thousand dollars, behind the bus station! They had me take her picture so I'd know her!" Mercer's smile goes. His hands are halfway up. And the fire truck slides into the yard, and Tess is out of it, running for Russ, straight past Mercer.
+
+**s4 (450), the shore path. Event:** Mercer takes Tess. He has her by the wrist and a pistol in her ribs before she stops moving. "Now you'll put that down, Marshal." Dane doesn't put it down, and he can't use it. Mercer goes backward down the path with Tess held against his chest. He isn't let go. Dane walks after him at ten steps with the rifle up, and behind Dane come twenty people from the harbor road, some with guns, nobody saying a word. Mercer's man walks beside him with a rifle on the crowd. There is never one clean inch of Mercer to shoot at. At the edge of the bank he takes her down out of sight, under the overhang, where the skiff is.
+
+They hear it break. It's her right hand. "That's for the radio," he says. Then the engine.
+
+Dane is over the edge with the snow sliding under him. The skiff is thirty yards out. Mercer's man brings his rifle up at the people on the bank and fires. **Then** Dane fires, three times. [D7] The man sits down in the bottom of the boat and doesn't get up. Mercer doesn't look at him. By half past eight he'll have rung Portland.
+
+**s5 (200), her kitchen. Event:** Beth washes to the elbows and can't stop straightening things. Mugs on the hooks, handles out. "You put the mugs away wrong," she says to the kid. The pantry door is open, and she stands in front of the pencil line a second too long. "Could a ferry take that?" / "He never told anybody."
+
+**s6 (600), the town office. Event:** the island comes for the kid. Ned has let the strap off Russ's leg at half past eight, slow, with his fist in the packing, and then he has dressed the kid's arm without being asked. [D9, D28] Tess's hand is in a splint and a sling. Dane has the kid on the floor, looking at six faces on a phone. He puts his finger on the one in the good coat. Then there are six men in the doorway with their hats on. The one in front buried a son. He wants five minutes with the boy. Dane stands in the door. It's Beth who walks up to him, with Russ's blood on her collar. "He's nineteen or so," she says. "So was yours." He goes. Then he comes back, and asks where they want him to stand. By nine there are men with shotguns on the pier and the road. Dane says the kid and Ned will sleep on the ferry with him, where there's one door, and away from anyone's fathers.
+
+Dane, low, to Beth, while the room empties: "That man in the boat. He didn't get up." / "He shot at my neighbors." / "I know. I'll still be writing it down for a year." [H8]
+
+Ned has watched it all. "You told Mercer where that boy was," Beth says. He did. Then the next piece comes out. Two years ago, Cole, on a calm night: take it back across alone. He ran the trucks in the dark. "He paid me. I took it. It went on Danny." [Ned's money] "I never looked in one." / "You're kind to whoever's in front of you, Ned. It's the ones you can't see." / "My boy's the one I can't see."
+
+The phone. Nine, on the stroke. "Would you pass me to Ms. Calloway, Captain? I hear she's so much better." Beth takes it. "I do hope you'll stay home on Monday. Travel is so hard on families. The Captain's especially. I'll ring at three tomorrow. I always ring when I say." He has said nothing a jury could use, and everybody in the room is cold. Ned is looking at her.
+
+Dane reads his own screen and shows it to Ned, because somebody should. *Tuesday's second phone was in a car on Route 1. It jumped three towers. Off since. He'll have given the man a new one.* [B4] *Twenty miles of motels. Six of ours are going desk to desk, out of uniform.* "They're looking," Dane says. Ned keeps looking at Beth.
+
+**Choices and cost:** Beth chooses Russ's leg over being dead. It costs the trick, and Tess's hand. Dane chooses not to shoot through Tess.
+
+---
+
+### 11 · What He Packed · new · Beth · 2,200 · RUPTURE
+
+| Field | |
+|---|---|
+| Purpose | Beth's lie. Ned in the sea. The break. |
+| Register | Close and warm, then cold |
+| Opens with | The two of them flat on their backs in the dark under the ferry's deck, sharing one light. |
+| The turn | "And so do we." |
+| The longing | The hatch. His cold nose at her neck. She nearly forgets the wrench. |
+| The laugh | "Which hand do you want the light in?" / "The one that isn't on me." / "That narrows it down to none of them." |
+| What changes | Start: a team. End: finished, and stuck together until Monday. |
+| Chapter promise | Who will she have beside her when she takes that boat out? |
+| Cost | Dane |
+| Plants | The lie; the rod; the bag; what Ned said in the water; New Bedford "after"; Walt and blood; the stroke of the hour; Sloan steps round corners to ring; Ned has a judge and a lawyer |
+| Ending type | Consequence |
+
+**s1 (800), under the steering hatch, Thursday, near three. Event:** she lies to Sloan, lying down. Mercer's boat is off the point with somebody on deck, so they stay under the steel. She's fighting the bent rod, and it's nearly a love scene.
+
+**Two facts, and no more.** The first comes when she asks why Sloan is still walking about. "They've watched him make two of those calls. He looks at his watch and steps round a corner. But the minute the prosecutor takes him, whoever's sitting with Danny doesn't get his phone call." [D1, D2] The second comes when she says the kid can go to Portland and let her sleep. Dane, with the light in his teeth: "I thought so too. But he took two thousand dollars, and he shot Russ. Ned took money, and he won't sign a thing while that man has his son. Everybody who saw what was in that truck got paid for it, Beth. You're the only one who just saw it. The prosecutor could try it with those two. She won't. They'd be eaten alive by spring." [B11, D6] *(Always the prosecutor's choice. Nobody says the law requires Beth.)* The bolt gives.
+
+Boots overhead, and Tess's voice, to Dane. Russ tried to stand, and his leg has opened. She has one good hand. She wants Ned: he has patched up every man on that pier for thirty years. Dane gives her the key through the hatch. "He saw a judge over my phone this morning, him and the boy both. They've each got a lawyer in Portland now. He belongs to the court, so don't lose him." [D28] The nearest man with a gun is Walt. "Walt can't look at a cut finger," says Tess. / "He can look at Ned," says Dane. "Stay on him, Walt." [H4] The boots go off.
+
+Three o'clock. The phone rings on her chest, on the stroke. "You could set a clock by that man," Dane says. Ned doesn't know what she's going to say. Dane does, and he has told her it's wrong not to warn him. She wants one person in this who isn't lying. She answers flat on her back, with Dane's head against hers so he can hear. "I'll stay home," she says. "The steering's gone anyway." / "I'm so glad. Our friend will keep you company till two on Monday." Off. He didn't believe her, and they both know it.
+
+Her hands are freezing. He says there are dry gloves in her bag; he brought it from the house yesterday. She opens it. Gloves. Under them: summer clothes, her birth certificate, her captain's license off the nail, the school picture off the stair. "This is a bag for somebody who isn't coming home." / "Yes." And then Tess is shouting from the road, at Dane: Ned's gone.
+
+**s2 (700), the stones below the co-op, dusk. Event:** Ned in the sea, and a gun. Tess tells it running. Ned got his hands in and stopped the blood. Then Walt took one look at the basin and went over like a tree. Ned stepped across him. Mercer's skiff comes in every dusk, on the sheltered side, to look at the ferry, and you can see it from that window. By the time Beth is on the stones, Ned is already out there, waist-deep, with one hand on the skiff's rail, talking up at the orange coat. He talks a good while. The wind takes all of it.
+
+"Ned!" She's in the water to her knees before she's thought. Mercer looks up. He looks at her the way a man looks at a thing he's been told he can't have. He lifts the rifle and fires. The stone beside her hand jumps to pieces. And Ned lets go of the boat and turns round, and wades in front of her, up to the chest, both arms out. He can't swim. "You said you'd leave her be!" he shouts, and that she does hear. "Move, Ned." He doesn't. Dane has run down the bank to get the two of them out of his line. He fires, and the skiff's windscreen goes, and he fires again. The skiff backs off into the snow.
+
+They drag Ned out, blue. "What did you go out there for?" / "To ask for my boy." / "What did you tell him?" / "That you've said you'll stay. That the wheel's past mending. He's to leave you be, and I'd keep you quiet." So Mercer had told him what she said to Sloan. He looks at her. "Is it true?" She doesn't answer, and he sees that she doesn't. Another piece comes out between his teeth. He rang Cole from Pruett that first night. "I told him you'd call. I told him where you'd be sitting. He said nobody'd be touched, and I didn't ask him twice." And September. "Cole asked who'd have the boat after me. I told him you. I was proud of it."
+
+**s3 (700), the ferry's deck, nearly dark. Event:** the break. He has the rod. She wants it for Walt's vise. "I stood here ten minutes before you came. I thought about dropping this in the harbor. You'd miss Monday. I'd lose my badge. You'd be alive." She holds out her hand. He gives it to her.
+
+He wants her to testify and never come back. She says, get through Monday first. He says New Bedford was after. "Everybody was locked up. That's when they came." And the bag either goes on that boat Sunday or it doesn't. He'll take her across. "I won't bring you home to be killed. He fired at you half an hour ago. I can't be the man who watches that." She: "If I go for good, then shooting at me worked." And: "I'd be breathing in some kitchen in Ohio, and I'd be nobody." And: "You packed my life and didn't ask me what went in it." / "I knew what you'd say." / "Then you knew." / "I'd lose you to keep you alive." / "You will," she says. "They stop. And so do we." / "I'm still your guard till Monday." / "Then stand there." She sits down with the rod across her knees and starts on the rust.
+
+**No intimate scene. Nothing in the break arrives by phone.**
+
+**Survives the truth because:** they have told each other everything, and he still can't live with her where he thinks she'll be killed, and she still won't live anywhere else. Neither of them can give the other what they're asking without giving up their own life.
+
+**Choices and cost:** Beth gambles Danny's life on a lie, and then chooses the island over Dane. Dane packs for her without asking, and then hands back the rod. Each costs the other.
+
+---
+
+### 12 · The Wheel · rebuilt from old 14 · Beth · 2,000 · REPAIR begins
+
+| Field | |
+|---|---|
+| Purpose | Her first time alone at the wheel. He owns it, and she owns hers. |
+| Register | Fierce, cold, raw |
+| Opens with | Friday night. Beth hears her own boat breaking itself against the pier. |
+| The turn | "And I'm involved with her. Write that down." |
+| The longing | He takes off his shirt to bind her hands, in a wheelhouse cold enough to see breath. She looks at the hollow of his throat and is furious about it. |
+| The laugh | "You'd have called Tess by Easter." / "She isn't speaking to me." / "You'd have called to tell her that." |
+| What changes | Start: not speaking. End: he's off the job, she hasn't told him yet if that's enough, and she knows nobody can come in for them on Sunday. |
+| Chapter promise | Is sorry going to be enough for her, and who takes a boat out through that? |
+| Cost | The skin of her palms. His post. Her first landing. |
+| Plants | Cut ropes; the patched rod, known only to Walt and the people he works beside; the two radios; Tess's light; the knife answered; the bent rod on deck; the two dead lights and the wreckage at the harbor mouth |
+| Ending type | Open image |
+
+**s1 (800), Friday night. Event:** she takes the ferry off the pier. The two prisoners are aboard with Dane, as they have been every night since Wednesday. The sea has driven the men off the pier. Dane finds the back ropes cut, clean, and a skiff's mark in the ice. Mercer's people came at dusk, before the worst of it. He'd rather she had no boat at all. His one light is gone from behind the point; he has run for somewhere quieter. [D22] The ferry is hanging on one rope and smashing itself on the stone. Walt couldn't save the old rod, so he cut her a patch from a length of drive shaft, and the two of them fitted it lying down under the deck, where nobody could see. The spare tiller went over the side with the float. [D14] The patch might hold. She says "Cut it," and Dane cuts the last rope.
+
+In the dark the wheel sticks. The ferry turns, and keeps turning, toward the rocks. Then it tears loose, and the wheel spins back through her hands and takes the skin off both palms. She holds on. A white light comes on along the shore: Tess's fire truck, worked with one hand, on the rocks. Over the wheel the Coast Guard's radio is full of other people's trouble, and the island's own hasn't said a word. [D21] Beth steers by the light.
+
+**s2 (900), the same night. Event:** the kid's news, and what Dane does with it. A window has gone in the passenger cabin, and Dane has brought both prisoners up. He goes to bind her hands. "There's no scissors," Beth says. "They're rusted shut. I threw them in my yard." She's looking at Ned when she says it. The kid, green, on the step: "He had a knife. At that house. Marshal said." Ned: "It was for your sleeve, son. I'd been told the other thing." / "You could have said," says Dane. / "Who'd have believed me?" Dane tears up his own shirt. "That was my good shirt." / "You don't have a good shirt."
+
+He says, low, that this is one more reason to get her away from here for good. The kid laughs, and it hurts him. "Send her where you like. They found the New Bedford lady. Mercer showed me her new house on his phone. He said that's what happens to people who talk. She'd sent her mother a Christmas card." Dane stops with the strip of shirt in his hand.
+
+He rings his boss, there, on speaker, because Beth has no hands. He reads out the town the kid gave him. The line goes quiet for too long. "I'll move her tonight," the boss says.
+
+"Write something else down," Dane says. "Beth Calloway goes nowhere unless she says so. I packed a bag for her and didn't ask, because I knew what she'd say. I was scared, and I called it the job." He isn't talking to the phone any more. "If that place had been as safe as a bank, it still wasn't mine to say. I knew that when I was folding the shirts." The boss waits. "And I'm involved with her. Write that down." / "Then you're off her at six on Monday, and you'll answer for it under oath." / "Yes."
+
+Easter joke here. Beth keeps her eyes on the light. After a while she says, "I said 'so do we.' I didn't ask you either. Same thing I was angry about." He says, "Is that us square?" She says, "Hold the wheel a second," and gives it to him, the first person she has ever let. She opens and closes her hands. "I'll let you know."
+
+**s3 (300), first light Saturday. Event:** she has to land it badly. The wind has dropped. She could lay this boat against the pier like a hand on a table. She has waited eleven years to do it. But the one light is back behind the point, and something winks on the big boat's deck: field glasses. "He cut you loose and ran," Dane says. "He's come back to see where you sank." So she lets it come in like a thing with nobody steering. [B8] Slow, crooked, nose first. She lets it hit. The whole pier shakes, and the men waiting to catch the ropes swear at her, and Walt puts his hands over his face. Dane carries the old bent rod up on deck and throws it down where the glasses can find it. "That was the worst landing I ever saw," he says. / "Thank you," says Beth, through her teeth. She tells the men it's finished. Walt, who knows better, says nothing.
+
+She looks back once at the harbor mouth. The sea is still breaking across it. There should be two lights out there, a red one and a green one. The storm has had them both, and half the lobster boats are floating in the gap in pieces. [D18] Nobody who doesn't know those rocks is coming in through that in the dark. On Sunday night somebody will have to go out.
+
+**Choices and cost:** Beth chooses the storm over losing her boat, and the trick over her pride. Dane chooses the record over his post.
+
+---
+
+### 13 · Supper for Two · new · Dane · 1,900 · REPAIR ends, THE LEAVING
+
+| Field | |
+|---|---|
+| Purpose | She checks. She sets her rule. The ordinary scene. Then they go. |
+| Register | Funny and tender, then cold |
+| Opens with | Dane, forty steps behind Beth on the harbor road, because she told him to stay forty steps behind. |
+| The turn | They cast off. |
+| The longing | The whole supper. "Can I kiss you? I'm asking." / "Ask faster." |
+| The laugh | Supper for two that would feed nine. And "Or it's the other way about," says Dane. / "Or it's the other way about," says Ned. |
+| What changes | Start: "I'll let you know." End: together, out on the water, and Mercer knew the hour. |
+| Chapter promise | Who told Mercer, and is the man beside her about to do it again? |
+| Cost | Every bit of cover. If Ned lied about the sign, Danny and all of them. |
+| Plants | Boots and fudge again; cloud; the sign; the four who know, each with a radio in reach; the cuff key; "on the other side"; Russ's handheld radio |
+| Ending type | Cut, on a voice |
+
+**s1 (1,100), Saturday, the road and her kitchen. THE ORDINARY SCENE. Event:** she looks for herself, and then she feeds him a rule. There are neighbors on every porch with a shotgun across their knees. Joan calls out that it'll go flat tomorrow at dark, and stay thick, and blow again before light, as if Beth had asked about washing. [D16] Beth goes into her house alone. Dane waits in the snow. *(Verification.)* Through the window he sees her find the license back on its nail. The picture back on the stair. She turns a mug to see which way the handle goes. Then she looks down. By the door, next to her boots, is his own bag. He carried it up at dawn and didn't say.
+
+She opens the door. "You ask me. Every time. Even when you're sure." / "What if somebody's shooting at us?" / "Then ask fast." *(Condition. He has already paid for it with his post.)* His term: when he thinks she's wrong, he says so, to her face. "Can I come in?" / "That's one," she says.
+
+He cooks. Nobody mentions the case. He has never cooked for two, and there is enough for nine. Her hands are taped, so he cuts up her food, and she criticizes how. She tells him which stair creaks. He tells her he has never had the same coat hook for a month. She wants to know what kind of man buys boots in a fudge shop. "There was a boot on the roof, lit up. Twelve feet tall. I thought, these people know boots." She laughs till she has to put her taped hands on the table. Then she says, "It's Saturday." He doesn't follow. "I said five days." He puts down the knife, and tells her again, and asks. "Yes," she says. "I love you. I have since the rock, when you opened your hand." "Can I kiss you? I'm asking." / "Ask faster." She hooks her wrists behind his neck. "What do you want, Dane?" / "I'll tell you on the other side. When nobody's paying me to stand here."
+
+They stop at the kiss. He's due back on the ferry at ten. *(Ordinary beat.)*
+
+**s2 (800), Sunday, the pier. Event:** they leave. **Three things only: the sign, the escort, the four.**
+
+At dusk Dane thanks the men on the pier and sends them home to get dry. One of them looks at the flat water. "You saw her land it," Dane says. "It's not going anywhere till Tuesday." [H3] The father who buried a son is the last to go. He has been standing under the pier lamp looking at the cabin window, where the kid is. Joan takes him by the arm and walks him home. That's well before nine. [H2]
+
+At nine Dane tells four people, because each has a job: Tess in the fire truck for her light, Russ on his couch with the base radio, Walt on the pier with the co-op's handset for the ropes, Joan in the ferry office to put out the lamps. Each of them has a radio in reach. [H5] "I'd tell nobody," he says to Beth. "But the ropes won't throw themselves." / "An hour," she says. "Who could do anything with an hour?"
+
+The phone had rung at noon. "How's the weather, Captain?" / "Blowing," Ned said. "It'll blow till Tuesday." Now, while Dane cuts the kid off the bench and ties a life jacket on him, Ned tells Beth something before she asks. There's a sign. He gave it to Mercer in the water. Foul weather means she's staying. Clearing means she's going. "So you told him I'm staying." / "I did." / "Or it's the other way about," says Dane. / "Or it's the other way about," says Ned. "You've only got me."
+
+The kid wants to know why he has to go. Dane nods at the empty place under the lamp. "You saw him looking at you. You want to be here in the morning when I'm not?" The kid holds out his hands for the rope. Ned comes because Beth asks him to. He can hear breaking water before anyone sees it. Dane, to her face: "He's sold two people this month. He'll be eight inches from the wheel." / "I know where he'll be." / "Then it's your call." She stands in front of Ned. "If they see us go, your boy pays for it." / "He pays at two o'clock Monday anyhow," Ned says. "Nobody'll need him after that. I can count." The cuff goes on the rail, and the key in her pocket. "Put the boy where Ned can see him."
+
+There's a moon up there somewhere, nearly full, and none of it is getting through. [D16] Out past the harbor mouth a white light is sitting still, where it was promised: the Coast Guard, between her and Mercer. Beth looks at it. "If they can sit there, they can go and take him." / "One boat, four men. He's got rifles," Dane says. "And the minute he stops answering, Sloan knows why. They'll have him the second you're across. Tonight he gets to think he's fine." [B13, D19]
+
+Joan puts out the pier. Walt throws the last rope. They slide out between the rocks with no lights on. Then the Coast Guard's radio fills up with a voice calling for help: a fishing boat, six men, sinking, off the north end. Another voice, a plain one, talks over the end of it, to her. "Ferry, we've got to take that. Hold where you are." And the white light swings north, and goes. [D20]
+
+It's quiet. Then the **other** radio clicks, the one only the island uses. [D21] It's the same voice that was drowning a minute ago, and it isn't hurrying at all. "Ten o'clock, Captain. Right on time."
+
+Behind them a big dark shape slides across the harbor mouth. Beth turns her head and looks at Ned. "That wasn't me, Bethie," he says. His free hand is on the rail beside the wheel.
+
+**Choices and cost:** Beth chooses to go, and to keep the man who sold her at her elbow. Dane chooses to ask, and to stay.
+
+---
+
+### 14 · Inside the Ledges · kept, one new scene · Beth · 2,650
+
+**Now on the page (stays):** the side window breaks. "I'm going up top. Say go." Dane on the roof, talking on the radio. The Mayday. "The steering's gone." The gap, Tess's light, Alton's line. Dane's voice stops mid-word. Mercer's boat hits. Ned at the wheel while she climbs. "You stopped talking." / "I got shot." Pruett before four. "Will you go in without me?"
+
+**Changes:**
+1. **Opening** follows "Right on time." Mercer is already between her and the harbor.
+2. **The two radios.** The Mayday goes out on the Coast Guard's. Dane (on Russ's handheld), Mercer and Tess are all on the island's. Change "a man's voice came on the same air" to the other radio. Mercer hears everything Dane says to her, as now. [D21]
+3. **The Coast Guard's answer. [H1]** Beth tells them the call was false. "It was him. There's nobody sinking." The plain voice: "Understood, ferry. We've got six men reported in the water, and we can't leave till we've looked. We'll come as fast as we can after. Call it an hour." Mercer, on the other radio, easy: "They're very thorough."
+4. **Mercer's voice** is the one that said "Come June" over her in the ice room. "You'd have done better to stay dead, Captain. And there you are with a mended wheel. Days, it's been mended. I only heard tonight." [B8, H5]
+5. **Mercer speaks to Ned** before the gap. "Ned. Your boy's awake. Put it on the rocks and he's home for breakfast." Ned looks at the wheel, and she sees him look. He says, "White water on your left, Bethie." She has to choose whether to believe it. She does, and he's right.
+6. **The kid** is on the wheelhouse step from the start. His long speech is cut.
+7. **"The steering's gone"** works because Mercer has just said himself that it's only mended.
+8. **The sky** is thick all night. Nobody sees a moon or stars. She has Tess's light, the pencil line, and Ned's ear. [D16]
+9. **New scene (500), Ned's minute.** Dane has gone quiet. The kid has one good arm and has never steered. She unlocks the cuff. "I've got it, Bethie. Go." Ned's phone is on the shelf by the wheel, where she can hit it with an elbow, since her hands won't work a pocket. It's showing one bar, this close to the point. [D23] She remembers it halfway up the ladder. Dane has been silent four minutes. She goes on up. She has both hands in his side when it rings below her. It stops, and rings again. The engine slows. The ferry begins to turn. The ledges are behind them and to the left. Dane says, "Go." She says, "I can't." The turn keeps coming. And the wind drops off her back. He has put the wheelhouse between her and the weather, so she can work.
+
+   When she comes down, Ned has both hands on the wheel, and the phone is ringing. The kid: "That's six times. He's not even waiting for the hour. And he won't pick it up." / "If I pick it up, I'll do it," Ned says. "I can't see you up there. So I haven't picked it up." He thinks he is killing his son.
+
+   Beth goes and stands in front of him, between him and the glass, where he has to look at her. "Now you can see me," she says. "Pick it up."
+
+   He does. He whispers. He watches her the whole time. "We're on the rocks," he says. "Steering went. She'll not see Portland tomorrow." The soft voice asks how he comes to be on the telephone. "Marshal's shot. She's up top with him. I've got a minute, maybe." All of that is nearly true. "They'll come for us when it's light, and they'll sit me down and ask me things. So you put my boy on." It costs Sloan nothing. In the morning Ned will be talking to the police, and he wants him sweet. There's a click, and the other hum. "Dad? It's the middle of the night."
+
+   Ned asks what any father asks. "Are you eating, son?" / "Am I eating." Danny laughs. "It's all fudge, Dad. He gets it over the road, from the boot place. I'm going to lose my teeth." / "You mind your teeth," says Ned. / "There now," says the soft voice. It has heard an old man fussing. Beth keeps her face perfectly still until the line goes dead.
+
+   Then she's at the foot of the ladder. "The boot!" she shouts up. "Your fudge shop! He's over the road from it!" Dane starts to laugh, and it hurts him. Six people have been going desk to desk along Route 1 since Wednesday. He gives them one desk.
+
+   Eleven minutes. Beth has the wheel back. Ned has the rail. Then Dane's voice, down the ladder: "Ned. They've got him. He's asking if he can bring the fudge." Ned's knees go. After a while he gets up, finds the open cuff, and closes it on the rail himself. *(Beth doesn't say anything. It clicks.)*
+10. **Pruett.** As now. Ned looks back, and Beth doesn't lift her hand.
+11. Cut the planted phone, the cargo trucks, and the deputy's news about Danny (it's in the scene above).
+
+**Nobody plays dead here.** The lie is that they're stuck, and it's told by a man at a wheel that works.
+
+**Love and longing:** his voice on the roof. "You still owe me an answer." / "On the other side." Her hands won't come off him.
+
+**Chapter promise:** will she walk into that building without him, with Sloan still free?
+
+**Choices and cost:** Beth chooses the rocks, then Dane over the wheel, then to trust Ned with the phone to his face. Dane chooses the roof, and it costs him a bullet along the ribs.
+
+---
+
+### 15 · In the Room · rebuilt in part · Beth, then Dane · 2,750
+
+| Field | |
+|---|---|
+| Purpose | The lawyer falls. Then two things she didn't expect. Dane says what he wants. Love scene four. |
+| Register | Sharp, then sad, then sunny |
+| Opens with | Beth gets out of a car in front of the federal courthouse in borrowed shoes, with a marshal's blood under her fingernails, and hears a voice she knows. |
+| The turn | Ned goes through the door to tell it on himself. |
+| The longing | The bench. "From inside." The hotel in full sun. |
+| The laugh | "He tried telling me what to do once. It didn't take." And "Was his coat wet?" / "Soaked." |
+| What changes | Start: Sloan thinks nobody can touch him. End: they're all in cells, and somebody on Cutter isn't. |
+| Chapter promise | Will the island let him stay? |
+| Cost | Her private life, read into the record. Ned, a second time. |
+| Plants | The spring trial; "You think it was just Ned?"; Russ's text |
+| Ending type | Question |
+
+**s1 (500), Beth, outside the courthouse, a few minutes before nine. Event:** he makes his nine o'clock call. In the car Dane's boss has told her what to expect. She's shorter than her voice. "He'll be here. He'll say he's come to see his client. If he stays home he's as good as told us. He thinks all we've got is a boy who shot a constable, and he's nearly right." And: "The judge signed it at seven. I want that phone in his hand. Just walk in. Don't stop for him." [D3] A deputy gets out with Beth and stays at her elbow. [D30]
+
+He's by the door with a paper cup of coffee. Small, neat, a very good coat. He sees her get out, and for half a second nothing in his face works. Then it does. "Ms. Calloway. You made it. I am glad." She has only ever heard him. "How's the weather, Mr. Sloan?" she says, and keeps walking.
+
+Inside, everybody is putting their phones in a tray. He doesn't come in. Her deputy says it, low, watching him through the glass: "He could walk his own phone in. Lawyers can. He's got another one on him, and it'd go through that machine with a marshal looking at the screen." [D25] Sloan looks at his watch. There's one promise he hasn't kept. He said what would happen if she came. He strolls off round the corner of the building, out of sight of the door, the way he always does.
+
+There's a side window past the guard's desk. Beth goes to it. [H6] On a bench along that wall a man is reading a newspaper, and beside him somebody is asleep under a blanket, head and all. Sloan gives them one glance and turns his back. [H7] He takes a cheap phone out of the good coat. Somewhere up the hill a clock strikes nine. [D26] He always rings when he says.
+
+The blanket rings.
+
+It comes down off a thin young man with Ned Haskell's big hands. They'd told Danny a deputy could hold it. He'd said no. So the deputy is the one with the newspaper, and he has folded it. [D24] Danny puts the phone to his ear. Through the glass she can see his mouth. *She came,* he says. He lifts his other hand and points straight at her. *She's right there.*
+
+Sloan turns round and looks at the window.
+
+When they bring him past the door he's still being polite. "I'll want my coat." / "You've got it on."
+
+**s2 (450), Beth, upstairs. Event:** she testifies. Close to the page and trimmed. Nobody paid her. The prosecutor asks it just like that: "Has anyone ever paid you a cent for what you saw?" / "Cole Varney tipped me twenty dollars every Christmas." A laugh. Then Dane. "He tried telling me what to do once. It didn't take." Deputy Reyes was taken off her at six that morning, and he'll answer for it at trial.
+
+**s3 (500), Beth, the hall. Event:** Ned asks to go in. She thinks it's over. Her deputy is a few steps down. She has her hand on the stair rail when they bring Ned up, in cuffs, with his lawyer walking backward in front of him, telling him not to. If he says it in there, he goes to prison for it. Nobody asked him to. He asked. They've asked him twice if he understands, and the jurors have voted to hear him. [D27] She put the drugs on Cole's truck. He can put Cole on the pier, two years of calm nights, and the money. Danny is on the bench by the wall. Ned looks at his son, and he looks at her. "Would you stand there till the door shuts?" he says. "I do better when I can see people." They take the cuffs off him at the door. She doesn't forgive him. She stands there till it shuts.
+
+The back elevator is out. So it's the public hall, and two deputies with Cole Varney between them, one on each arm. [D29] Six years of Thursdays. Beth speaks first. She tells him he should have left the cooler running. "Keep walking," says a deputy. He looks at the door Ned went through, and he nearly smiles. "You think it was just Ned?" he says. They take him on. Dane's boss has heard it from the top of the stairs. "I'm on it," she says. "Go outside. Somebody's waiting, and he's supposed to be in bed."
+
+**s4 (400), Dane, the bench. Event:** he answers her. "They took a picture of my lungs and let me go." [D13] Keep her asking "Will you stay?" before she'll look at his phone. Then the vote, by text. Then the second text: the big boat was found at first light, hard on the far rocks, with Hal Mercer sitting on its roof. "Was his coat wet?" / "Soaked." Her laugh turns heads across the park. "Nobody pays me to watch your door now. Can I be the one who watches it anyway?" / "Yes. From inside." *(Cole's line stays out of this scene. Nothing cools it.)*
+
+**s5 (800), Dane, the hotel, afternoon sun. Event:** love scene four, as on the page. He's stiff and careful. Ned, Cole and the case stay out of it.
+
+**s6 (100), Dane. Event:** Russ's text. Thanksgiving is at Beth's. "It isn't forgiveness." / "Will they let me stay on the island?" / "Ask them."
+
+**Love scene four. Why danger can't reach them:** Sloan, Mercer and Cole are all in custody, and nobody on Cutter knows which hotel. **What is different afterward:** Dane has lived out of a bag for nine years. Now he asks how to stay in one place, and in Ch 16 he asks out loud, at a table.
+
+---
+
+### 16 · Full Price · kept · Beth · 2,200
+
+**Now on the page (stays):** bailing the boat. The right boots at "Full" price. The wet dollar. The ham. Ned's letter. Russ and the cane. "Can I stay? I've had worse juries." "Coffee's a dollar, Marshal." Tess at the sink. "Ask me every night."
+
+**Changes:**
+1. **One series hook, one plain line.** Dane, at the window: "Ned never told Mercer when we were leaving. Somebody else on this island did." Russ: "I'll find out." Tess: "We'll find out." Cut the dry bag, the phone under the truck, the walk past the pier, and the gold tooth in the dark.
+2. **Before it, four short lines.** Cole's "You think it was just Ned?" The boss's answer: Mercer's deckhand says the word came by radio from Cutter at twenty past nine. Beth was looking at Ned at twenty past nine. Four people knew.
+
+   **Then the line that keeps all four of them in it. [H5]** Dane: "He says Mercer was cursing them for it. Whoever it was had known for days that the wheel was mended. They'd known other things, too, and sat on them all week. They held out till Sunday night, and then they didn't." Beth: "So it's somebody who didn't want to." / "It's somebody who owed Cole something," says Tess. "That's all of us." Two of the four are in this kitchen with their coats on. The other two sent pies. Nobody laughs, and then Russ does.
+3. **Tess at the sink,** her right hand in plaster, so she washes with one hand and Beth does the rest. "You watched me sit in that sand with your glove." / "I did." / "I'd picked two hymns." Then Russ on the step, and the letter she wrote on Tuesday. Cut the lines about the list. She doesn't forgive her. "Dry, Calloway."
+4. **Ned's letter.** Keep it. Danny's first week at the clinic.
+5. **The kid's name,** Kyle Pelletier, nineteen, in one line, before the hook.
+6. **New Bedford:** one short question from Russ, and "Not always. So I watch the door."
+
+**Who did it is not decided here.** No agent may settle it, hint harder at one of the four, or clear one.
+
+**Choices and cost:** Dane asks to stay, and pays with a desk and a letter in his file. Beth asks Tess for help to her face, and gets the letter without the forgiveness.
+
+---
+
+## How the four stay live at the end of Ch 16
+
+| | What they knew, and when | Why silence fits them | Their radio at twenty past nine |
 |---|---|---|---|
-| 10 | — | Texts *where r u. answer me* at two | Three texts plus the fourth; never the lighthouse; one of her three |
-| 11 | The dentist's house | Comes in person to save the boy | His coat buzzes; the Dyer call; arrested |
-| 12 | The east road, in the ditch | Answers under fire: his son (on Cole's night-run phone), the truck, the photo, "it comes in from offshore," the beach | The lawyer's number matched; the son saved |
-| 16 | The ferry | "Alton's way, Bethie." / "I've got it, Bethie. Go." | His one act for her |
+| Tess | Beth alive from Tuesday; the patched rod from Walt or the pier | She loves Beth. Cole holds her loan. Mercer broke her hand, and he could come back. | In the fire truck, alone, on the point road |
+| Russ | Beth alive from Tuesday; the rod | He loves Tess. He lay four days on a couch with time to be afraid for her. | The base radio, alone |
+| Walt | The rod from Thursday; he made it | He likes Beth. The co-op sold to Cole for years. | The co-op's handset, on the pier |
+| Joan | Beth alive from Wednesday; the rod, if Walt told her | She laid her scarf on Beth's boots. The ferry office took Cole's business every week. | In the ferry office, alone |
 
-The reader will be sure of Ned before Beth is. **[A19]** Ch 10 spends four lines and two sentences on it, then moves on.
+The informer knew things all week and held them back. So knowing early clears nobody.
+
+---
+
+## Waiting map
+
+| Ch | The reader's question at the end | Mark |
+|---|---|---|
+| 01 | Who gave that man her name? | NEW |
+| 02 | Nobody can leave. Where can she sleep? | NEW |
+| 03 | Where is she taking him, with a man shooting at them? | NEW |
+| 04 | Who made the call from the Dyer house? | CHANGED (two people) |
+| 05 | Why did they want her picture in September? | NEW |
+| 06 | Will keeping her alive mean losing her? | NEW |
+| 07 | She's said it. What will she do about Ned tonight? | CHANGED (a name) |
+| 08 | What happens at six when the phone rings? | NEW |
+| 09 | Who reaches the boy first? | NEW |
+| 10 | Will she trade her testimony for Ned's son? | NEW |
+| 11 | Who will stand beside her on that boat? | NEW |
+| 12 | Is sorry enough, and who can take a boat out through that dark? | NEW |
+| 13 | Who told Mercer, and will Ned turn on her now? | NEW |
+| 14 | Can she walk in there without Dane, with Sloan still free? | NEW |
+| 15 | Will the island let him stay? And was it only Ned? | NEW |
+| 16 | Which of the four was talking to Mercer, and why did they wait? | NEW, series |
+
+## Secret map
+
+| Secret | Reader first suspects | Reader sure | Beth says it | In the open |
+|---|---|---|---|---|
+| Ned sold her | Ch 01 | Ch 06 to 07 | Ch 06: "one of mine." Ch 07: won't say it on the tower, says it at the cove | Caught in Ch 08, about 49% |
+| Russ and Tess | Ch 05 | Ch 07 | Ch 07 | Ch 07 |
+| Who the soft voice is | Ch 07 | Ch 09 | Ch 09 | Ch 15 |
+| Ned sold the kid | Ch 09 s3 | Ch 09 s5 | Ch 09 s5 | Ch 10 |
+| What the knife was for | Ch 08 | Ch 10 (the scissors) | Ch 12 | Ch 12 |
+| What Ned said in the water | Ch 11 | open until Ch 14 | Ch 13 (the sign) | Ch 14, when he holds |
+| Where Danny is | Ch 10 (Route 1) | Ch 14 | Ch 14 | Ch 14 |
+| The pencil line is the way out | Ch 03 | Ch 10 to 13 | Ch 14 | Ch 14 |
+| Who told Mercer "ten o'clock" | Ch 13 | open | Ch 16 | Book 2 |
+
+**Honest risk:** some readers will have Ned in front from Ch 01, because Ch 01 is fixed.
+
+## Danger map
+
+| Ch | Who can hurt them | What he wants | On the page as |
+|---|---|---|---|
+| 01 | The kid | To shut her up | Face, split lip, flashlight |
+| 02 | A rope; the ferry | none | A hundred feet of steel coming at her |
+| 03 | The kid | Her dead | Shots, a footprint |
+| 04 | The kid | Her dead | The dragging step overhead |
+| 05 | The kid | Her gone, so he won't have to | His face at her window |
+| 06 | The kid, then the sea | Her dead | Tin cans, a lit wall, a light they chase |
+| 07 | Mercer; the kid | A body; a way off | Mercer on the stones; a pistol two feet away |
+| 08 | Ned | His son safe; the boy warm | Hands, a blanket, a knife |
+| 09 | Mercer; the voice; Ned | Proof she's dead | A camera flash; two fingers over her throat |
+| 10 | The kid; Mercer | To get away; to silence the kid, and now her | A shot through a door; Tess's hand |
+| 11 | Mercer; Ned | Her dead if he can; his son | A rifle fired from a skiff; an old man in the water |
+| 12 | Mercer, by knife and field glasses; Ned in the wheelhouse | No ferry at all | Cut ropes; the wink of glass; Ned at her shoulder |
+| 13 | Ned; Mercer | His son; the ferry on the rocks | His hand beside her wheel; a dark shape across the harbor mouth |
+| 14 | Mercer; Ned | The ferry on the rocks; his son | The big boat; the slow turn |
+| 15 | Sloan; Cole | To keep his word about Danny; the last word | The cheap phone; the half smile |
+| 16 | No one tonight | none | The hook only |
+
+## Action map
+
+| Ch | Beth chooses | Dane chooses | What it costs |
+|---|---|---|---|
+| 01 | To call the police; to swing | To go down the hill | Her house |
+| 02 | To stay | To stay with her; to jump | Every way off |
+| 03 | To kiss him | To put her in the lit house | The window, his arm |
+| 04 | The loft; him | To stop hiding it from a jury | His caution |
+| 05 | To ask for the job; to take help | To let her | Russ's truck; the next house |
+| 06 | To bet on her people; the shortcut | To set the watch; to open his hand | The house, her faith, nearly his life |
+| 07 | To let Tess grieve; to hunt; to say it | To take her with him | Tess; her knee; Ned |
+| 08 | To be the bait | To let it be hers | Ned |
+| 09 | To play dead; to tell Tess | To sleep and give her the gun | Tess's voice |
+| 10 | Russ over being dead; to face the father | To hold fire, then to fire back | The trick; Tess's hand |
+| 11 | To lie with Danny's life; the island over Dane | To pack for her; to give back the rod | Each other |
+| 12 | The storm; the ugly landing | The record | Her hands; her pride; his post |
+| 13 | To let him in; to go; Ned at her elbow | To ask; to stay | All their cover |
+| 14 | The ledges; Dane over the wheel; Ned and the phone | The roof | A bullet |
+| 15 | To walk past him; to say yes under oath; to stand there for Ned | To ask to stay | Her privacy |
+| 16 | To ask Tess | To ask the island | Full price |
+
+They are found where they sleep in Ch 03 only.
+
+---
+
+## Clue list and fairness
+
+| Clue | Ch | Points to |
+|---|---|---|
+| "Lock your door... from your own kitchen." | 01 | Ned |
+| The man breaks in by the kitchen | 01 | Somebody knew she'd be in there |
+| Three were told; Cole holds Tess's loan | 02 | All three |
+| The caller knew the Dyers were away; Russ keeps the list | 04 | Russ (false) |
+| The two phones in the store | 05 | Tess and Russ (false, Ch 07) |
+| All three knew the north-side house | 05, 06 | One of three |
+| Russ and Tess grieve on the beach | 07 | Clears both of selling the house |
+| "They said you'd be in your kitchen!" | 07 | Ned |
+| "was it quick" | 08 | Somebody who loved her |
+| A boot shop that sells fudge | 01, 06, 13 | Where Danny is |
+| Route 1, twenty miles of motels | 10 | Where Danny is |
+| He rings on the stroke; he steps round a corner | 08, 09, 10, 11 | How he's caught |
+| Two radios over the wheel | 02, 12 | Mercer's second voice (13); he knows the island's channel (16) |
+| "I only heard tonight" | 14 | Somebody held back all week (16) |
+
+**Ned at the wheel.** For him: her breath and the blood (09), Russ's leg and the water (11), the sleeve (12), owning up to the sign (13). Against him: the kid (09), the walk to Mercer (11), the sign he hid for three days and only he can explain (13), Mercer knowing the hour (13), his son's life (13, 14).
+
+**The fudge.** Danny's room being near Dane's boot shop is a coincidence that helps the leads. It is planted three times as a joke. Police already have the right road, so the joke only picks the door.
+
+---
+
+## The knife, what Ned could still do, and the hook
+
+- **The knife** was for the hurt boy's sleeve. Sloan had asked him to do worse. The scissors were rusted shut. Shown in Ch 10, said in Ch 12.
+- **What he could still do:** give her up on a call (09), to Mercer's face (09, 11), by the sign (13), or with the wheel (14).
+- **Why he might:** Danny lives while Sloan is pleased, and nobody can find Danny.
+- **His "why," in pieces, each forced by an event:** the texts (caught, 08). Danny and the voice (the call, 09). The night runs and the money (the kid nearly killed, 10). The warning call and September (half drowned, 11). The knife (the kid asks, 12). The sign (the leaving, 13).
+- **The lawyer's face:** pictured in 03, named in 07, heard in 09, 10, 11, 13 and 14, seen in 15.
+- **The hook, in one line:** *Somebody else on this island told Mercer when they were leaving.*
+
+---
+
+## The leads and the one-talk test
+
+| Obstacle | Survives the truth because |
+|---|---|
+| The jury (03) | Both know the lawyer can use it, and both want it anyway. He pays for it in Ch 12 and 15. |
+| Taking help (05) | She needs a key, food and a ride, and won't treat her people as enemies. He thinks that could kill her. They say so. |
+| His open hand (06) | He would let go again, and she still wouldn't want him to. |
+| "Ask me in five days" (07) | She says why she won't answer. He accepts it. She answers on the fifth day. |
+| Not telling Ned about the lie (11) | Dane thinks it's wrong and says so. She thinks it's the only way, and it's her call. |
+| **The rupture (11)** | He can't live where he thinks she'll be killed, and she won't live anywhere else. Waiting for Monday doesn't help, because New Bedford came after the arrests. |
+| Ned at the wheel (13) | He may well sell her, and he's the only one who can hear the rocks. She decides with the risk said aloud. |
+
+**What changes Dane:** the fact about New Bedford makes him stop. Then he says it was wrong even if hiding had worked.
+
+**The repair, in order:** accountability (Ch 12 s2, both of them). Verification (Ch 13 s1, she looks for herself). Condition at a cost (Ch 13 s1, the doorstep). Ordinary beat (Ch 13 s1, supper).
+
+**The ordinary scene:** Ch 13 s1. **The subplot Beth doesn't resolve:** Tess. **The choice a reader would condemn:** Beth lets Tess grieve (07). Also: she gambles Danny's life without telling Ned (11), and Dane packs her life without asking (11).
+
+---
 
 ## Safer options
 
-**Ch 01–09:** unchanged (`outline-v4-pre-backhalf.md`). **Ch 10–18:** the audit answers below.
+*Each answer is an event or a spoken line in the scene named.*
 
-## Plants, one act apart (back half)
-
-| Plant | Planted | Paid |
+| Ch | Question | Answer |
 |---|---|---|
-| The kid's skiff (no lights) | Ch 01, 02 | Ch 10 (Beth: swamped at the ledges; wrecked), Ch 11 (the false alarm) |
-| The kid's rifle | Ch 09 | Ch 10, Ch 16 |
-| The kid's phone; the second number | Ch 05 / bible; Ch 10 | Ch 11 (the bait), Ch 12 (the lawyer matched) |
-| Phones only on to text | bible | Ch 11 (why ring-at-the-door fails) |
-| "Could see his light from there" | Ch 05 | Ch 11 |
-| Cole's night-run phone | Ch 01 (off page) | Ch 11, Ch 12 |
-| The September photo | Ch 05, 06 | Ch 12, Ch 16 |
-| "It comes in from offshore" / "They've got a boat" | Ch 12, Ch 13 | Ch 14 (one light), Ch 15, Ch 16, Ch 18 |
-| The Marine Patrol boat holed | Ch 09 | Ch 14 (no escort) |
-| Tess's hang-up; Russ's "Late" and "Nobody" | Ch 04, 05 | Ch 12 |
-| Russ and the kid on Cole's boat | Ch 05 | Ch 13 (the doorway) |
-| The board, the window, the shack | Ch 01, 02 | Ch 13 |
-| Gloves off | Ch 01 | Ch 13 (Russ's leg) |
-| The steering; the float gone | Ch 02 | Ch 14 |
-| Dane's lobster-boat summers | bible | Ch 14 (the knife at the right moment) |
-| Her father's pencil map | Ch 13 | Ch 16 |
-| Talk against silence | Ch 01, 03 | Ch 11 ("Talk to me"), Ch 16 |
-| The bet | Ch 06 | Ch 14, 15, 18 |
-| "Ask me in five days" | Ch 08 | Ch 14 (the fifth day), Ch 17 |
-| The captain's job | Ch 08, 09 | Ch 12, 14, 16, 18 |
-| Ned's life jacket; Ned looks back | Ch 02 | Ch 15; Ch 12, 16 |
-| The lawyer in the good coat | Ch 03 | Ch 10 (the second number), 12, 16, 17 |
-| The cost of sleeping with the witness | Ch 03 | Ch 12, Ch 17 (the prosecutor) |
-| Dane's boat; the boots | Ch 01, 08 | Ch 11, 17, 18 |
-
-**Unpriced cards:** Act 2, that the leak comes in person. Act 3, that Beth takes the rocks, and that the kid turns.
+| 05 | Why take her to the den? Why not fire or chase? | He can't tell who in the store sold her (s1). She's behind the kid, and then every step takes him away from her (s2). |
+| 05 | Why three people? | Key, food, ride (s3). |
+| 06 | Why sit outside? Why didn't they see him come? | To see who talked. One gun, two sides; the cans cover the back, and they ring (s1). |
+| 06 | Why not follow his tracks? | The laces cost a minute, and behind him is a minute late (s2). |
+| 07 | Why not stay hidden, tell Russ, grab Mercer, or take the skiff? | With the kid talking, killing her shuts nothing up (s2). Russ can't hide it (s2). Mercer's men are a shout away (s3). The storm is an hour off (s4). |
+| 08 | Why not arrest Ned at home? Why tonight? | He'd burn the phone. The kid may knock on any door (s1). |
+| 09 | Why can't they trace the phone? | Two minutes, downtown, ten thousand people (s1). |
+| 09 | Why not a photo? Why does Mercer stop? | Ned offers, and is refused (s1). Nine people are in the doorway (s3). |
+| 09 | Why didn't they look at Beth's house? | Dark, no smoke, no tracks, in sight of everyone (s3). |
+| 10 | Why does Mercer get away? | Tess is against his chest all the way, with twenty people following. Dane fires back the second he's fired on (s4). |
+| 10 | Where is Danny's phone? | Route 1, off since Tuesday, and the man has a new one. Six people are going desk to desk (s6). |
+| 11 | Why not arrest Sloan? | The minder wouldn't get his call (s1). |
+| 11 | Why must Beth still go? | Everybody else who saw it was paid, and the prosecutor won't go in with only them (s1). |
+| 11 | How does Ned get loose? | Tess needs him for the leg, and Walt faints (s1, s2). |
+| 12 | Why go out in the worst of it? | The ropes are cut (s1). |
+| 12 | Doesn't Mercer see it steer? | He has run from the weather. At dawn he sees the worst landing on the coast (s1, s3). |
+| 13 | Why not fetch her, or take Mercer? | The harbor lights are gone and the gap is full of wreckage (12 s3). One boat, four men; and if Mercer stops answering, Sloan knows (s2). |
+| 13 | Why tell four people? Why take the prisoners? | Ropes, light, radio, pier lamps (s2). The father was under the lamp (s2). |
+| 14 | Why doesn't the Coast Guard turn back at once? | Six men reported in the water. They have to look first (change 3). |
+| 14 | Why does Sloan put Danny on, and why doesn't he understand? | He wants Ned sweet before the police talk to him. He hears a father fussing (change 9). |
+| 14 | Why so fast? | They were already on that road (change 9). |
+| 15 | Why is Sloan still free? Why does he come, and why ring there and then? | "I want that phone in his hand." Staying home would look like running. That phone would go through the machine with a marshal watching. It's nine o'clock (s1). |
 
 ---
 
-## Pacing flags
+## Renumbering
 
-1. **Ch 10 is at the 2,300 ceiling** with five scenes. If it runs over, s3 and s5 compress. The heat floor of 800 is fixed.
-2. **The reader will be sure of Ned before Ch 11.** The pull at the door is how he's caught, not who.
-3. **Ch 12 is crowded** (the shot, the answers, Tess and Russ, the son, the rupture). If it runs long, Tess and Russ drop to the "Late" exchange.
-4. **A faceless enemy in the climax.** It's planted four times (Ned, the kid, the light off the point, behind them), and the kid's turn gives it a face.
-5. **Ch 14** still shares a place with Ch 02, but no longer a move: Dane cuts the line, and the danger is the wheel.
-6. **Ch 16** is boat-heavy. Use plain words; Dane's voice tells the listener where the boat is.
-7. **Ch 10 and Ch 13 fights** use different moves (the hood grab and the pistol blow at the cove; the gun hand and face down in the snow at the window).
-8. **Tics to keep out:** "low and steady," "Fair," "where I put you," counting, "eyes on the trees," a kicker line ending every scene, flat "She wanted." **[A15]** Dane's talking in danger appears only in Ch 16.
-9. **Ch 17–18 have no physical danger.** The resolution earns it.
+| Old (r1 manuscript) | New |
+|---|---|
+| 01 to 04 | 01 to 04 |
+| 05 | 05 |
+| 06, 07 | 06 |
+| 08, 09 | 05 (the job), 07 (generator, tower, boughs), 11 (Ned in the water) |
+| 10 | 07 (the cove), 09 ("Then look at it") |
+| 11 | 08 |
+| 12 | 09, 10, 11 |
+| 13 | 10, and Mercer in 09 |
+| 14 | 12, 13 |
+| 15 | 14 |
+| 16 | 15 |
+| 17 | 16 |
+
+| Keep-list item | New home |
+|---|---|
+| All of Ch 01 | 01 |
+| "She wanted them on her"; the rope and the collar; the spinning wheel | 02 |
+| The three-second kiss; the window | 03 |
+| The dragging step; "a very disappointing kit" | 04 |
+| Condoms at the counter; the photo in the hideout | 05 |
+| Asking for the job; "I was waiting on you to ask" | 05 s3 |
+| The bootlaces in the snow | 06 s2 |
+| The wave; "He opened his hand"; "He thinks we drowned" | 06 s3 |
+| "You don't get to decide what I can hold"; the dating app | 06 s4 |
+| The dark love scene | 06 s5 |
+| "I'm in love with you"; "Ask me in five days"; the ham | 07 s1 |
+| Snow dropping off the boughs | 07 s2 |
+| "That coat's never been wet" | 07 s3, paid in 15 s4 |
+| The cove fight; sinking the skiff | 07 s4 |
+| The bait text; the knocking skiff; the lantern; "Son? It's all right, son"; "He's somebody's boy, Bethie"; the knot | 08 |
+| "Then look at it" | 09 s4 |
+| The kid washing dishes; the wrench tourniquet | 10 |
+| Ned wading in, unable to swim | 11 s2 |
+| The palms; the shirt; Tess's light | 12 |
+| "Then ask fast"; "I have since the rock, when you opened your hand" | 13 s1 |
+| The whole crossing; "The steering's gone"; the radio stopping mid-word; Ned at the wheel | 14 |
+| "He tried telling me what to do once. It didn't take"; "From inside" | 15 |
+| The right boots; Ned's letter; Tess at the sink; "Ask me every night" | 16 |
 
 ---
 
-## Audit answers (back half)
+## Calendar
 
-*Ch 01–09: the round 1–3 table in `outline-v4-pre-backhalf.md` still holds; F8, F10, B5, NB1, NB3–NB5 and the back halves of F7 and F11 are retired. This table answers `reviews/outline-audit-backhalf.md` and every other question a logic audit will ask of Ch 10–18.*
+| Day | Date | Chapters | They sleep |
+|---|---|---|---|
+| 0 | Thu Nov 12 | 01 | |
+| 1 | Fri Nov 13 | 02, 03, 04 (night) | The net loft |
+| 2 | Sat Nov 14 | 04 (dawn), 05 | North-side house |
+| 3 | Sun Nov 15 | 06 | The keeper's house |
+| 4 | Mon Nov 16 | 07, 08 (night) | They don't |
+| 5 | Tue Nov 17 | 08 (to four a.m.), 09 | Over Tess's store |
+| 6 | Wed Nov 18 | 09 (before dawn), 10 | She's at the town office, he's on the ferry with the prisoners |
+| 7 | Thu Nov 19 | 11 (near three to dark) | The same |
+| 8 | Fri Nov 20 | 12 s1, s2 (night) | At the wheel |
+| 9 | Sat Nov 21 | 12 s3 (first light), 13 s1. The fifth day | Her at home with neighbors on the porch, him on the ferry |
+| 10 | Sun Nov 22 | 13 s2 (dusk to ten), 14 | At sea |
+| | Mon Nov 23 | 14 (Danny found about a quarter to one; Pruett before four), 15 (Sloan at nine, the jury at ten) | The hotel |
+| | Thu Nov 26 | 16 | Home |
 
-| Finding / question | Answer | Where on the page |
+**Weather in plain words:** storm one, Friday to Sunday. Quieter for some hours on Monday. Storm two, Monday night to Sunday afternoon, worst on Friday night, easing for a while on Saturday morning with the sea still breaking across the harbor mouth. Quiet on Sunday night until before light, **with thick low cloud the whole time**. Storm three after that. High water on Sunday is about nine, so there is still plenty over the rocks at ten. Sunset on Thursday is a little after four.
+
+---
+
+## Audit index
+
+| Item | Scene | The line or event that answers it |
 |---|---|---|
-| **A1 (blocking):** the night above the kid's cove | The storm hits as they climb, and the shore path back is two hours in the dark along rocks the kid could shoot down from. The kid's blood went east and inland ("He won't come back to a boat with a hole in it, toward a man who's got his rifle"). Dane wedges the one door and keeps the rifle by the bed. In the heat scene he won't lie with his back to the door, and she turns him so he can see it. The bait needs them in this house. | Ch 10 s3, s4 |
-| **A2 (blocking):** why not take the skiff | Beth: "He'd have been swamped at the ledges. An hour across is the ferry. In that, it's three, and the storm's here in one." / "He was going to try." / "He's got nothing to lose." | Ch 10 s2 |
-| **A3 (blocking):** Russ at the door | Dane tells Russ, twice, to bang from the side, behind the chimney stone. Russ steps square into the doorway anyway to talk the kid out, because he worked beside him for two summers. It's his choice and his cost. "You said the side." / "I did." | Ch 13 s1–s3 |
-| **A4 (blocking):** no escort at sea | The Marine Patrol boat on this stretch is the one holed on Tuesday, and after an officer was shot the state won't send the next nearest out at night into what's left of this sea. The Coast Guard won't come for a boat that hasn't done anything; if it comes at them, that's a distress, and they'll come from an hour off. Said in front of her the minute the boat is seen, then restated in one line in Ch 15. | Ch 14 s3; Ch 15 s2 |
-| **A5 (blocking):** Ch 10 reruns the Ch 04/07 template | All three options: (a) she's hurt (knee laid open on the stones) and Dane tends her with the trauma kit; (b) her key, no breaking in; (c) she starts it at the door, before the stove is lit. The gloves-off beat moves to Ch 13. | Ch 10 s2–s4 |
-| A6: no physical danger in Ch 11–12 | Ch 11: the false alarm at the wrecked skiff. Ch 12 s1: the kid fires from the trees on the east road; they go into the ditch; Dane fires back; the kid runs toward the village, which is why he's at Beth's house. | Ch 11 s2; Ch 12 s1 |
-| A7: the third pull-her-clear | Cut. Dane calls the bar-tight rope and cuts it at the right moment. The new risk is at the wheel: the steering jams toward the rocks, and her palms are torn holding it. | Ch 14 s2 |
-| A8: too many speaker calls | Two on the page in the back half: Ch 12 s3 and Ch 14 s3. Ch 10's call is a reported text. In Ch 12 s2 Dane calls Portland police himself. Ch 15's call is cut and its facts are in Ch 14 s3. | Ch 10, 12, 14, 15 |
-| A9: the reversal reads as giving in | "I still think you should go. It was never mine to say." He keeps his view and gives up the decision; she answers with the risk priced in. | Ch 14 s3 |
-| A10: the lawyer's channel | The kid's phone has a second number that called four times since the beach and never texted. On Wednesday it texts Ned's phone, and Dane matches the two. | Ch 10 s2, s5; Ch 12 s2 |
-| A11: where Ned's phone came from | Cole gave it to him two years ago for the night runs; it's the only number Cole ever called him on. | Ch 12 s1 |
-| A12: answering against orders | The boss: "Don't answer it without me." Dane texts her the plan and waits for "Go." | Ch 10 s5; Ch 11 s1 |
-| A13: why not ring at each door | He rang at a quarter past two and the leak's phone was off. It's only on to send or to wait for an answer, and the bait gives it something to answer. | Ch 11 s1 |
-| A14: the lawyer free until Monday | A text from a phone in nobody's name plus Ned's word won't arrest a lawyer; the kid's sworn statement is the second witness that will. *(For the domain checker.)* | Ch 14 s3; Ch 17 s1 |
-| A15: the talk tic spent early | Ch 10: he reads the trail in silence and gives one order. Ch 13: two lines to the kid. "Talk to me" stays in Ch 11. The full running talk is in Ch 16 only. | Ch 10, 11, 13, 16 |
-| A16: Ch 15 logistics a day late | Moved to Ch 14 s3. Ch 15 s2 opens on the search already under way, and Ch 15 s1 has the one light in the window under the ham. | Ch 14 s3; Ch 15 |
-| A17: a one-hour crossing takes six | It's a crawl in what's left of the sea, three hours at best the short way, and the chase drives her the long way round the point. | Ch 15 s2; Ch 16 s1 |
-| A18: how a juror knows | The prosecutor asks, to get it on the record before the defense raises it at trial. *(For the domain checker.)* | Ch 17 s1 |
-| A19: the suspect list twice | Ch 10 s1 caps Ned at four lines; Ch 10 s5 gives the texts on the page and two sentences of deduction, and the rest is Beth's face. | Ch 10 s1, s5 |
-| A20: "no lights" names two boats | "No lights" is the kid's skiff only (Ch 01). The big one is "the big boat" or "the boat showing one light." | All |
-| A21: smoke at dusk | He lit it half an hour early because he's been bleeding a day and a night and the cold is winning, and Dane reads that as weakness. | Ch 13 s1 |
-| A22: the testimony retells Ch 01 | It's one sentence, then the prosecutor's question. | Ch 17 s1 |
-| A23: small errors | Three texts plus the fourth at two; "two days late"; "everyone he has wronged"; the boat seen off the point past the harbor mouth; Beth asks for Ned in the cabin and Dane agrees to her face; a life jacket on the kid too; a spring trial ahead. | Ch 10, 15, 16, 17 |
-| Why go after the kid at dusk? | He's hit, the trail holds, and it's the one night he's weaker. | Ch 10 s1 |
-| Why doesn't Dane chase him? | The kid just went for Beth, and she's down and cut. | Ch 10 s2 |
-| How do the texts clear the boss? | The boss knew the lighthouse, and it was never sent. The Marine Patrol never knew the north-side house. | Ch 10 s5 |
-| Is the leak warned? | No. The two a.m. text shows it. | Ch 10 s5 |
-| Why does the leak come in person? | It's the kid's own number; he heard "I think I hit him"; he's Ned. | Ch 11 |
-| What if the kid comes back? | Named out loud; the false alarm is the skiff on the tide; the kid is inland. | Ch 11 s1–s2 |
-| Ned's son? | Ned gives the address; Portland police reach him in eleven minutes. | Ch 12 s2 |
-| How do they know where the kid is? | He ran toward the village from the east road, and there's smoke from her chimney. | Ch 12 s1, end |
-| Why first light? | In the dark he knows the house and they don't. | Ch 13 s1 |
-| Why the window? | The back door is boarded, Russ is at the front, and Beth told Dane where to stand. | Ch 13 |
-| Who guards the prisoners? | Tess with the shotgun and Russ from the couch; Dane checks them. | Ch 13 s3; Ch 14 s1 |
-| Why take the ferry off the pier at the storm's peak? | Steel on bare stone: it's holed by morning. | Ch 14 s1 |
-| Why not wait until Tuesday? | Cole walks at two Monday. | Ch 14 s3 |
-| Why bring the prisoners? | Nobody is left ashore to guard them. | Ch 15 s2 |
-| Why is Ned in the cabin? | Beth asks, because he knows the ledges; Dane objects and agrees, and cuffs him to the rail behind her. | Ch 15 s2 |
-| How does the big boat know? | The whole coast knows the window, and the lawyer knows she has to be in Portland. It waits off the point. | Ch 14 s3; Ch 16 s1 |
-| Why at sea? | A lost ferry looks like the storm. | Ch 16 s1 |
-| Why not turn back? | The harbor mouth, where she has to slow, with the big boat between her and it. And Monday. | Ch 16 s1 |
-| Why the ledges? | Her father's map, eleven years of watching, and Ned at her shoulder; the big boat follows blind. | Ch 13 s3; Ch 16 s2 |
-| Why hand Ned the wheel? | They're clear, he's the only one who can hold it, and everyone he has wronged is aboard. Dane frees one of his hands. | Ch 16 s3 |
-| Why does the kid talk? | His own people shot at the boat he was cuffed in. | Ch 16 s3 |
-| Where does the big boat go? | Off into the dark; the Coast Guard finds nothing. Book 2. | Ch 16; Ch 18 |
+| B1 | 05 s3 | "One of them is driving us to it." |
+| B2 | 07 s2 | "He couldn't keep it off his face." |
+| B3 | 09 s1, s3 | "I've seen a lot of pictures, Captain." Nine people in the doorway. |
+| **B4** | 09 s1; 10 s6 | "On for two minutes. Downtown." Then: "Off since. He'll have given the man a new one." |
+| B5 | 09 s3, s5 | Beth asks Ned straight out, and he lies well. |
+| B6 | 10 s3, s4 | "So he doesn't get back." Then Tess against his chest. |
+| B7 | 10 s6 | "Travel is so hard on families." |
+| B8 | 11 s2; 12 s1, s3; 14 change 4 | Ned tells Mercer alone. Mercer runs from the weather. The bad landing. "A mended wheel. I only heard tonight." |
+| B9 | 10 s6; 11 s1, s2; 13 s2 | The ferry, one door. "Stay on him, Walt." He faints. "You want to be here in the morning when I'm not?" |
+| B10 | 11 s2 | The skiff comes in every dusk, in sight of that window. |
+| B11 | 11 s1; 15 s2 | "Everybody who saw what was in that truck got paid for it, Beth." |
+| B12 | 13 s2 | Four jobs, told at nine. |
+| B13 | 12 s3; 13 s2 | Dead lights and wreckage. "One boat, four men." "The minute he stops answering, Sloan knows why." |
+| B14 | 14 change 9 | Ned's own voice, whispering, and nearly true. |
+| N1 | 14 change 9 | "Are you eating, son?" "There now." Eleven minutes. |
+| N2 | 10 s6; 11 s1; 15 s1 | "I always ring when I say." He steps round a corner. "He'll say he's come to see his client." |
+| **H1** | 14 change 3 | "We can't leave till we've looked. Call it an hour." |
+| H2 | 13 s2 | Joan walks the father home well before nine. |
+| H3 | 13 s2 | "You saw her land it." |
+| H4 | 11 s1 | "Walt can't look at a cut finger." / "He can look at Ned." |
+| H5 | 14 change 4; 16 change 2 | "I only heard tonight." "They held out till Sunday night, and then they didn't." |
+| H6 | 15 s1 | The side window past the guard's desk. |
+| H7 | 15 s1 | The blanket is over Danny's head. |
+| H8 | 10 s6 | "He didn't get up." |
+| Ned's money | 10 s6 | "He paid me. I took it. It went on Danny." |
+| R1 to R9 | as in round 3 | 06 s1, s2; 09 s1, s3; 13 s2; 15 s1, s3 |
+| O1 to O14 | as in round 2 | 05 s1; 07 s2; 08 s1; 09 s1 to s3; 10 s2; 12 s1, s2; 13 s1; 14 change 9; 15 s1 |
 
 ---
 
-## For the author's next bible review (the orchestrator can't edit the bible)
+## Domain check: every item settled
 
-1. **Content note (World rule 1):** one fire, not two; no suicide attempt. Near-drowning stays.
-2. **CASE FACTS, the leak table and Ned's answers:** replaced by this outline's traitor's path. Ned's answers are given under fire on the east road (Ch 12 s1) and include "it comes in from offshore." His phone is Cole's night-run phone.
-3. **CASE FACTS, other facts:**
-   - The kid's phone is taken in Ch 10 and has a second number, the lawyer's.
-   - The lawyer is free until Monday for want of a second witness.
-   - The kid fires on the east road (Ch 12) and is caught at Beth's house (Ch 13).
-   - The Marine Patrol boat holed on Tuesday is why there's no escort.
-   - The prosecutor asks about the relationship.
-   - A trial in the spring.
-4. **Injuries:**
-   - Beth: a knee laid open on the stones (Ch 10). Palms torn by the jammed wheel (Ch 14), taped through Ch 17. No burns for Beth or Tess.
-   - Russ: shot in the thigh in Ch 13, in the doorway, by his own choice.
-   - The kid: hit at the beach, caught in Ch 13.
-   - Dane: a scalp cut (Ch 10) and the rib graze (Ch 16).
-5. **World rules 8 and 17:** the new climax, with nobody in the water.
-6. **World rule 13:** Dane's second swear is in Ch 10 s2 (the pistol at Beth).
-7. **Boats are "it."**
-   - Ned's Ch 16 line becomes "I've got it, Bethie. Go." Beth's Ch 18 line becomes "It'll take up in a week. Till then you bail."
-   - Ned's sample line "She'll go when she goes, Bethie. Boats don't read the calendar" needs the same change.
-   - Check the bible's prose for "she/her" meaning a boat.
-8. **Characters:**
-   - Beth's secondary condemnable choice is the bait (Ch 11).
-   - Dane's primary condemnable choice is Ch 12 s3. His reversal in Ch 14 keeps his view.
-   - Russ gains a want on the page: to talk the kid out (Ch 13).
-   - Beth closes up summer houses in October.
-   - Flag 2 (Ned at the wheel) is now Ch 15 s2 and Ch 16.
-9. **Locations:**
-   - Retire the church, the old schoolhouse and the boathouse as trap sites.
-   - Add the east cove, the Pruett dentist's house (Beth's key), Beth's chimney and pantry-door map, the east road, the ledges off the point, and the big boat showing one light.
-   - The Dyer house is on the point across the harbor.
-10. **Where they sleep:** as in the calendar. Still eight places.
-11. **Numbers ledger:**
-    - Retire "places in the trap" and "hours at the window."
-    - Texts from the leak's number: three, plus a fourth at two. Four calls from the second number. Eleven minutes to Ned's son.
-    - A crossing of three hours at best the short way.
-    - Dane fires on the island at the beach (Ch 09) and the east road (Ch 12), and at the big boat (Ch 16).
-12. **Speaker table:**
-    - Retire: the trap and church lines, "I'm going down. Say go," "Who came over the stern," and "I've got her, Bethie. Go."
-    - Add: "Every night so far the kid's picked the place. Not tonight." (Dane, Ch 10); "He'd have been swamped at the ledges…" / "He's got nothing to lose." (Beth, Ch 10); "Now there's one way off this island." / "And it's my boat." (Dane / Beth, Ch 10); "Door first." (Dane, Ch 10); "Nobody on this island lets a boy bleed to death in the snow." (Beth, Ch 11); "Talk to me." (Beth, Ch 11); "Son? It's all right, son." / "He's somebody's boy, Bethie." / "I could see his light from there." (Ned, Ch 11); "It comes in from offshore." (Ned, Ch 12); "Late." / "Later than that." / "Not one word, Calloway." (Beth / Russ / Tess, Ch 12); "You said the side." / "I did." (Russ / Dane, Ch 13); "You put the mugs away wrong." (Beth, Ch 13); "They've got a boat." (the kid, Ch 13); "I'm good at exactly this." (Dane, Ch 14); "I still think you should go. It was never mine to say." (Dane, Ch 14); "There may be a boat out there. I'm asking." (Dane, Ch 15); "I'm going up top. Say go." (Dane, Ch 16); "Alton's way, Bethie." / "I've got it, Bethie. Go." (Ned, Ch 16); "It'll take up in a week." (Beth, Ch 18).
-13. **Tess not forgiving Beth:** because of the list, the records and Russ on Beth's step.
-14. **Series hook:** the big boat acts in the climax and gets away. "Where the drugs come from" widens to Ch 12–18.
+*Numbers are the checker's, from `research/domain-check-v5.md`.*
 
-## Audit round 2 fixes (orchestrator, Nov 5; binding on every back-half beat sheet; closes the logic gate)
+| # | Verdict | Settled in | How |
+|---|---|---|---|
+| 1 | LICENCE | 09 s1, 10 s6, 11 s1 | The answer comes half an hour later. One figure: two minutes. A car on Route 1, three towers. Desk to desk, out of uniform. "They've watched him make two of those calls." |
+| 2 | HOLDS | 11 s1 | The prosecutor is the one who waits |
+| 3 | LICENCE | 15 s1 | "The judge signed it at seven. I want that phone in his hand." |
+| 4 | HOLDS | 09 s1 | Ned nods to being recorded |
+| 5 | LICENCE | 08 s1 | *I've got the prosecutor on the other line. Go.* |
+| 6 | LICENCE | 11 s1 | The prosecutor's choice, never the law |
+| 7 | **WRONG, fixed** | 10 s4 | Mercer's man fires first |
+| 8 | HOLDS | 11 s2 | None needed |
+| 9 | LICENCE | 10 s6, 11 s1 | The strap is off at half past eight, within two hours. Russ tried to stand on Thursday |
+| 10 | LICENCE | 09 s1, s3 | "She was wedged in the rocks." Lantern behind Ned. Dry flour. Ice holds her lashes. The shiver |
+| 11 | HOLDS | 10 s6 to 16 | Splint and sling, then plaster |
+| 12 | LICENCE | 06 s3, s5 | A mouthful only. She sits him up and listens to his chest first |
+| 13 | HOLDS | 15 s4 | "They took a picture of my lungs and let me go." |
+| 14 | LICENCE | 12 s1 | A patch. Walt and Beth fit it under the deck. The spare tiller went with the float |
+| 15 | HOLDS | 12 s3 | Slow, nose first |
+| 16 | LICENCE | 13 s1, s2; 14 | Thick cloud. The moon is up there and none of it gets through |
+| 17 | HOLDS | 14 | None needed |
+| 18 | LICENCE | 12 s3 | Wreckage in the gap, and the sea still breaking there |
+| 19 | LICENCE | 13 s2 | "One boat, four men. He's got rifles." |
+| 20 | HOLDS | 13 s2 | "We've got to take that. Hold where you are." |
+| 21 | **WRONG, fixed** | 02, 12 s1, 13 s2, 14 | Two radios. The cry comes on one, the easy voice on the other |
+| 22 | LICENCE | 12 s1, s3; 11 s2 | Gone on the worst night, back at dawn. The skiff keeps to the sheltered side |
+| 23 | LICENCE | 14 | One bar, close to the point |
+| 24 | LICENCE | 15 s1 | The man with the newspaper is a deputy |
+| 25 | **WRONG, fixed** | 15 s1 | Lawyers can bring phones in. This one would go through the machine with a marshal watching |
+| 26 | **WRONG, fixed** | 15 s1 | No pillar and no steps. Round the corner of the building. "Somewhere up the hill a clock strikes nine." |
+| 27 | LICENCE | 15 s3 | Asked twice; the jurors voted; the cuffs come off at the door |
+| 28 | LICENCE | 11 s1; 10 s6 | A judge over Dane's phone on Thursday, and a lawyer each. Ned dresses the kid's arm |
+| 29 | LICENCE | 15 s3 | The back elevator is out. "Keep walking." Beth speaks first |
+| 30 | HOLDS | 15 s1, s3 | One deputy beside her, then a few steps down |
 
-From `reviews/outline-audit-backhalf-r1.md`. Outline fix budget is now spent; these are applied as rules rather than a fourth revision.
+**Two facts the checker hasn't seen, both added by the last audit:**
 
-- **N1 (blocking, closed here):** in Ch 14 s3 Dane says plainly that the harbor mouth is white water until Sunday evening and the next front arrives before light Monday: "Sunday night or not at all." The Marine Patrol line drops "at night": the state won't send its next boat into a shooting. The night crossing is forced by the weather, not chosen.
-- **F5 leftover:** cut "That's what she'd been waiting for." First aid is never the way into bed.
-- **N2:** Ch 10 s3 runs about 400 words and is never the scene that gets compressed.
-- **N3:** Ned checks his phone every half hour while he waits for an answer; say which phone Dane rings from (his own, then the kid's).
-- **N4:** the Ch 10 house has a front and a back door; no "the one door".
-- **N5:** Tuesday night the east road is watched from the kid's woods, so they keep to the shore; Wednesday Dane walks the woods because the blood trail is fresh and the kid is hurt. Ned comes by the road, an hour.
-- **N6:** after the kid runs toward the village (Ch 12 s1), Dane has Russ warn the village by radio and sit on Beth's road; the kid gets past him by the shore.
-- **N7:** Beth waits somewhere other than the fish shack.
-- **N8:** Beth holds the cuff key in Ch 16.
-- **N9:** the Coast Guard is called and arrives as the dark boat limps off, too late to matter.
-- **N10:** Ch 14 s3 is a scene with an event; the boss's facts come in two lines inside it.
-- **N11:** "I'm asking" at most twice in the back half; "in her/his head, plainly" never.
-- **N12:** the Ch 12 s1 ambush must not repeat Ch 09 (no tree line, no boat): a single shot on an open road, Ned in the ditch.
-- **Every boat is "it",** including in quoted bible samples ("It'll go when it goes, Bethie").
-
-### Ch 12 beat-sheet carry-forwards (orchestrator, Nov 6; binding on Ch 13)
-- Ch 13 s3: Dane uses "the ferry's first-aid box" (Ned brought it to the dentist's house); the trauma kit ran out of gauze in Ch 10.
-- Russ sits on Beth's road from about seven to dusk on the Ch 12 day; Dane guards Ned at the town office; Tess goes back to her store. Ch 13 must bring Russ in off the road overnight.
-- The second number is Cole's lawyer: Ned's phone shows one incoming call from it the morning after, and Ned names him.
-
-### Ch 13 beat-sheet carry-forwards (orchestrator, Nov 6; binding on Ch 14–18)
-- The kid's wrists are tied with long cable ties from Tess's hardware shelf (Dane has no cuffs; Russ's pair is on Ned). Ch 14 s1 and Ch 15 s2 say "the kid with his wrists tied", never "in cuffs". Ned keeps Russ's cuffs (Ch 15 needs them for the rail).
-- Beth waits in Russ's truck at the foot of the lane, not the fish shack (N7). Her term, agreed to his face at 4 a.m.: "If anybody bleeds, I'm coming up."
-- Russ was radioed in off the road at dusk on Wednesday; the snow did the watching overnight.
-- Beth uses the ferry first-aid box's last dressing on Russ; it is empty for Ch 14, where Dane wraps her palms in his shirt.
-- During the raid Ned is cuffed to the town office back-room pipe; Tess leaves him at the shot. Russ's shotgun ends with Tess, who guards the prisoners with it.
-- Nobody on the island knows the kid's name.
-
-### Ch 14 beat-sheet carry-forwards (orchestrator, Nov 6; binding on Ch 15–18)
-- The steering jams because the rod from the wheel's gear to the rudder, bent in Ch 02, was straightened in the co-op's vise (no new one on the island); Beth warns before they cast off that it might bind. Ch 15 must say plainly that Beth spent Saturday on the rod; Ch 16 may use the fear of it inside the ledges, with no second jam. (Domain check at manuscript stage: rod linkage vs hydraulic steering on a 1989 ferry; fallback wording in chapter-14/beats.md.)
-- Tess lights the rocks with the fire truck's big light all night from the harbor road, says nothing on the radio, and drives away at first light. Russ guards the prisoners from the couch with the shotgun that night. Tess still isn't speaking to Beth (Ch 15 "She's not talking"; Ch 18).
-- Ch 14 is the first use in v4 of "Dollar says" (cap 4) and of "I don't bet" (cap 2): one each left for later chapters.
-- Beth's palms are torn by the wheel (no burns). Dane wraps them in his shirt ("That was my good shirt." / "You don't have a good shirt.").
-- Ch 15 s2 must restate the boss line cut from Ch 14 s4: a text from a phone in nobody's name and Ned's word won't arrest that lawyer, and the kid isn't talking.
-- (Ch 13 fix round) Dane rang the Coast Guard for Russ; "We'll fly when the icing clears." Binding on Ch 14–18: the icing does not clear before Monday (the same weather that grounds the helicopter is why Beth must go by ferry, "Sunday night or not at all"); Russ's bleeding stays stopped and he waits on the town office couch; he is flown out after the climax (Ch 17 or 18 may say so in one line). The kid fired twice in Ch 13 (through the door; into the snow by Dane's head).
-
-### Ch 15 beat-sheet carry-forwards (orchestrator, Nov 6; binding on Ch 16–18)
-- Plot change accepted under the author's Oct 29 standing instruction (reported to the author): Russ and Tess stay ashore. Russ waits on the town office couch for the Coast Guard flight when the icing clears on Tuesday; Tess stays with him and the shotgun. The prisoners (Ned and the kid) cross on the ferry because Tess can't nurse Russ and guard two men, and the kid ashore would draw the boat's men to Russ. Ch 16 s3 "everyone he has wronged is aboard" becomes "her and the boy he sent after her". Ch 17 or 18 says in one line that Russ was flown out Tuesday.
-- The public yes: Beth tells Russ and Tess herself, before Dane asks, that he's going to ask her something and she'll say yes, "so nobody ever says it for me." "Can I kiss you? I'm asking." / "Yes. Come here." Tess walks out; Russ: "Well." The Ch 12 rupture is settled face to face in Ch 15 s1.
-- "I'm asking": Ch 15 uses one; Ch 17 has the last.
-- "Dollar says": 2 of 4 used (Ch 14, Ch 15); Ch 18 may use one. "I don't bet": 1 of 2 used (Ch 14); one left for Ch 18.
-- "Bethie": Ch 16 keeps only "I've got it, Bethie. Go."; the other becomes "Alton's way. You've seen it on the door."
-- Dane cuts one of the kid's ties and re-ties it over a life jacket. Ned is cuffed to the rail; Dane puts the cuff key in Beth's pocket (N8 plant for Ch 16). Russ's handheld radio goes to Dane.
-
-### Predictability note (orchestrator, Nov 6; binding on Ch 16–18 beats)
-The Ch 14 cold reader predicted, at 60–90%: she testifies; she runs her father's line through the rocks; she says yes and Dane moves to Maine and buys the boat; the rod sticks again; Ned gets a grace note; the fishing boat attacks. Keep the outline's outcomes, but each of Ch 16–18 must turn at least one of these in a way the reader doesn't see coming (how it happens, who does it, what it costs). The rod does not stick again (fear only). Don't quote earlier plants back in narration, don't re-gloss terms the book has defined, and vary chapter endings (not another single ominous image).
-
-### Ch 16 beat-sheet carry-forwards (orchestrator, Nov 6; accepted under the Oct 29 standing instruction, reported to the author)
-- The turn: the big boat can hear the ferry's radio. Dane asks on the air, "Beth. Can I tell them about the steering?" She can feel the steering is fine and says "Tell them." He says "Her steering's gone." She lets the ferry drift toward the rocks; the big boat comes in close to board; she turns into the narrow way inside the ledges; it follows blind and hits; it limps off under its own power. The rod never sticks. (Writer: Beth knows it's a lie because the wheel is fine under her hands; don't claim a lying tell for Dane that the book hasn't set up.)
-- Ned has never taken the route ("Alton's way. You've seen it on the door." / "Never. He never took anybody."). Beth runs it from the pantry-door drawing; Ned calls the breaking water by ear.
-- Dane is hit up top (a bullet line along his ribs). Beth uncuffs Ned with the key from her pocket to free her hands; Ned cuffs himself back to the rail unasked.
-- One unnamed man on the big boat's radio, two lines plus "You talk a lot, Marshal." / "Everybody says so." (Book 2 face.)
-- The ledges on the point side of the harbor mouth run out along the point about a mile; the pencil route runs inside them, close to shore.
-- The kid gives his statement in the captain's cabin.
-- Ends: Dane on the stretcher at Pruett about four, "Ten o'clock. Will you go in without me?" Her answer is not on the page. "Bethie" reaches 10 of 10 ("I've got it, Bethie. Go."); "your marshal" spent ("Your marshal?" / "Talking.").
-
-### Ch 15 reader-fix carry-forwards (orchestrator, Nov 6; binding on Ch 16–18)
-- The love question stopped stalling: in Ch 15's public-yes scene Beth answers Dane's Monday "I'm in love with you" in front of Russ and Tess: yes, since the rock. What is still owed in Ch 17 is Dane's "I'll tell you on the other side" (what he wants: the Maine office, a worse boat, her) and Beth's "Will you stay? I'm asking." Ch 17 must not re-stage her love answer as new.
-- Dane found a switched-on phone taped under a truck on the car deck (how the big boat tracked the ferry) and switched it off. In Ch 16 the big boat tracks them by eye and by listening to the ferry's radio.
-- Before casting off, Beth said plainly she'd run inside the ledges, close to the point, if the boat came at them.
-
-### Ch 17 beat-sheet carry-forwards (orchestrator, Nov 6; accepted under the Oct 29 standing instruction, reported to the author)
-- Cole's lawyer is arrested in the courthouse lobby on the kid's sworn statement from dawn ("I hear the marshal's been keeping you warm." / "Yes. I'll say so in there.").
-- A juror asks whether Dane ever told her what to say ("He tried telling me what to do once. It didn't take."). Domain check at manuscript stage: federal grand jurors may question witnesses.
-- Beth asks "Will you stay? I'm asking." before she'll let Dane show her the vote; she hears it second (*Voted to send him to trial. He stays in.*).
-- Dane admits he's looked at boats for two years because he wanted out of the job; now he wants a worse boat tied up where she can see it from the ferry. "Can I be the one who watches it anyway?" / "Yes. From inside."
-- Dane's eleven stitches are on his left ribs. Beth pays for the hotel.
-- Coda: Russ's text (flying out in the morning if the icing lifts, Tuesday); Tess says Thanksgiving is at Beth's and "it isn't forgiveness." Ends: "Will they let me off the boat?" / "Ask them." Ch 18 confirms Russ's flight in one past-tense clause.
-
-### Ch 16 cold-read carry-forward (orchestrator, Nov 6; binding on Ch 17–18)
-- The New Bedford risk must be faced, not dropped: Ch 09/12 said Cole's people burned a witness's house after she testified, and the big boat got away. Ch 17 or 18 answers it plainly in a line or a short exchange (what is different now: the lawyer arrested and talking, the kid's statement, the boat's owners named to the Coast Guard; Dane's job is to watch the door anyway), without promising she is safe forever (Book 2 hook).
-- Her father is named Alton (first named in Ch 16).
-
-### Ch 18 beat-sheet carry-forwards (orchestrator, Nov 6; accepted under the Oct 29 standing instruction, reported to the author)
-- Ned's letter from jail: he has taken his name off his letter for her to the board, because a word from him would now cost her the job. Tess had already written to the board on Tuesday, unasked, and still hasn't forgiven her. The board's decision is June; Beth runs the ferry for the board until then.
-- Dane's boat is the Pruett boat he was driving to see in Ch 01; bought by phone Tuesday, brought across on Beth's car deck Wednesday, on Russ's empty mooring. A wooden lobster boat (not the brief's fiberglass Webbers Cove).
-- Book 2 fact: the kid swore he never put the phone behind the bait truck's wheel, so somebody on Cutter did.
-- New Bedford was answered in Ch 17 on the bench; in Ch 18 Russ's question gets only the short callback ("Not always. So I watch the door."), not the list again.
-- Dane: medical leave until he starts at the Maine office in January; his gun still in Portland; he plugged the bullet hole in Beth's door and put a bolt on it; he lives in Beth's house. Russ flown out Tuesday, home on her ferry Wednesday night with a cane.
-- Ends: "Your ten days are up, Marshal." / "So. Are you any good at your job?" / "Ask me every night."
-
-### Part A carry-forwards for the back-half rebuild (orchestrator, Nov 6; binding on new Ch 12–17)
-- Ch 02: Beth told Ned (wheelhouse), Tess and Russ (at the store) on Thursday night. Tess said sleep on it; Russ said he'd call the troopers in the morning.
-- Ch 03: Russ talked low on his phone at the end of the porch at ten and pocketed it when he saw Dane. Ch 12's Russ confession should point at that call ("I told her, Friday night, from my porch").
-- Ch 08: the boss chose three o'clock as the test ("it came off one of three phones, and I'll have all three phones' records"); "Portland was seven days off" is cut.
-- Ch 09: Ned no longer confesses to night runs; he guessed and let himself not know; his son is on drugs in Portland since the summer. So Ch 12 is the reader's first word of night runs and Cole's phone: it must read as part of the reveal, plainly.
-- Ch 09: Tess sent the boat to the north rocks on the radio before Beth signaled; "Tess has known where I'd go since we were six." Innocent; no payoff required.
-- Caps after Part A: "Dollar says" 4 of 4 (Ch 06, 14, 15, 18) and "I don't bet" 2 of 2 (Ch 06, 14). The merged Ch 14 keeps at most what it needs; nothing new. Russ's cap gesture only in Ch 04 (cut it in Ch 12 and 18). "A teenager's knots" only in Ch 02 (cut it in Ch 14 and 15).
-## Manuscript revision (Nov 6, author-approved): Ch 12–17
-
-*Story-architect, Nov 6, 2026. The author approved Part B of `reviews/revision-brief.md` on Nov 6 ("Full fix"). This section is built from:*
-- *the revision brief (Part B is binding);*
-- *the Part A carry-forwards above ("Part A carry-forwards for the back-half rebuild");*
-- *`reviews/pull-curve.md` (the stop at Ch 12, about 66%);*
-- *`manuscript-reader-notes.md`;*
-- *`reviews/manuscript-audit.md` (F1, F3, F5, F7, F8, F10, F12, F15, F17, F18);*
-- *`reviews/manuscript-continuity.md`;*
-- *`genre-maps/romance.md`;*
-- *`manuscript.md` (Nov 6 build).*
-
-*Line numbers are `manuscript.md` line numbers in the Nov 6 build. Part A didn't touch Ch 12–18, so those numbers still point at the current text. Everything above this section stands unless a line below replaces it, and where the two disagree, this section wins for Ch 12 onward.*
-
-*The outcomes don't change. Beth and Dane win and end up together. Ned is the leak. The climax happens inside the ledges, and she testifies to the grand jury. The HEA is at Thanksgiving, and the Book 2 hooks stay: the big boat that got away, the phone somebody on Cutter planted, and Russ and Tess.*
-
----
-
-### The book becomes 17 chapters
-
-| New | Old | Title | POV | Words | Runs to |
-|---|---|---|---|---|---|
-| 12 | 12 (rebuilt) | The Hold | Beth | 2,150 | ~65% |
-| 13 | 13 (one new scene) | Her Father's Kitchen | Dane | 2,100 | ~71% |
-| 14 | 14 + 15 (merged) | The Wheel | Beth, then Dane | 2,300 | ~77% |
-| 15 | 16 | Inside the Ledges | Beth | 2,200 | ~83% |
-| 16 | 17 | In the Room | Beth, then Dane | 2,000 | ~94% |
-| 17 | 18 | Full Price | Beth | 1,700 | 100% |
-
-**Ch 12–17: about 12,450. Book: about 36,500,** with Ch 01–11 at about 24,100 after Part A. The writer runs ±10%.
-
-**POV.** Ch 14 switches from Beth to Dane at the scene break before the public yes, the way Ch 01 and Ch 16 switch. From Ch 14 on, the even/odd rule gives way to "the climax is Beth's." Every chapter and every switch still names the viewpoint character in its first sentence.
-
-**Genre-map beats after the change:**
-
-| Beat | Required | Lands |
+| Fact | Scene | If it's wrong, use this |
 |---|---|---|
-| Rupture | 65–78% | Ch 12 s4 (~64–65%) |
-| Repair: accountability and verification | 75–88% | Ch 14 s3 (~74%). "Cancel it," and he cancels it in front of her. |
-| Repair: condition | | Ch 14 s3, straight after |
-| Repair: the ordinary beat, and the public yes | | Ch 14 s4 (~75%) |
-| Relationship point of no return | ≥ 60% | Ch 14 s3 |
-| Declaration | 88–95% | Ch 16 s3 (~89%) |
-| HEA | last 5% | Ch 17 |
-
-*Pacing flag:* the rupture and the repair both land about 1% early, because the cut middle pulls everything after Ch 11 forward. I'm accepting that rather than padding the book. If Ch 12 runs long, both move back into their bands.
+| The Coast Guard would finish a first search for six men before turning back to a ferry under fire | 14 change 3 | They turn at once, and the false call had put them an hour north before the ferry cast off. Mercer's call then comes at half past nine, and Beth goes anyway |
+| Officers already on that road could have Danny out of a motel room in eleven minutes | 14 change 9 | Dane says "They're outside his door," and the good news comes as Pruett's lights come up |
 
 ---
 
-### What the rupture is now (B1)
+## Notes for the next agents
 
-**The act.** On Tuesday night, at the dentist's kitchen window, Dane texted his boss about the kid's phone with the screen turned so Beth could read it (Ch 10, line 2137). A few minutes later he sent a second text, and he didn't turn the screen for that one:
-
-*After Monday ask the AUSA for the material-witness hold. She doesn't go back on that ferry.*
-
-The boss agreed. On Monday at two, after Beth testifies, the prosecutor will ask the judge for a material-witness warrant. Beth would be held in Portland, under guard, until the spring trial, or until she signs for witness protection.
-
-**Why he did it.** Since Ch 01 Dane's method has been to ask, and every time he has asked, Beth has spent her own life. She told her three about the north-side house, and it burned. On the tower (Ch 08, after Part A) he wanted to tell her people five o'clock and bring the boat at three. His boss overruled him for her test, and Beth wanted her people told the truth by her. A Marine Patrol officer was shot at three. Then, on Tuesday, a pistol came up at her on the cove rocks. That night he stopped trusting the asking and did the one thing his method forbids. He did it knowing every fact. It's the condemnable choice the genre map asks for, and it's his.
-
-**How she learns it.** In Ch 12 the boss is on speaker in front of her. The boss assumes Beth knows. Beth asks "What hold?", and Dane tells her all of it at once, to her face. Nobody overhears anything, and nobody misunderstands anything.
-
-**Why it holds (the one-talk sentence).** *If they sat down and told each other the whole truth, this would still be a problem, because the truth is that he has asked for her to be held and won't withdraw it. He believes the hold is the only thing between her and New Bedford, and she won't be with a man who has her locked in a room for her own good. No conversation can undo a request filed with the prosecutor. Only he can, and in Ch 12 he tells her to her face that he won't.* Both are partly right. He's right that she'll probably die on Cutter, and she owns the beach. She's right that the decision was hers and that he went round her.
-
-**Why it doesn't end in Ch 13.** She asks him to cancel it twice: on the boat in Ch 12, and on her step in Ch 13 with Russ's blood on her hands. He doesn't. Then Cole's man walks up to the town office in daylight (Ch 13 s5), which makes Dane surer than ever.
-
-**What changes his mind (Ch 14).** On Friday night she takes the ferry off the pier, which he would have left, and holds the jammed wheel while the skin comes off her palms. She's right both times, and he cut the rope when she said to. He watches her price her own risk on her own water, and price it correctly. At dawn she says "Cancel it," and he cancels it on speaker, in front of her. He keeps his view: "I still think you should go. It was never mine to say."
-
-**Required plant outside the range (Ch 11, one line, no plot change).** Ch 11 is Dane's POV, and he texts his boss in it (line 2221). If the hold isn't in his head there, Ch 12 is a POV cheat. Add one line after "*Go. Your call, your badge.*" (line 2225), in Dane's head:
-
-> Above it on the screen sat the other text, the one he hadn't turned round for her at midnight. He put the phone in his pocket.
-
-The text itself isn't quoted, so a listener knows there's something without knowing what. That gives Ch 11 s2 its irony: he tells her about his boat in the dark with that text already sent. In Ch 12 she says so.
+- **Plain words.** "The rocks at the harbor mouth," "the steering rod." No other boat terms without a one-time gloss.
+- **Facts travel inside events.** If a reason starts to need a second sentence, cut it back.
+- **No clear sky on Sunday.** No moon, no stars, in Ch 13 s2 or Ch 14.
+- **Two radios.** The Coast Guard's and the island's. Say which one, every time.
+- **Ned's weather** is his tell in Ch 08, 09 and 13. In Ch 14 his calls about the water are true.
+- **The stroke of the hour** is heard four times before Ch 15: six, one, nine, three. Keep each to three or four words.
+- **Father rule.** His house and the pencil line stay out of every love scene and the lines leading in.
+- **Ch 08 and Ch 09** both have Beth lying still. Ch 08 is Dane's, in the dark, and is about waiting. Ch 09 is Beth's, in the light, and is about breath.
+- **Boots and fudge** must be heard three times before Ch 14: Ch 01, 06 and 13. Always as a joke.
+- **The bible** is behind this outline for Ch 05 to 16. `reviews/bible-update-v5.md` lists every difference.
 
 ---
 
-### The face on the danger (B2)
+## Author decisions
 
-**Hal Mercer** is the skipper of the big boat and the voice on the radio in the climax. He comes ashore in daylight on Thursday (Ch 13 s5).
+*All approved at their defaults, Dec 31, 2026.*
 
-- **Look, for a listener:** a big, slow man in his sixties. A red beard gone white at the chin. A gold tooth when he smiles, and he smiles often. A new orange float coat. Bare-headed in the cold.
-- **Voice tag:** he calls Beth "Captain." She isn't captain until June, and he knows about June. He says it on the town office step and again on the radio in Ch 15, so a listener hears the same man both times.
-- **The name** is the one he gives. Dane writes it down and photographs him. In Ch 17 there's no Hal Mercer on any license out of Gloucester (Book 2).
-- **Why he comes:** to look. He wants to see her, the state of the ferry (the bent steering rod is across her knees), who guards the town office, and whether the kid is alive and talking. He also wants to frighten her into waiting until Tuesday, after Cole walks. He lands in the big boat's skiff on the lee shore of the harbor point and walks in along the point road. The harbor mouth is white water, but the lee shore isn't.
-- **Why Dane can't arrest him:** a man laying in out of the weather walks up a public road and offers gauze for a shot man. Nothing he says is a crime on its face. Dane photographs him, sends the photo to his boss, and follows him back to his skiff with the rifle.
-- **How he knew Russ was shot:** Tess's island radio, which every boat at sea can hear. The Coast Guard told her over it how to swap the strap. This plants Ch 15, where the big boat listens to the ferry's radio.
-- **The lawyer's channel (audit F19):** Mercer watched Dane step in front of Beth on the step. That's where Ch 16's "keeping you warm" comes from.
-
-**The boat's timeline changes.** The big boat arrives Thursday late morning, between the kid's "They've got a boat" and Mercer's walk. It lies off the point Thursday, Friday, Saturday and Sunday. It's no longer first seen at dawn on Saturday. Ch 15's "with the boat off the point watching" (line 3257) is now correct, so leave it as written. Continuity Issue 19 is retired.
-
----
-
-### Plot logic folded in
-
-| Item | Answer | Where |
-|---|---|---|
-| Cole's phone and the night runs, first told to the reader (Part A moved them out of Ch 09) | These are part of the reveal, said plainly, under fire. | Ch 12 s1 |
-| Why the load rode Beth's Thursday run (F5) | Ned: "The blow was coming. No night run till it passed, and Cole wouldn't wait on it. He said you never open a truck." | Ch 12 s1 |
-| Did Ned know a man would come to her door? (F5) | Beth asks. Ned: "I didn't let myself think it." | Ch 12 s1 |
-| Why they walk Ned a mile of open road (F12) | "No truck could get up the dentist's lane in that drift." | Ch 12 s1 |
-| Russ's lie (F6, and the Ch 03 porch call after Part A) | "You asked who I told you were at my place. I told her. Friday night, from my porch, before the shooting. And Saturday's call at the store was me telling her I'd found you alive." | Ch 12 s2 |
-| Talk-only scenes back to back (F15) | Ch 12 s3 gets an event: Ned comes up off the floor for his phone, and Beth puts him back down. Ch 12 s4 moves from the town office to the ferry, where she starts on the steering. | Ch 12 s3, s4 |
-| The steering failure (continuity Issue 13) | "The first storm bent it and tore it off the rudder." | Ch 12 s4 |
-| Why nobody boards the supply boat (F7) | The boss: the Coast Guard can't put a boarding team across in this sea, and a boat laying in out of the weather, whose skipper broke nothing, hasn't done anything they can board it for. | Ch 14 s3, one clause in the boss's one plain line |
-| The phone's date (F3) | Its call log says it was first switched on Saturday at twenty to one. The ferry sat empty at the pier all Saturday while Beth and Dane were at the co-op vise, and Dane owns that. | Ch 14 s5 |
-| The phone's job (F3) | "From the point they can see the pier all day. In the dark they can't see it leave." | Ch 14 s5 |
-| Who could have planted it (F3) | Several people. Ned and the kid were tied all Saturday. Tess walked past the pier twice with wood for Russ's stove. Two co-op men took turns at the vise, and one was gone twenty minutes. Anyone on the harbor road could have. Nothing put off from the big boat all day: Tess watched it through her store binoculars, which makes her the witness for its innocence and keeps her on the list. | Ch 14 s5 (two lines in Dane's head); Ch 17 s5 (said aloud) |
-| The gap: depth, not width (F8) | A narrow way along the shore, on water deep enough for the ferry. The big boat draws twice what the ferry does, came in blind on her lights, and hit bottom beside the gap. | Ch 15 s3 |
-| Why the Coast Guard loses it (F7) | Its one light goes out, and the snow closes behind it. | Ch 15 s4 |
-| Dane pays for sleeping with the witness (F10) | In the grand jury room the prosecutor makes the cost plain: he was taken off her protection at six that morning, and he'll answer for it under oath at the spring trial. Ch 17 adds the desk and the letter in his file. | Ch 16 s2; Ch 17 s3 |
-| Why Dane says "on the other side" (F18) | "When nobody's paying me to stand here." | Ch 14 s3 |
-| Why Cole's people don't raid the town office | A marshal with a rifle and a shotgun, behind a lit window, in a village of two hundred and forty. A lost ferry looks like the storm, and a shot-up town office looks like murder. Dane thinks it in one line after Mercer leaves. | Ch 13 s5 |
+1. Ned thinks Beth is dead when he walks into the trap, and he's glad she's alive. **Yes.**
+2. Beth watches Tess grieve for her and doesn't call out. **Yes.**
+3. Beth and Dane set a watch on their own house, and her shortcut nearly drowns him. **Yes.**
+4. Beth plays a corpse, and neighbors come to the door to cry over her. **Yes.**
+5. Mercer breaks Tess's hand. **Yes, in two lines.**
+6. The names are Martin Sloan, Danny, Walt and Joan. **These.**
+7. Ned's son is found by the boot shop that sells fudge. **Yes.**
+8. Ned asks to testify against himself. Beth stands where he can see her and doesn't forgive him. **Yes.**
+9. Mercer is caught. The Book 2 question is which of four people told him the hour. **Yes.** All four stay possible.
+10. Sixteen chapters. **Yes.** About 38,300 words.
 
 ---
 
-### 12 · The Hold · Beth · 2,150 · Rupture
-
-**Shape:** the reckoning. A shot on the open road, a lunge in the back room, the hold found out, and the fight carried onto her boat.
-**Opens with:** keep line 2395 ("Beth had held the end of the rope for a mile of the east road before Ned answered her.").
-
-**s1 (700), the east road, Wednesday first light. Event:** Ned answers her one question at a time, and the kid fires from the wall.
-
-After Part A, this is the reader's first word of Cole's phone and the night runs, so Ned says them as a confession, plainly.
-
-- **Keep word for word:** 2395–2399; 2407–2431 (the walk, the silence by the wall, the crack, the ditch, Ned's back between her and the field, the kid running west, "he didn't shoot toward houses"); 2433–2443; 2445–2449.
-- **Rewrite 2401 as the confession,** in this order:
-  - "Two years ago Cole came down the pier on a flat night and said, after your deckhand's gone home, you take it back over alone. Two years I ran his trucks across in the dark. He gave me a phone for it. Only number he ever called me on."
-  - Beth stops. "You knew." / "I guessed, and I let myself not know."
-  - Then the son: "A man rang me on that phone the morning after. He told me the street my boy sleeps on."
-  - The rope goes slack (2399's "It jerked a little at every step" moves after this). Beth reacts at true size: eleven years beside him, and the boat she loves was carrying it.
-- **Cut:** 2403 (the recap of the three texts) and 2405 (the logistics block).
-- **Replace 2405** with one line: "No truck could get up the dentist's lane in that drift, so they walked, Dane a step wide on the uphill side."
-- **After 2411–2413 (the clean truck),** Beth: "Why my Thursday?" Ned: "The blow was coming. No night run till it passed, and Cole wouldn't wait on it. He said you never open a truck."
-- **Then Beth:** "Did you know he'd send somebody to my door?" Ned: "I didn't let myself think it." Beth stops walking (the existing 2415).
-- **If Ch 11 doesn't already carry it,** the Dyer call's getaway (continuity Issue 6) goes after the beach line: "I stood in Ellie Dyer's woodshed till Russ's truck went by."
-- **Pacing:** the confession and "Why my Thursday?" come before the shot, and the September photo, "It comes in from offshore," and the beach come after it, in the ditch, as written. No more questions than that.
-
-**s2 (400), the harbor road. Event:** Russ comes out of Tess's door at dawn with Tess behind him in his jacket, owns his lie, and takes Ned in his own cuffs.
-
-- **Keep:** 2453–2459 and 2463 ("Late." / "Not one word, Calloway."); 2467; 2471–2479.
-- **2461:** cut the cap gesture (after Part A, Russ's cap gesture is only in Ch 04). Keep his line: "Later than that," Russ said.
-- **Replace 2465** (this pays the Ch 03 porch call): "You asked who I told you were at my place. I told her. Friday night, from my porch, before the shooting. And Saturday at the store, when her phone buzzed and she hung up on it, that was me telling her I'd found you alive. Tuesday I stayed on the harbor road because her store is on it. I lied to you to keep her name out of it."
-- **Keep 2469** ("You've owned the one lie that put you on my list").
-
-**s3 (450), the town office. Event:** the lawyer texts Ned's phone, Ned comes up off the floor for it, Beth puts him back down, and Dane gets a Portland car to Ned's son.
-
-- **Keep:**
-  - 2483–2491 (the chair; "Once." / "Once is how everything starts with you.");
-  - 2493–2499;
-  - 2505–2517 (the number match, "Ninety-six Grant Street," and Beth wanting to cross the room and put her mouth on his: the chapter's longing line);
-  - 2521; 2527 ("eleven minutes"); 2533.
-- **Cut:** 2501–2503 ("He means me" and Ned's "I never would" speech).
-- **New event (F15):** when the text lands, Ned comes up off the back-room floor in Russ's cuffs. "Let me answer him. Let me tell him it's done. He'll leave my boy be." Beth gets to the doorway first on the bad knee, puts both hands flat on his chest and walks him back down the wall. "Sit down, Ned." He sits. Dane is already dialing.
-- **The son comes at a cost** (the cold reader called it too quick and easy). Replace 2525 with: "They found him. He'd used. He's breathing. They've got him in an ambulance." This plants Ch 16's clinic and Ch 17's letter.
-
-**s4 (600), the town office, then the pier and the car deck. Event:** the boss says "the hold you wanted," and Beth asks "What hold?" Dane tells her and refuses to cancel it. She walks out to her boat and starts taking the steering apart, with him standing guard.
-
-- **Keep:** 2537 ("A lawyer who can find a man's son in a morning can find a woman on an island"); 2539, with "with Beth three feet away" (this is its one use, Issue 10).
-- **The boss's speech is one paragraph,** with no break inside one speaker (the cold reader thought Dane asked "Will she take it?"): "After she testifies there's witness protection. A new name in a new state. She can't come back here, and she can't tell anyone from here where she is. Not her friends, not this island, and not you. And the prosecutor will ask the judge for your hold at two on Monday. Material witness. She stays in Portland, under guard, till the trial or till she signs."
-- **Cut:** 2543–2547 ("Will she take it?" / "She'll go.") and 2553–2555.
-- **New, in order:**
-  - Beth: "What hold?" The phone goes quiet.
-  - Dane, to her face, straight away: "I asked for it Tuesday night, at the dentist's window, after the cove. I didn't turn the screen round."
-  - "Cancel it." / "No."
-  - Dane, into the phone: "I'll call you back." He ends the call.
-  - She takes her coat off the hook and walks out. He takes the rifle and follows, because he's her guard. "Walk where you like. I'm paid to."
-- **On the car deck she opens the steering hatch** and goes down with the ferry's wrench.
-  - The rod: "The first storm bent it and tore it off the rudder." She'll take it to the co-op vise in the morning.
-  - He offers to hold the light. "Don't hold the light." He stands at the hatch with the rifle. Ch 14 pays this.
-- **The fight, down the hatch and up, with both of them partly right:**
-  - **His case, adapted from 2557:** New Bedford; "Testifying ends nothing"; the cove pistol; the wall; "The man who loved you most on this island sold you for his son, and the next one will sell you for less."
-  - **His beach line, new (matches Part A's Ch 08):** "I wanted to tell your people five. My boss wanted his test, and you wanted them told the truth by you, and a man got shot in the chest at three. Every time I've asked you, it was your life you spent."
-  - **Keep:** "I'd lose you to keep you alive."
-  - **Cut:** "I said it because I mean to make you go." The act says it now.
-  - **Her case, kept from 2559 and 2563:** "That's Cole winning. Slower. If I leave my island because a boy shot at me…" and "You're right about New Bedford. And the wall, and Ned."
-  - **Her case, added:** "And the beach. I wanted them told, and a man paid for it. It's still my life to spend."
-  - **Hers, new:** "You lay in the dark at that house and told me what you'd fix first on your boat, and you'd already sent it."
-  - **The ending exchange, 2565–2569 adjusted:**
-    - "I know. It's the one thing my job can still do for you, and I've done it."
-    - "Then they stop. And so do we."
-    - He takes it standing. "I'm still your guard until Monday."
-    - "Then stand there." (This replaces "Then feed the stove.")
-- **Cut 2573,** the afternoon of silence. This is the pull-curve stop line. Now she works and he stands guard, which is an action.
-- **End beat, kept and moved:** at dusk Beth climbs out of the hatch. Up on the east rise, seen from the car deck, smoke is rising from her own chimney, and Russ's truck sits at the foot of her lane. Keep 2577 and 2581. In 2579, "six days" becomes "five days" (Issue 11).
-
-**Romance beat:** she wants to put her mouth on his while he moves Portland for Ned; "Don't hold the light"; "And so do we," said by a woman who still wants him.
-**Danger beat:** the shot from the wall; Ned's lunge; the lawyer's reach into Portland.
-**Dane on the job:**
-- the ditch and the return fire;
-- no shot toward houses;
-- the number match;
-- a car to Grant Street inside eleven minutes;
-- the whole truth the instant she asks.
-
-**New fact:**
-- the night runs and Cole's phone (the reader's first word of them);
-- why the load rode her Thursday;
-- Ned didn't let himself think it;
-- the lawyer is running the kid;
-- the son was using;
-- the hold.
-
-**One-talk sentence:** as above. The disagreement and the breakup both survive the truth, because the act is still standing when the chapter ends.
-**End question:** *Who's in her father's house?*
-**Laugh:** "Late." / "Later than that." / "Not one word, Calloway."
-**No intimate scene. Dane doesn't swear.**
-**Pacing flag:** this is the most crowded chapter. If it runs long, s2 drops to the "Late" exchange, Russ's confession and the cuffs.
-
----
-
-### 13 · Her Father's Kitchen · Dane · 2,100
-
-**Shape:** the raid at first light, then the enemy's face in daylight.
-**Opens with:** keep line 2585.
-
-**s1 (450), under her kitchen window, Thursday first light. Event:** the plan goes in.
-
-- **Keep:** 2585–2613 and 2617–2621.
-- **Replace 2615** (the book's one rupture recap, kept per F17) with one line in his head: "Yesterday she had heard what he'd asked for from his boss's mouth. It still stood."
-
-**s2 (550), the shot and the window. Event:** Russ steps into the doorway and takes a bullet through the door, and the kid comes out the window into Dane.
-
-- **Keep word for word:** 2625–2671.
-
-**s3 (450), the front step. Event:** Beth saves Russ's leg with her bare hands.
-
-- **Keep:** 2675–2699, 2703–2727 and 2733.
-- **Cut:** 2701 (the helicopter line, Issue 7), and from 2711 the line "She was the best thing he had ever seen at work" (a stated feeling; audit Part 7).
-- **Replace 2729:** "I want you, Marshal. I haven't stopped. Cancel it."
-- **Replace 2731** (a flat "He wanted her"): "He stood on her step with her hands in his coat and the hold still standing, and gave her nothing back but his face." He doesn't cancel. She lets go.
-
-**s4 (250), her kitchen. Event:** the mugs, the map and the kid's line.
-
-- **Keep:** 2741–2747 (compress 2737–2739 to one sentence) and 2751–2763.
-- **Cut:** 2757 ("Nobody watching this harbor would think to watch that"). It announces the climax in advance, so the predictability note applies.
-
-**s5 (400), NEW: the town office step, Thursday early afternoon, the lull between storms. Event:** Cole's man walks up to the town office in daylight and talks to Beth face to face.
-
-- **Set-up, one line:** by late morning a big fishing boat has come in off the sea and lies off the harbor point, out of the wind. Beth sits on the town office step with the bent rod across her knees, cleaning it for the co-op vise. Dane stands in the doorway with the kid's rifle. Through the open door, the kid lies tied on the back-room floor.
-- **Mercer walks down the point road alone,** with the look and the voice tag given above. At the foot of the step he says, pleasant: "Heard on the radio you've got a man shot. I've got gauze aboard, if you're short." They are short.
-- **Beth:** "We're fine."
-- **Through the doorway, Dane sees the kid see him.** The kid turns his face to the wall.
-- **Dane comes down the step and stands in front of her.** Beth gets up, steps out beside him and says to Dane, low: "Don't stand in front of me."
-- **Dane:** "Name?" / "Hal Mercer. Out of Gloucester. Laying in out of the weather."
-- **The photo:** Dane holds up his phone. "Smile." He does, and there's the gold tooth.
-- **Mercer, to Beth:** "You'll be the captain." / "Not till June." / "June. I'll call you Captain anyway. Saves time."
-- **Mercer, to the rod across her knees:** "That's no good for a crossing, Captain. Weather's no good either. I'd wait for Tuesday."
-- **Beth:** "Nobody asked you to wait," or another dry verdict in her register. The dialogue doctor chooses.
-- **He goes back up the point road.** Dane follows to the top with the rifle and watches the skiff go out to the big boat. He sends the photo and the name to his boss.
-- **In Dane's head, two plain lines only:**
-  - Mercer has been listening to Tess's radio. He knew about June, which only her people knew. And a man can't be arrested for offering gauze.
-  - Why they don't come for the town office: a marshal, a rifle and a shotgun, in a lit village of two hundred and forty. A lost ferry looks like the storm.
-- **The hold, in his head:** it was right. Monday at two.
-- **End (an action, not a button):** at dusk the big boat shows one light off the point. Beth is back on the step with the rod, and she doesn't look round at him.
-
-**Romance beat:** her bloody hands in his coat and "I haven't stopped"; "Don't stand in front of me." She wants him beside her, which pays as "Not all of her" in Ch 14.
-**Danger beat:** the shot through the door; Russ down; the man at the step.
-**Dane on the job:**
-- reads the smoke;
-- a sound plan;
-- takes the kid alive;
-- photographs Mercer and watches him back to his skiff;
-- reads the kid's face.
-
-**New fact:** "They've got a boat," then the boat itself, and the man who runs it, with a face and a name.
-**What changes:** the threat has a face; Dane is surer of the hold than ever; the kid is more afraid of Mercer than of prison.
-**End question:** *Will Dane cancel it before Monday, and what is that boat waiting for?*
-**Laugh:** "You put the mugs away wrong." / "I know which one. I'm the one who shot it."
-**Pacing flag:** two set pieces in one chapter. If it runs long, s4 compresses to the mugs and the kid's line, and s1 loses 2593–2595. s5 never goes below 400.
-
----
-
-### 14 · The Wheel · Beth, then Dane · 2,300 · Repair: accountability, verification, condition, the public yes
-
-**Shape:** the storm night against the rocks; the dawn repair; the public yes; casting off with the enemy listening.
-**Opens with (Beth named first, no recap):** "By Friday night Beth Calloway could hear her own boat breaking itself against the pier through the town office wall."
-
-**s1 (450, Beth), the town office and the pier, Friday night, the storm at its peak. Event:** she decides to take the ferry off the pier, and Dane takes the last rope off her way.
-
-- **Keep:**
-  - 2769–2771;
-  - 2781 (Dane checks Tess's shotgun);
-  - 2787–2797 and 2801;
-  - 2833;
-  - 2837–2851.
-- **Replace 2799** (after Part A, "a teenager's knots" is only in Ch 02): "I worked the back of a lobster boat two summers. I'm good at exactly this." This is the outline's laugh line.
-- **Compress 2773** to Dane adding a fresh tie to the kid's wrists, the kid's face to the wall.
-- **Cut:**
-  - 2775, and the last two sentences of 2779 (recaps);
-  - 2777, down to one clause (Russ on the couch, holding);
-  - 2783–2785.
-- **Cut the whole hatch scene, 2805–2831,** including the rod explanation the cold reader flagged. One line at the wheel replaces it: she spent Thursday and Friday at the co-op vise on the rod, and it's back in, as straight as the vise could get it.
-- **New, one line, paying Ch 12:** before she climbs to the wheel, she puts the flashlight in his hand. He looks at it. "Tonight you hold the light."
-
-**s2 (600, Beth), the captain's cabin, all night. Event:** the steering jams toward the rocks, Beth holds the wheel while her palms tear, and Tess's light comes on.
-
-- **Keep word for word:**
-  - 2855–2881 (the jam, "Come on, damn you," the palms, the rope scar, Tess's light);
-  - 2883–2895 (the shirt; "That was my good shirt." / "You don't have a good shirt.");
-  - 2901 (kept per Issue 8);
-  - 2903–2909 (the bet: "Dollar says it holds till light." / "I don't bet on—").
-- **Trim:** "quick and sure" from 2887 (listener pass); cut 2889–2899 to one exchange.
-
-**s3 (500, Beth), the cabin at dawn, Saturday. Event:** "Cancel it," and he cancels the hold on speaker in front of her. Then her condition.
-
-- In the first gray the one light still lies off the point, closer in than last night. Keep 2915 and 2925 (Tess drives away without once swinging the light up to look at her).
-- **Cut:** 2917–2923 ("That's not from here"). The boat has been known since Thursday.
-- **Dane calls his boss on speaker** to report that the boat moved in overnight.
-- **Replace the boss's block (2929)** with one plain line: "Nothing flies before Tuesday, nobody can bring you in, and the Coast Guard won't put a boarding team across to a boat laying in out of the weather in this sea. If she isn't in the room Monday, Cole walks at two."
-- **Add one clause,** for continuity Issue 18: "And a text from a phone in nobody's name won't arrest a lawyer."
-- **Keep 2931–2933:** "Sunday night or not at all." / "Sunday," Beth said.
-- **The hold, cancelled:**
-  - Boss: "And the hold stands for Monday."
-  - Beth, to Dane, not to the phone, her raw hands on the wheel: "Cancel it."
-  - Dane looks at her hands, then speaks into the phone: "Withdraw it. Tell the prosecutor this morning. She doesn't get held, and she doesn't go into the program unless she says so. Write that down."
-  - Boss: "You asked for it Tuesday." / "I was scared, and I called it the job. Write it down." / "Written."
-- **Keep 2941–2951:**
-  - "Then she's on her own after Monday." / "Not all of her. I've put in for the Maine office."
-  - He holds out the phone. "Say it to me." The boss speaks to Beth.
-  - "I know what I'm choosing. I'm the one standing here." The call ends.
-- **New, to her face:** "Last night you took it off when I'd have left it, and you held that wheel with the skin coming off. You were right both times." Then the outline's line: "I still think you should go. It was never mine to say."
-- **Her condition (moved from old Ch 15 and changed for the hold):** "Then you ask me. Every time. Even when you're sure. And you never go round me to anybody again." / "Yes." Optional, from 2983–2985: "What if somebody's shooting at us?" / "Then ask fast."
-- **Keep 2955–2959:** five days since he said he loved her; he doesn't ask; "What do you want, Dane?" His answer becomes: "I'll tell you on the other side. When nobody's paying me to stand here." (F18)
-
-**s4 (400, Dane), the town office, Sunday afternoon. Event:** the public yes and her love answer, in front of Russ and Tess.
-
-- **Opens with Dane named first:** "Dane Reyes had the ham in the town-office oven by three, because that was the one thing on Cutter he could still fix."
-- **Setting, one line only:** the oven, the smell of cloves, Russ on the couch with his leg up, Tess at the desk with the shotgun.
-- **Keep 2971** (the ferry board gave her the boat for tonight, by his phone).
-- **Keep word for word, 3051–3079:**
-  - Beth in the doorway: "Russ. Tess. He's going to ask me something, and I'm going to say yes. I'm telling you myself, so nobody ever says it for me."
-  - "Can I kiss you? I'm asking." / "Yes… I love you. I have since the rock, when you opened your hand."
-  - Tess goes out to watch the harbor. Russ: "Well."
-- **In 3073,** "after four days of not" becomes "after three days of not" (Wednesday to Sunday).
-- **Cut everything else in old Ch 15 s1–s2, 2965–3049:** the ham-fitting, the ham bet, "Ask me when Russ stops snoring," "Is it going in?", the count of four, and "She meant Wednesday…". Keep one window look from 3049: the one light off the point, unmoved since Thursday.
-
-**s5 (350, Dane), the car deck and the cabin, eight to ten p.m. Event:** Dane finds the planted phone, Beth asks for Ned at her shoulder, Dane asks before they go, and past the harbor mouth a bigger engine comes up out of the dark.
-
-- **Keep:** 3083 and 3087–3095 (the phone under the bait truck, switched on, one bar; "Can I switch it off?" / "Off.").
-- **Replace 3085:** "All Saturday the ferry had sat empty at the pier while he held the light for her at the co-op vise. That one was his."
-- **Replace the second sentence of 3091 (the job, F3):** Dane opens the call log. "First switched on Saturday, twenty to one. From the point they can see the pier all day. In the dark they can't see it leave."
-- **Keep 3097:** "Now it has to watch for us."
-- **Who could have, in Dane's head, two lines only:** Ned and the kid were tied all Saturday, and nothing put off from the big boat. Tess passed the pier twice with wood, the co-op men took turns at the vise, and the harbor road was anybody's.
-- **Keep, compressed:**
-  - 3099 (the life jackets; Ned has never worn one);
-  - 3105 (the prisoners cross, because Tess can't nurse Russ and guard two men);
-  - 3125–3137 (Beth asks for Ned at the wheel; Dane objects to her face, then agrees, and drops the cuff key in her pocket);
-  - 3139–3141 ("Three hours at best");
-  - 3145–3147 ("Do we go?" / "Go. If it comes at us, I run inside the ledges…");
-  - 3151–3161 (cast off at ten; the bigger engine; "Tell me where it is."; the rifle to the back window).
-- **Cut:**
-  - 3101–3103 (Tess's radio, now one clause);
-  - 3107–3119, including the second "teenager's knots" at 3117. Keep only "If it sticks, I'll feel it first," as one line at the wheel, for the fear in Ch 15;
-  - 3111 (a repeated longing line).
-
-**Romance beat:** "Tonight you hold the light"; the shirt; "Not all of her"; "Cancel it," and he does; "Ask me every time"; the public yes and "I love you. Since the rock."
-**Danger beat:** the jammed wheel toward the rocks; the boat closer at dawn; the planted phone; the engine behind them.
-**Dane on the job:**
-- cuts the rope when she says;
-- wraps her hands;
-- reports the boat;
-- withdraws his own request on the record;
-- owns the unguarded ferry;
-- finds the tracker.
-
-**New fact:** the hold is withdrawn; nobody is coming; the phone was planted Saturday; somebody on Cutter did it.
-**One-talk sentences:**
-- *The storm night:* taking it off might lose the ferry, and leaving it loses it by morning. It's her call.
-- *The repair:* he keeps his view and gives up the decision, and he undoes the act in front of her. She takes the risk with it named. Neither of them gives in.
-- *Ned in the cabin:* he's the only other person aboard who knows the ledges, and he's the man who sold her. She asks; Dane objects to her face, then agrees.
-
-**End question:** *What does it want?*
-**Laugh:** "You don't have a good shirt." / "I'm good at exactly this."
-**Caps after Part A:** "Dollar says" and "I don't bet" are used once each here (2905, 2907). Nothing new.
-**Pacing flag:** this is the densest chapter in the book. Floors: s2 at 550 and s3 at 450. If it runs long, s4's setting line and s5's "who could have" lines go first. Tournament (B4).
-
----
-
-### 15 · Inside the Ledges · Beth · 2,200 · Climax (old Ch 16)
-
-**Ripple changes only.** Everything else is kept word for word (3165–3415).
-
-1. **Heading:** "Chapter Fifteen: Inside the Ledges."
-2. **Mercer's voice (B2).**
-   - 3215: "Captain, they're an hour out. Stop your engine and we'll take you and the boy. The rest of you go home."
-   - 3261: "Captain, shut your engine off…"
-   - After 3215, one line in Beth's head: the red beard, and the gold tooth when he smiled on the step.
-   - Keep 3221–3223 ("You talk a lot, Marshal." / "Everybody says so.").
-3. **The face at the strike.** At 3295, as the one light swings up and away, Beth sees him for one second in his own deck light, behind his wheelhouse glass: the white chin, the open mouth. Nothing more. The climax has a face.
-4. **Depth, not width (F8).** Replace 3299: "It had come in blind on her lights, on water deep enough for her and not for it." Add one line in 3235–3237: at this tide the ferry floats where her father's boat floated, and a dragger draws twice what she does. *(Domain check: the drafts of a small car ferry, a lobster boat and a dragger, and the tide at about 11 p.m. on Sunday Nov 22. Fallback: set the crossing near high water and say so in Ch 14 s5.)*
-5. **The boat gets away for a reason (F7).** Replace 3361: "Its one light went out, and the snow came down between them."
-6. **The kid's statement (Issue 16).** Add after the first sentences of 3389: "Cole had me take your picture off the store board in September, so I'd know the girl on the boat." Optional clause: "The man on the radio. Mercer. That's his boat."
-7. **Continuity Issues 22 and 27.** Beth takes Ned's knife off Dane's belt before she goes down (3373). The passenger cabin has its own speaker (3217).
-8. **Everything else stays.** 3257's "with the boat off the point watching" is now correct.
-
-**End question, unchanged:** *Will she go in alone?*
-
----
-
-### 16 · In the Room · Beth, then Dane · 2,000 · Declaration, heat #4 (old Ch 17)
-
-**Ripple changes only.** Everything else is kept (3419–3665).
-
-1. **Heading:** "Chapter Sixteen: In the Room."
-2. **The lawyer's channel (F19).** After 3427, one clause in Beth's head: "Mercer had watched Dane step in front of her on the town office step."
-3. **The cost made plain (F10).** This is the one new beat in the room, at 3469–3477.
-   - Before her question, the prosecutor tells the jurors: "Deputy Reyes was taken off Ms. Calloway's protection at six this morning. He'll answer for that to his office, and to Cole Varney's lawyers at trial, under oath."
-   - Then she asks it, and Beth answers as written: "Yes." / "No. I saw it six hours before I ever met him."
-   - Beth hears what it costs him. Give her one line in her head that knows it. Keep 3475 ("I've never told a room full of strangers who I sleep with. I'm telling you.").
-4. **The hold's payoff (B1).** After 3497, as she leaves: "At the corner door a deputy held it open for her and stood aside." No comment.
-5. **The boss's text (3513).** Add "You're off her detail. Maine still wants you. Desk." This carries the cost to the bench.
-6. **F19 line fix (3597).** "I've had you in the dark" becomes "I've had you by a stove and in the dark."
-7. **The bench (3547).** Keep "The Coast Guard looked all night and found nothing."
-8. **Flat "He wanted her" (3603).** It becomes "He did what she said, in order, and wanted every word of it" (Issue 8).
-9. **The end (3663–3665).** Keep "Will they let me stay on the island?" / "Ask them."
-
----
-
-### 17 · Full Price · Beth · 1,700 · HEA (old Ch 18)
-
-**Ripple changes only.** Everything else is kept (3669–3917).
-
-1. **Heading:** "Chapter Seventeen: Full Price." The page title stays, and the outline's "The Right Boots" is retired.
-2. **The bet (Issue 5).** The ham bet is cut, so this is Beth's first bet in the book, and 3711's "Did you just—" lands harder.
-   - Make her side plain at 3709: "Done. It won't be."
-   - Replace 3727 so she loses happily: "It's a cup, Marshal. Take your dollar."
-   - "Dollar says" stays Dane's here (3707), so the cap holds.
-3. **The cost carried (F10).** 3807 becomes "…then the Maine office gets me. It's a desk and a door, and a letter in my file about you that goes with me. I'm good at doors."
-4. **The phone hook (F3, Issue 15).** Replace 3893: "The phone's log says it came on Saturday at twenty to one. Kyle was tied to a pipe, Ned was in cuffs, and nothing put off from that boat all day. Tess watched it. Somebody on Cutter walked down and taped it there." Keep 3895–3901 (Tess: "That counts me, Whitcomb… twice Saturday with wood for your stove." / "I'll find out." / "We'll find out.").
-5. **Mercer (Book 2).** In 3889's "one more thing," after the Coast Guard line: "And there's no Hal Mercer on any license out of Gloucester." Beth thinks of the gold tooth. Russ looks at Tess.
-6. **Russ's cap (after Part A).** No cap gesture in this chapter. 3779's "his Red Sox cap" is something he's wearing, not a gesture, so it stays.
-7. **The one light.** The old window beat with one light offshore is already gone from the page (3875: the harbor is black from the pier to the mouth). Keep it gone (F7).
-8. **Line fixes from the continuity check.** Issue 1 (3679 "that first Saturday" already holds) and Issue 17 (3735).
-9. **Ned's letter (3753)** still works with the board and with Tess writing on Tuesday.
-
----
-
-### What depends on Part A (the Ned clues in Ch 01, 02 and 09)
-
-Checked against the Part A carry-forwards above.
-
-- **Ch 09: Ned no longer confesses to the night runs. This is load-bearing.** Ch 12 s1 is now the reader's first word of Cole's phone and the two years of night runs, and it's written as a confession, in Ned's words, under fire (s1 above). Ch 11's line "the phone Cole gave me" is answered there. Two things stay as they are:
-  - Ch 09's beach act. Ned standing in the water is paid by Ch 12's "So I came to stand where he'd have to shoot me first."
-  - Ch 09's son on drugs since the summer, which "They have my boy" relies on.
-- **Ch 02: Beth told Ned (in the wheelhouse), Tess and Russ (at the store) on Thursday night.** Ned's "I called Cole when we tied up at Pruett" holds, because he heard it first, in the wheelhouse. Nothing in Ch 12–17 needs changing for the other two.
-- **Ch 03: Russ's porch call.** Ch 12 s2's confession points at it ("Friday night, from my porch, before the shooting").
-- **Ch 08: the boss chose the three o'clock test, and Dane proposed telling her people five.** Ch 12 s4's beach line is written to match. In Ch 12 Dane names his own proposal, his boss's test and Beth's choice, and Beth owns hers.
-- **Ch 09: Tess sent the boat to the north rocks.** No payoff is needed in Ch 12–17.
-- **Caps after Part A:**
-  - "Dollar says," 4 of 4 before this rebuild: Ch 06, 14, 15, 18. This rebuild cuts the ham bet (old Ch 15), so the book is at 3 of 4: Ch 06, 14 and 17.
-  - "I don't bet," 2 of 2: Ch 06 and 14, unchanged.
-  - Russ's cap gesture: cut in Ch 12 and in Ch 17.
-  - "A teenager's knots": cut in both places in Ch 14 (2799 and 3117).
-- **Ch 11 (Dane's POV) needs the one-line hold plant** given above. It's a line fix and changes no plot in Ch 11.
-
----
-
-### Calendar (replaces the rows from Ch 12 on)
-
-| Day | Date | Chapters |
-|---|---|---|
-| 5 | Tue Nov 17, about midnight | (off page, during Ch 10) Dane texts the hold request. The plant is in Ch 11 s1 |
-| 6 | Wed Nov 18 | 12: first light, the east road; morning, the harbor road and the son; noon, the hold found out; afternoon, the hatch; dusk, smoke from her chimney |
-| 7 | Thu Nov 19 | 13: first light, the raid; late morning, the big boat arrives; early afternoon, Mercer at the step; dusk, one light. Beth starts at the co-op vise |
-| 8 | Fri Nov 20 | Day: the vise, off page. 14 s1–s2: the night at the wheel |
-| 9 | Sat Nov 21 | 14 s3: dawn, the repair. Day: the rod at the vise, the ferry empty at the pier; the phone first switched on at 12:40 |
-| 10 | Sun Nov 22 | 14 s4: afternoon, the public yes. 14 s5: eight to ten, the phone, casting off. 15 from about half past ten |
-| — | Mon Nov 23 | 15 (about four a.m., Pruett); 16 |
-| — | Thu Nov 26 | 17 |
-
----
-
-### Plants (changes only)
-
-| Plant | Planted | Paid |
-|---|---|---|
-| The hold | Ch 11 s1 (the unturned screen) | Ch 12 (found out), Ch 13 ("Cancel it," refused), Ch 14 s3 (cancelled), Ch 16 (the door held open) |
-| Night runs; Cole's phone | Ch 12 s1 (first word, as confession) | Ch 12 s3 (the lawyer's number) |
-| Russ's porch call | Ch 03 (Part A) | Ch 12 s2 |
-| "Don't hold the light" | Ch 12 s4 | Ch 14 s1 ("Tonight you hold the light") |
-| The steering torn off the rudder | Ch 02 | Ch 12 s4 (the hatch), Ch 13 s5 (the rod on her knees), Ch 14 s2 (the jam), Ch 15 (fear only) |
-| Hal Mercer: the beard, the tooth, "Captain" | Ch 13 s5 | Ch 15 (the voice; the face at the strike), Ch 16 (the lawyer's channel), Ch 17 (no such license; Book 2) |
-| Every boat hears the island radio | Ch 13 s5 | Ch 15 |
-| The son was using | Ch 12 s3 | Ch 16 (the clinic), Ch 17 (the letter) |
-| The phone's date and job | Ch 14 s5 | Ch 17 (somebody on Cutter) |
-| The bet | Ch 06 (Part A) | Ch 14 (nearly), Ch 17 (her first). Retire "her first in Ch 15." |
-| "Ask me in five days" | Ch 08 | Ch 14 s3 (the fifth day), Ch 16 |
-| The cost of sleeping with the witness | Ch 03, Ch 05 | Ch 16 (the prosecutor, made plain), Ch 17 (the desk and the letter) |
-
-**Motif counts after the change:**
-- "Dollar says": Ch 06, 14, 17 (3 of 4).
-- "I don't bet": Ch 06, 14 (2 of 2).
-- "I'm asking": Ch 14, 16 (2).
-- "A teenager's knots": Ch 02 only.
-- Russ's cap gesture: Ch 04 only.
-- "Captain" from Mercer: twice in Ch 13 and twice in Ch 15. Nobody else calls Beth "Captain" before June.
-
----
-
-### For the next bible review (the orchestrator can't edit the bible)
-
-1. **Cast:** add **Hal Mercer**, the name he gives. Sixties; red beard gone white at the chin; gold tooth; orange float coat; calls Beth "Captain." He skippers the big boat, he's the voice on the radio, and he's Book 2's face. The kid's name, Kyle Pelletier, is already on the page in Ch 17.
-2. **Dane's primary condemnable choice** is now the hold: asked for Tuesday night, found out in Ch 12, cancelled in Ch 14 s3. Retire "She'll go." from the speaker table.
-3. **Add to the speaker table:**
-   - Ch 12: "What hold?" / "Cancel it." / "No." / "Don't hold the light." / "Then stand there." / "I guessed, and I let myself not know." / "I didn't let myself think it."
-   - Ch 13: "Don't stand in front of me." / "Hal Mercer. Out of Gloucester." / "I'll call you Captain anyway. Saves time." / "I'd wait for Tuesday."
-   - Ch 14: "Tonight you hold the light." / "Withdraw it… Write that down." / "You never go round me to anybody again." / "When nobody's paying me to stand here."
-4. **Retire:**
-   - "She'll go." (Ch 12);
-   - the ham-fitting lines, the ham bet and "Is it going in?" (old Ch 15);
-   - the old condition line, "you never tell anybody I said yes when I didn't";
-   - "a teenager's knots" in Ch 14 and 15.
-5. **CASE FACTS:**
-   - The material-witness hold, requested and then withdrawn.
-   - The night runs and Cole's phone, first told in Ch 12.
-   - Dane was taken off her protection Monday at six a.m.
-   - The big boat arrived Thursday the 19th.
-   - The planted phone was first switched on Saturday at 12:40.
-6. **Chapter count:** 17. Update the brief and the positions table.
-
-### For the domain checker
-
-- **The material-witness warrant (18 U.S.C. § 3144).** It would be used on a willing grand jury witness, to hold her for trial. Would a prosecutor ask for it, and would a judge grant it on the ground that "she'll be killed if she goes home"? Fallback if not: the prosecutor *will ask*, and the request alone is the act. The page never says a judge would grant it.
-- **Coast Guard boarding** of a US fishing vessel laying in out of the weather, in a heavy sea, with no offense observed.
-- **Drafts:** a small car ferry against a lobster boat and a dragger, and the tide at about 11 p.m. on Nov 22.
-- **A deputy taken off a protection detail** the morning a relationship is disclosed, and a transfer that carries a letter in his file.
-
-### Open questions with no reasonable default
-
-None. The judgement calls, with the default taken:
-1. **The hold plant in Ch 11.** The reader learns in one line that there's an unturned text, without its words. The alternative is a POV cheat.
-2. **The merged Ch 14 switches POV mid-chapter:** Beth, then Dane.
-3. **The boat arrives Thursday instead of Saturday,** so Mercer can come ashore in the lull.
-4. **Mercer's name and look** as given here. The author may rename him freely, because nothing else hangs on the name.
-
-### Orchestrator override to the Nov 6 amendment (binding)
-- The rule from rebuild-brief-v4 item 8 stands: no withheld secret drives a conflict between the leads. So Dane does not hide the hold. Drop the Ch 11 plant. In new Ch 12, before the boss's speaker call, Dane tells Beth himself, to her face and plainly: last night he asked his boss to have the prosecutor seek a hold on her after Monday, under guard in Portland until the trial or until she takes witness protection. He says why. The boss's call then confirms it's filed. "Cancel it." / "No." The fight, the one-talk test (the request is filed and he won't withdraw it) and the repair in the merged Ch 14 stand as amended.
-
-### Logic-gate answers to the Nov 6 amendment (orchestrator; binding; supersedes conflicting lines above)
-- **B1 (timing):** Dane asks for the hold on **Wednesday**, at the town office, right after Ned's son is reached and the boss says "A lawyer who can find a man's son in a morning can find a woman on an island." He tells Beth himself, to her face, before the boss rings back. No Tuesday trace; no Ch 11 plant; Ch 11 unchanged.
-- **B2:** the boss says plainly that the hold rests on her deputy's word and only his word takes it back. Beth names her own leverage (refuse to testify) and refuses to use it: "I'm going in that room. You don't get to make me trade it."
-- **B3:** in Ch 13 on the step, Tess calls the Coast Guard on the island radio for Russ (the island radio, open channel); that is how Mercer heard there's a man shot.
-- **B4:** Mercer says "Come June" unprompted; Dane takes it as Cole's (Ned told Cole in September who'd have the boat after him).
-- **B5:** no lull. Mercer comes ashore Thursday in the lee of the point while it is still snowing; the helicopter still can't fly.
-- **B6:** keep the boss's two clauses (the Coast Guard is on the storm's distress calls; if a boat comes at them they'll come from an hour off). The Mercer license check comes back Saturday: no Hal Mercer out of Gloucester; lying to a federal officer is noted, and there is still nothing to board him for in that sea.
-- **B7 (the phone):** its job was to tell them when the ferry left the pier in the dark. Dane switches it off Sunday night, and Beth takes the ferry out with her lights off as far as the harbor mouth, so the big boat has to find them by ear; that is why the bigger engine comes up late out of the dark. She turns her lights on once she's found (the big boat then follows her lights into the ledges). Dane knows it went in on Saturday because the battery was near full and the bag was dry, with no ice on it. Anyone on Cutter could have walked down to the empty ferry that Saturday. No call-log claim.
-- **B8:** in the merged Ch 14, when he withdraws the hold on speaker, Dane says on the record: "And I'm involved with her. Write that down too." That is why he is taken off her protection at Pruett.
-- **B9:** Mercer knows the kid is with them because the kid's phone went silent and Tess's radio call named a boy in cable ties at the town office; one line.
-- **B10:** Wednesday afternoon Ned is on the car deck, cuffed to the rail, within Dane's sight.
-- **N1:** Ch 12 must not repeat Ch 09's "I let myself not know." Ned's night-run confession is new and plain, and Beth catches the lie he told on the beach.
-- **N2/N3:** Mercer's reason to come ashore: to see her face and to let the kid see his, so the kid stays quiet. Dane asks the kid "Is that him?" afterwards; the kid won't answer (that silence is why Ch 16's statement matters).
-- **N4:** keep Beth's accountability line in the repair ("Same thing I hated you for" or its equivalent).
-- **N5:** the Coast Guard loses the holed boat because it goes in among the island ledges where a cutter won't follow at night, and its lights go out.
-- **N6:** plant high water as Beth's reason to sail at ten.
-- **N7/N8:** strike every hidden-text line in the amendment.
-- **N9–N13:** take the auditor's fixes.
-- (Orchestrator, Ch 13 beats) Mercer's beard is **gray**, not red gone white, so a listener never confuses him with Russ. His tags: the orange float coat and the gold tooth. If the rebuilt Ch 12 doesn't leave the ferry's wrench with Beth, the windlass is a split of stove wood from the pile by her step.
-
-### Orchestrator decisions on chapters/chapter-14/issues-ms.md (Nov 6; binding)
-- Tide: high water Sunday Nov 22 is about 9 p.m. Ch 14: "We go at ten, an hour after high water, while there's still water over the rocks." Ch 15: "The tide had only just turned."
-- The phone: Dane finds it at eight and leaves it on; he switches it off as the last line comes off at ten, so its going dead tells them the ferry is moving, which is why Beth goes dark. Dating: the bag was dry under Friday night's spray, so it went in after Friday night, and the ferry sat at the pier all Saturday. Nobody came in by water on Saturday: Tess watched the harbor from the store steps all day. So somebody on Cutter.
-- Tess's radio line in Ch 15 is said to Dane, not to Beth: "Marshal. Truck's on the point. Light's on her." Her silence toward Beth holds until the sink in Ch 17.
-- The bullet hole in Beth's front door is at chest height (Ch 13); Ch 17 matches.
-- "She had never landed it before" means at Pruett as captain.
+## Changes to kept chapters (binding on the writer)
+
+*Targeted edits only. Everything not named stays word for word.*
+
+**Ch 01.** None.
+
+**Ch 02**
+1. Scene 2 (the police boat): cut Dane's boss's speech and the grand jury gloss to two spoken lines. One: the truck was clean, so her eyes are the whole case. Two: the grand jury, a room of ordinary people who decide if there's a trial, sits Monday the twenty-third. The prosecutor wants Beth in the room, and if they don't indict him that morning, Cole walks at two. Keep it as what the prosecutor wants.
+2. Scene 2: in the "Who did you tell" exchange, after Tess said sleep on it, add one clause: Cole Varney holds the loan on Tess's store.
+3. Scene 2: change Russ's part to "Russ said leave it till morning." Cut "Russ said he'd call the troopers himself in the morning," his line "I'd have called them at seven," and Beth's "I didn't wait."
+4. Scene 2: after the three names, add Dane: "So that's three."
+5. Scene 3 (the ropes): add one clause in the narration about Ned: his own boy lasted one winter on deck and went to the mainland. Name no city and no trouble.
+6. Scene 3, last lines, when Ned tries the wheel: add one sentence. Over his head hung the two radios, the one that talked to the Coast Guard and the one only the island used.
+7. Scene 4 (the last scene): cut the ferry's ramp, both trucks, and the morning run.
+8. Scene 4: keep Ned's hip, "You can't swim," and "I don't go in" in no more than four short lines.
+9. Scene 4: keep the hug, "You can let go" / "I know," the boats on the rocks in two lines, and the no-way-off list in one line.
+10. Scene 4: keep Russ's question, "Not there," and the last line as they are.
+
+**Ch 03**
+1. Scene 1 (packing): while Beth packs, she opens the pantry for matches. Inside the door is a pencil drawing of the rocks at the harbor mouth with one line running through them. Dane: "What's that?" Beth: "My father's way home. Alton Calloway didn't trust charts. Nobody's taken it since him." She shuts the door. Sixty words at most.
+2. Scene 1: put one beat of business (the phone into its zip bag, the sweater) between the pantry door and "He wanted her."
+3. Scene 1: in the line about what he sees below, cut the ferry's ramp.
+4. Scene 3 (the kiss): cut the paragraph in which Russ talks low into his phone at the end of the porch and Dane watches him put it away.
+5. Scene 4 (the radio call): when Russ's porch radio crackles, call it the island's radio, once. Change Russ's "Twenty minutes" to "I'll be quick." Nothing else in the chapter mentions how long he's gone.
+6. Keep Cole's lawyer "in a good coat."
+
+**Ch 04**
+1. Scene 1 or the start of scene 2: once the bolt is shut and Beth has listened, add Dane, low: "There's one way up here, and it's an outside stair. He'd have to climb it on that foot, in the open, at my gun. He'll wait for light." One line shows she believes him.
+2. Scene 2: leave her listening for the dragging step as it is.
+3. Scene 3 (Russ at dawn): cut "When did you get home?", "Late," the cap business that goes with it, and the line about Russ always giving a time.
+4. Scene 3: when Russ says the Dyer house was empty, add one clause: the summer people pay him to look in on the shut houses, and he keeps the list.
+5. Scene 3: keep the two-people logic and the last line as they are. Change "twenty minutes later he was at your window" only if it reads as a count against Russ.
