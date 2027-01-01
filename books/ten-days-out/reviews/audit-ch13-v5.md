@@ -1,0 +1,204 @@
+# Audit — ten-days-out (chapters 01–13, 31,174 words)
+
+Source: `docs/ai-fiction-tells.md` Parts 2, 3, 5 and `docs/postmortem-boring.md` C. Counts are regex and approximate; judge flagged items by function. FLAG means over cap.
+
+## 1. Repetition
+
+### Motif list (bible caps, whole book)
+
+| Motif | 01 | 02 | 03 | 04 | 05 | 06 | 07 | 08 | 09 | 10 | 11 | 12 | 13 | Total | Cap | |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| "Dollar says" (Dane's bet; Ch 06, Ch 17 on the page) | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 4 |  |
+| "I don't bet" (Beth's answer; Ch 06 on the page) | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 2 |  |
+| "Different ocean" (Ch 01) | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 1 | 1 |  |
+| "The right boots" (Ch 17) | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 1 |  |
+| Fudge (the boot store) | 1 | 0 | 0 | 0 | 0 | 2 | 0 | 0 | 0 | 0 | 0 | 0 | 3 | 6 | 10 |  |
+| "The government" as a person (Ch 01's exchange is one use with three hits) | 3 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 3 | 6 |  |
+| "Keeping count" | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 1 | 3 |  |
+| "Forty-one" | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 1 | 3 |  |
+| "Ice cube with opinions" | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 1 | 1 |  |
+| "I jumped" | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 1 | 2 |  |
+| "Fell toward the boat" | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 1 | 1 |  |
+| "Disappointing kit" | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 1 | 2 |  |
+| "Good till next August" | 0 | 0 | 0 | 0 | 2 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 2 | 2 |  |
+| "Four seventy-nine" | 0 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 1 | 1 |  |
+| Receipt | 0 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 1 | 1 |  |
+| "Load-bearing" | 0 | 0 | 0 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 1 | 1 |  |
+| "This is medical" | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 1 |  |
+| "Best medical" | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 1 |  |
+| The ham (tin, town office, Thanksgiving) | 0 | 0 | 0 | 0 | 0 | 0 | 2 | 0 | 0 | 0 | 0 | 0 | 0 | 2 | 9 |  |
+| "Ask me in five days" | 0 | 0 | 0 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 1 | 1 |  |
+| "Ask me again in ten days" (Ch 01) | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 1 | 1 |  |
+| "Who'd I tell" (Russ) | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 2 |  |
+| "Ask for ID" (Tess) | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 1 |  |
+| "Hold the light" (Ch 12, Ch 14) | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 3 |  |
+| "Good shirt" (Ch 14) | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 2 | 0 | 2 | 3 |  |
+| "Marshal price" (Ch 17) | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 3 |  |
+| "Till then you bail" (Ch 17) | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 1 |  |
+| "Here's how this goes" (Dane) | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 1 | 3 |  |
+| "Talk to me" (Beth's one ask, Ch 11) | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 1 | 3 |  |
+| "Ms. Calloway" (Dane, angry) | 3 | 0 | 0 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 5 | 8 |  |
+| "Okay" (once in the book, Ch 01; never Dane's habit, never Beth's pivot) | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 1 | 1 |  |
+| "I'm asking" (Ch 14, Ch 16) | 0 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 1 | 2 | 3 |  |
+| "Bethie" (Ned only) | 1 | 2 | 0 | 0 | 0 | 0 | 0 | 2 | 0 | 1 | 1 | 1 | 2 | 10 | 10 |  |
+| "Your marshal" (Ned, Tess) | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 3 |  |
+| Ned looks back | 1 | 1 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 1 | 0 | 0 | 1 | 5 | 8 |  |
+| Gloves off | 0 | 1 | 0 | 1 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 3 | 5 |  |
+| Bare-handed | 1 | 0 | 0 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 2 | 6 |  |
+| The boy she taught to row | 2 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 4 | 5 |  |
+| Split lip (the kid) | 1 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 2 | 4 |  |
+| Good coat (the lawyer) | 0 | 0 | 2 | 0 | 1 | 0 | 1 | 0 | 1 | 1 | 0 | 0 | 0 | 6 | 8 |  |
+| Gold tooth (Mercer) | 0 | 0 | 0 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 1 | 4 |  |
+| Reading glasses | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 1 | 3 |  |
+| "Somebody told him" | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 3 |  |
+| "You left the wheel" (Ch 15 payoff) | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 1 |  |
+| "You stopped talking" (Ch 15 payoff) | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 1 |  |
+| "Ten days" (title phrase) | 2 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 2 | 6 |  |
+| "Her eyes are the case" | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 3 |  |
+| "Good blanket" | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 1 | 2 |  |
+| "Cancel it" (Ch 12–14) | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 5 |  |
+| "Emergency protection" | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 2 |  |
+
+### Frequent 3–5 word n-grams (4+ uses, whole book)
+
+- 11× “the harbor road”
+- 7× “let go of”
+- 7× “had told him”
+- 6× “the whole way”
+- 6× “in both hands”
+- 6× “i'm going to”
+- 6× “dane looked at”
+- 6× “his other hand”
+- 5× “she had never”
+- 5× “she thought about”
+- 5× “both hands and”
+- 5× “a long time”
+- 5× “against his chest”
+- 5× “the coast guard”
+- 5× “said i know”
+- 5× “the whole road”
+- 5× “the front door”
+- 5× “side of the house”
+- 5× “she put her hand”
+- 5× “kept her eyes on the”
+- 4× “taught to row”
+- 4× “had never once”
+- 4× “the line went”
+- 4× “through the snow”
+- 4× “make a sound”
+- 4× “put his hand”
+- 4× “shaking so hard”
+- 4× “his free hand”
+- 4× “took her hand”
+- 4× “across the harbor”
+- 4× “truck was clean”
+- 4× “said to beth”
+- 4× “dane said he”
+- 4× “beth said i”
+- 4× “looked at beth”
+- 4× “didn't make a”
+- 4× “russ beth said”
+- 4× “he said low”
+- 4× “the harbor mouth”
+- 4× “shut the door”
+
+### Body-reaction words per 1,000 (tells 4.3; cluster matters, not any one)
+
+- jaw: 4 (0.1/1k)
+- knuckles?: 2 (0.1/1k)
+- throat: 8 (0.3/1k)
+- reath: 23 (0.7/1k)
+- pulse: 4 (0.1/1k)
+- chest: 19 (0.6/1k)
+- hands? (stopped|stilled|went still|flat): 9 (0.3/1k)
+- shoulders?: 26 (0.8/1k)
+- gaze: 0 (0.0/1k)
+- tightened: 1 (0.0/1k)
+- swallowed: 0 (0.0/1k)
+
+## 2. Ear (read-aloud check)
+
+| Ch | Words | Mean sent. | SD | ≤5-word share | Codes/1k | Numerals/1k | ALLCAPS/1k | Max opener run | Flags |
+|---|---|---|---|---|---|---|---|---|---|
+| 01 | 2,553 | 12.0 | 9.5 | 33% | 0.0 | 0.4 | 0.0 | 3 | mean short |
+| 02 | 2,195 | 11.4 | 7.7 | 25% | 0.0 | 0.0 | 0.0 | 3 | mean short |
+| 03 | 2,160 | 12.8 | 9.9 | 25% | 0.0 | 0.0 | 0.0 | 2 | mean short |
+| 04 | 2,569 | 11.2 | 7.6 | 27% | 0.0 | 0.0 | 0.0 | 2 | mean short |
+| 05 | 2,405 | 14.2 | 9.4 | 17% | 0.0 | 0.0 | 0.0 | 3 | short |
+| 06 | 2,802 | 13.0 | 9.6 | 22% | 0.0 | 0.0 | 0.0 | 3 | mean short |
+| 07 | 2,513 | 12.8 | 8.2 | 19% | 0.0 | 0.0 | 0.0 | 3 | mean short |
+| 08 | 2,271 | 13.1 | 9.4 | 16% | 0.0 | 0.0 | 0.0 | 2 | short |
+| 09 | 2,731 | 12.0 | 8.6 | 17% | 0.0 | 0.4 | 0.0 | 5 | mean short openers |
+| 10 | 2,697 | 12.6 | 8.5 | 21% | 0.0 | 0.4 | 0.0 | 3 | mean short |
+| 11 | 2,271 | 11.8 | 8.8 | 20% | 0.0 | 0.0 | 0.0 | 3 | mean short |
+| 12 | 2,070 | 12.1 | 7.3 | 15% | 0.0 | 0.0 | 0.0 | 3 | mean |
+| 13 | 1,937 | 13.0 | 9.7 | 23% | 0.0 | 0.0 | 0.0 | 3 | short |
+
+Targets: mean 13–18 with real spread; ≤5-word sentences under 15%; codes under 2/1k; numerals under 12/1k; all-caps under 6/1k; no four sentences in a row with the same opener.
+
+## 3. AI-fiction tells
+
+### Hard bans (remove outright)
+
+- none
+
+### Mood words per 1,000 (count; flag a cluster, not a word)
+
+- quiet: 18 (0.6/1k)
+- humm?(ing|ed)?: 1 (0.0/1k)
+- softly?: 0 (0.0/1k)
+- still(ness)?: 73 (2.3/1k)
+- ghost(ly)?: 0 (0.0/1k)
+- echo(ed|es)?: 0 (0.0/1k)
+- shadow: 2 (0.1/1k)
+- whisper: 1 (0.0/1k)
+- shimmer: 0 (0.0/1k)
+- flicker: 0 (0.0/1k)
+- glint: 0 (0.0/1k)
+- spectral: 0 (0.0/1k)
+- fragile: 0 (0.0/1k)
+
+### Phrases (count, whole book; any 3+ is worth a look)
+
+- 2× for the first time
+
+### Constructions against Part 3 caps
+
+| Construction | 01 | 02 | 03 | 04 | 05 | 06 | 07 | 08 | 09 | 10 | 11 | 12 | 13 | Total | /1k | Cap | |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| as if / as though | 1 | 0 | 2 | 0 | 0 | 0 | 0 | 2 | 1 | 2 | 0 | 1 | 0 | 9 | 0.3 | 1.0/1k |  |
+| the way (a|the|people|someone) ... | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 2 | 0.1 | 1/ch |  |
+| the kind of ... that | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0.0 | 2/ch |  |
+| with the (precision|care...) of someone who | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0.0 | 1/ch |  |
+| not because ... but because | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0.0 | 1/ch |  |
+| contrast construction (not X but Y / wasn't X. It was Y) | 0 | 3 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 4 | 0.1 | 0.0/1k | FLAG |
+| sentence-initial And/But/And yet | 5 | 2 | 1 | 1 | 1 | 0 | 2 | 1 | 1 | 2 | 3 | 0 | 3 | 22 | 0.7 | 3.0/1k |  |
+| em dashes | 2 | 1 | 0 | 1 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 5 | 0.2 | 2.0/1k |  |
+| semicolons | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0.0 | 2.0/1k |  |
+| perception filter (she noticed / could hear) | 0 | 0 | 1 | 3 | 1 | 1 | 1 | 0 | 1 | 0 | 2 | 1 | 0 | 11 | 0.4 | 1.0/1k |  |
+| one-sentence paragraph | 16 | 28 | 36 | 35 | 21 | 38 | 42 | 39 | 52 | 36 | 37 | 30 | 20 | 430 | 13.8 | report |  |
+
+### Scene cluster check (3+ tell groups in one scene → rewrite the scene, not the sentence)
+
+
+## 4. Jargon (words a reader with no boat, court, police or trade experience won't know)
+
+Caps: at most 2 distinct terms in the book's first 1,000 words; at most 6 distinct terms and 3 uses per 1,000 words in any chapter. A term the page explains in plain words the first time can be removed in the book's `jargon.txt` with a leading `-`. The plot-critical facts (what was found, who is in danger, what happens if they fail) must be in plain words whatever this count says.
+
+- First 1,000 words: 1 distinct (wheelhouse 2) 
+
+| Ch | Distinct | Uses | /1k | Top terms | |
+|---|---|---|---|---|---|
+| 01 | 2 | 3 | 1.2 | wheelhouse 2, grand jury 1 |  |
+| 02 | 3 | 5 | 2.3 | skiff 3, wheelhouse 1, grand jury 1 |  |
+| 03 | 1 | 2 | 0.9 | choke 2 |  |
+| 04 | 0 | 0 | 0.0 |  |  |
+| 05 | 0 | 0 | 0.0 |  |  |
+| 06 | 2 | 2 | 0.7 | skiff 1, grand jury 1 |  |
+| 07 | 1 | 7 | 2.8 | skiff 7 |  |
+| 08 | 1 | 1 | 0.4 | skiff 1 |  |
+| 09 | 2 | 2 | 0.7 | skiff 1, slip 1 |  |
+| 10 | 1 | 3 | 1.1 | skiff 3 |  |
+| 11 | 2 | 6 | 2.6 | hatch 5, skiff 1 |  |
+| 12 | 2 | 3 | 1.4 | wheelhouse 2, skiff 1 |  |
+| 13 | 1 | 2 | 1.0 | wheelhouse 2 |  |

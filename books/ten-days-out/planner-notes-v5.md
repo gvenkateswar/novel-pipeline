@@ -113,3 +113,9 @@ Each planner reports facts the next planner must honor. Read before writing any 
 ## From the Ch 14 and Ch 15 revisions
 - Alton's pencil line runs from the harbor mouth to the end of the point, inside the rocks, with one gap partway that leads in to it. The cuff key goes back round Beth's neck until the deputy takes it at Pruett.
 - Ned was paid by Cole for two years of night runs (stated in Ch 15). Mercer's whole crew is in handcuffs.
+
+## From the Ch 12 reader-fix round
+- Ch 12 ends on Ned, who felt the wheel steer all night, and on Dane expecting Sloan to ask him about it: the Sunday noon call in Ch 13 needs a clause on the wheel (Ned reports only the weather). The bent rod is on the pier. Dane told Beth he will not raise the year away again.
+
+## From the Ch 16 revision
+- Walt cut the patch and had told Tess, Russ and Joan by Saturday breakfast, so all four knew the wheel was mended. Ned has carried his copy of the letter since he wrote it.
