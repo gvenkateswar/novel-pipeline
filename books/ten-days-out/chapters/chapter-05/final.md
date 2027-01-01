@@ -32,7 +32,7 @@ On the counter Tess's phone buzzed. She had it before the second buzz.
 
 "Not now," she said, low, and turned it face down.
 
-Through the window Dane saw Russ on the steps, lowering his own phone from his ear. Dane bent to Beth's ear. "Her phone rang while Russ had his at his ear."
+Through the window Dane saw Russ on the steps, lowering his own phone from his ear. Dane bent to Beth's ear. "Her phone rang while Russ had his at his ear. That was him calling her, and she hid it."
 
 "Russ talks to Tess every day of his life."
 
@@ -40,17 +40,17 @@ Russ came in, knocking the snow off his boots. "Did I go round the shut houses o
 
 "Leave Beth with me, Marshal," Tess said. "The door locks. Coffee's extra."
 
-Tess meant it kindly, and Dane had spent ten minutes in her store liking people he couldn't rule out.
+Dane liked Tess, and he couldn't rule her out.
 
-"She comes with us," he said, and then, low, to Beth, "Somebody in this village sold you on Thursday. I don't know who's buying milk."
+"She comes with us," he said, and then, low, to Beth, "Somebody in this village sold you on Thursday, and they shop here like everybody else. I don't know who's buying milk."
 
 * * *
 
-Russ drove them up the east road, three across the bench seat. Dane couldn't rule him out either, but Russ had the truck and the only other gun, and Dane liked both where he could see them. Beth's thigh was against his, warm through two layers of denim. He wanted to put his hand on it, and he kept the hand by his gun and watched the trees.
+Russ drove them up the east road, three across the bench seat. Smoke meant the man was in there now, and by dark he'd be in some other house. Dane couldn't rule Russ out either, but Russ had the truck and the only other gun. Beth's thigh was against his, warm through two layers of denim. He wanted to put his hand on it, and he kept the hand by his gun and watched the trees.
 
-"Stop here," he told Russ, a little short of the house. "I can see the truck from that kitchen window."
+"Stop here," he told Russ, a little short of the house, with open snow on both sides of the road. "I can see the truck from that front window."
 
-He put Beth behind the wheel.
+He wouldn't walk her into a room with a gunman in it, and he wouldn't leave her outside alone with Russ. That left the truck, which had a lock and an engine. He put her behind the wheel.
 
 "Engine running, doors locked," he told her. "If you hear a shot, you drive to the store and you don't stop. I'll walk back, and you'll hear about it."
 
@@ -70,7 +70,7 @@ Dane went cold down to his boots. The man who was trying to kill her had sat her
 
 The kid was at her truck door.
 
-He had his back to the house and a pistol against the glass, and he was talking. He had watched them come from that chair and gone round through the trees, and he'd walked up to her while Dane's back was to the window.
+He had his back to the house and a pistol against the glass, and he was talking. He had watched them come from that chair, gone round through the trees, and crossed the open snow on that foot, all in the minute Dane's back was to the window. He was good at this too.
 
 Dane had the gun up, and he couldn't fire.
 
@@ -82,11 +82,11 @@ The kid stopped talking. His head went down.
 
 She threw the truck into reverse.
 
-It went backward down the road with the engine screaming, ran off the edge, and dropped into the ditch with a bang. Dane was already out the door. The kid was ahead of him, running at the truck on his bad foot, and Beth was square behind him again, and the boy raised his pistol and fired twice.
+It went backward down the road with the engine screaming, ran off the edge, and dropped into the ditch with a bang. Dane was already out the door. The kid was ahead of him, limping down the road after the truck, with Beth square behind him again, and he raised his pistol and fired twice.
 
 Steam went up from the hood. He had shot the engine, so nobody could come after him.
 
-He looked back once, and Dane saw a thin, scared face with a split lip. He couldn't have been twenty. Then he ran for the trees, keeping the truck between himself and Dane. Her head came up behind the windshield. Russ came wading round the side of the house, too late. Dane went thirty yards into the trees and stopped, because every yard was a yard away from her.
+He looked back once, and Dane saw a thin, scared face with a split lip. Close up he was younger than Beth had taken him for on the ferry, nineteen at the most. Then he ran for the trees, keeping the truck between himself and Dane. Beth's head came up behind the windshield. Russ came wading round the side of the house, too late. Dane went thirty yards into the trees and stopped, because every yard was a yard away from her.
 
 He went back.
 
@@ -105,8 +105,6 @@ That frightened Dane more than the pistol had. Somebody had sent the boy, and so
 "I locked you in a truck," he said, "and thought that was the job done."
 
 "You left me the keys, Marshal. That was the good part."
-
-"I'm putting that part in the report," he said. "I may lead with it."
 
 Then she saw the picture. Her hand came up toward it and stopped an inch short.
 
@@ -132,7 +130,7 @@ Anybody who'd ever bought a stamp could have reached that board.
 
 Ned Haskell was at the counter, big and stooped, both hands round a mug. He was looking at the picture in Beth's hand, at Beth with her chin up and her fists on his wheel, and he kept on looking. Dane's father had looked at him like that once, the day he got his badge, and had then asked him what it paid.
 
-Beth had told him about the job on the walk down. Ned was giving up the ferry in June, and if nobody on Cutter asked for it, the ferry board would hire a stranger.
+Beth had told him about the job on the walk down, with Russ behind them watching the trees. Ned was giving up the ferry in June, and if nobody on Cutter asked for it, the ferry board would hire a stranger.
 
 "He had that gun on me," she said, low, to Dane, "and I thought, I never asked Ned."
 
@@ -142,7 +140,7 @@ She turned round.
 
 "It's yours," Ned said. "I've had the letter written since the day you got your license. I was waiting on you to ask."
 
-Beth's hands came down flat on the counter and stayed there. One of those hands had gone steady to the gearshift that morning with a pistol at her face, and now she was pressing both into the wood to keep them still. Dane wanted to kiss her in front of the register, and for once in his life he had the sense to keep his mouth shut.
+Beth's hands came down flat on the counter and stayed there. One of those hands had gone steady to the gearshift that morning with a pistol at her face. They were shaking now. Dane wanted to kiss her in front of the register, and for once in his life he had the sense to keep his mouth shut.
 
 "You could have offered," she said.
 
@@ -150,29 +148,25 @@ Beth's hands came down flat on the counter and stayed there. One of those hands 
 
 * * *
 
-"Nobody hears where you sleep tonight, Ms. Calloway," Dane said, polite and slow. "Nobody."
+"Tell each of them a different house," Dane said, with his mouth at Beth's ear. "Whichever one he turns up at, we'll know who sold you."
 
-They were toe to toe at Tess's woodstove, their wet coats steaming.
+They were toe to toe at Tess's woodstove, their wet coats steaming. Across the store Tess was packing a box of groceries, Russ was watching the road, and Ned had his truck running at the steps.
 
-"How, then?" Beth said. "The loft's been found. My own keys are all for houses out the east road, and that's where he lives."
+"I put Russ's truck in a ditch," Beth said, low, "and that boy's still out there. One of them is driving us to it."
 
-"And I've tried a house on this road. He put a bullet through it." It was a bad habit in an argument, being fair.
+"Then lie to the other two, Ms. Calloway."
 
-"So I need a key and some food and a way to get there," she said. "Today I've got none of them."
+"They're helping me. I won't lie to their faces for it."
 
-Dane leaned in until his mouth was at her ear. "Then tell each of them a different house."
+"One of those faces may have sent him to your window."
 
-The bell rang. Ned had the door open on the snow and his truck running at the steps. Russ's was dead in a ditch, and a boy with a pistol was somewhere along that road.
+He saw that land. She stood there with it for a moment, and then she turned round.
 
-"One of them is driving us to it," Beth said, low. "And one of them has the key. They're helping me, Dane. I won't lie to their faces for it." She turned her head. "Russ. What have you got?"
+"Russ, I need the key to the north-side house," she said, out loud, to all three. "Tess, I need that box. Ned, I need a ride up there."
 
-Russ worked a key off his ring and laid it in her palm. "North side, four miles. Has it got wood in it? Last on my list that has."
+Nobody made her ask twice. Russ laid the key in her palm. "Four miles," he said. "It's the last one on my list with wood in it." Tess put the box in Dane's arms, and Ned went to hold the door.
 
-Tess came out of the back with a box of groceries and set it on the chair. She looked at the key. "That chimney smokes, Calloway," she said. "Open a window first."
-
-Dane had been losing arguments to her since Thursday and enjoying nearly all of them, and this was the first he'd have paid money to win.
-
-"Then it's three," he said, for Beth alone. "If he finds us there, it's one of them, and you'll have to say so."
+"Then it's three," Dane said, for Beth alone. "If he finds us there, it's one of them, and you'll have to say so."
 
 She looked at Russ, and at Tess, and at Ned holding the door for her. Her fingers had closed over the key until the knuckles went white.
 
@@ -180,9 +174,9 @@ She looked at Russ, and at Tess, and at Ned holding the door for her. Her finger
 
 On the store steps, where his phone found one bar, he texted his boss the kid, the shots and the house, in full sentences with periods, and held the screen where Beth could read it.
 
-By dark he had been through every room of the north-side house and tried every lock, and the place still smelled cold under the new fire. Ned carried in the last armful of wood on his bad hip, lit the lamp in the front room for her, and went.
+By dark they were at the north-side house. Ned carried the wood in on his bad hip, lit the lamp in the front room for her, and went.
 
-Beth took off her boots. "There's a bed upstairs," she said, "and I bought something this morning."
+Beth shut the bolt behind him. "There's a bed upstairs," she said, "and I bought something this morning."
 
 A whole night, and a bed, and her. He wanted it so badly he had to look at the door.
 
@@ -192,12 +186,18 @@ A whole night, and a bed, and her. He wanted it so badly he had to look at the d
 
 "Three people on this island know this house," he said. "Give me tonight in the chair, and then I'm yours for as long as the box lasts."
 
-She came across the room in her socks, took his face in both hands, and kissed him, once, slowly, for as long as she felt like it.
+She took his face in both hands and kissed him, once, slowly, for as long as she felt like it.
 
-"Sit, then," she said, and took the other chair. He sat down with his back to the wall and his gun on his knee, a man who had just talked himself out of the best offer of his life, with reasons.
+"Sit, then," she said.
 
-The picture lay on the table between them in the lamplight.
+He sat. She got down on the floor between his boots, leaned back against him, and pulled his free hand down inside the collar of her sweater, flat on her bare skin.
 
-"Somebody wanted your face on a wall in September," he said.
+"I hear better than you do," she said. "You watch. I'll listen."
+
+In nine years he had never kept watch with anybody. Her heart went slow and even under his palm, and he wanted her, and he could feel her listening.
+
+After a while she held the picture up over her shoulder, into the lamplight, where they could both see it.
+
+"You saw that crate two days ago," he said. "This went missing two months ago. Somebody wanted your face on a wall in September."
 
 "In September I hadn't seen anything."

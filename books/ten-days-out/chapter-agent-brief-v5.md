@@ -30,3 +30,12 @@ The previous draft is archived in `chapters-v4-r1/` (old chapter numbers). The o
 
 ## Replies to the orchestrator
 Short: a few lines, problems first.
+
+## Pipeline steps (the orchestrator names the step and the chapter NN; files are in `chapters/chapter-NN/`)
+Every step: read this brief and `planner-notes-v5.md` first; prose files hold prose only; run `wc -w` if you have a shell and report the number; never grow a chapter past its target plus 6%; keep every plant and "Must be said on the page" line from `beats.md`.
+- **Draft** (prose-writer): from `beats.md` → `draft.md`. Aim 3% under the chapter target. Read the chapter before it (its `final.md`, else the newest of `draft-dialogue.md`, `draft-revised.md`, `draft.md`), Ch 01's final for the settled voice, the chapter's `outline.md` entry, and the bible's voices, samples and rules. Heading: "# Chapter <Number in words>: <Title>", then the point-of-view name in bold.
+- **Continuity** (continuity-checker, chapter mode): newest draft against all earlier chapters (newest file of each), the outline entry and day tables, `beats.md`. Problems only → `issues.md`. Include: each plant and must-say line present or missing; contrast constructions; plot-critical facts not in plain words; anything that makes Dane look careless; Beth's father inside a love scene; any hint of which islander told Mercer the hour.
+- **Revision** (prose-writer): fix every MUST-FIX and each SHOULD-FIX a line can fix, flagged passages only → `draft-revised.md`. If the orchestrator gives a word ceiling, trim to it in the same pass.
+- **Dialogue** (dialogue-doctor): `draft-revised.md` → `draft-dialogue.md`, notes → `dialogue-log.md`. Not longer than the input.
+- **Voice** (voice-editor): `draft-dialogue.md` → `final.md`, notes → `edit-log.md`. Cut glosses and restated facts first; at most one scene ends on a short punchy line; run `python3 tools/audit.py books/ten-days-out` from the repo root and fix what it flags in this chapter (three contrast flags in Ch 02 are known false matches).
+- **Cold read** (cold-reader) and **plain read** (plain-reader): read only `chapters/chapter-01/final.md` up to this chapter's `final.md`, in order (where an earlier chapter has no `final.md` yet, the orchestrator names the file). Nothing else in the repo. Report on this chapter → `reader-notes.md` / `plain-reader-notes.md`. Say whether the chapter felt like one already read.

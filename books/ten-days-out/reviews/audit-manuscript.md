@@ -1,4 +1,4 @@
-# Audit — . (chapters 01–05, 11,865 words)
+# Audit — . (chapters 01–05, 11,882 words)
 
 Source: `docs/ai-fiction-tells.md` Parts 2, 3, 5 and `docs/postmortem-boring.md` C. Counts are regex and approximate; judge flagged items by function. FLAG means over cap.
 
@@ -80,7 +80,7 @@ Source: `docs/ai-fiction-tells.md` Parts 2, 3, 5 and `docs/postmortem-boring.md`
 - pulse: 2 (0.2/1k)
 - chest: 4 (0.3/1k)
 - hands? (stopped|stilled|went still|flat): 2 (0.2/1k)
-- shoulders?: 10 (0.8/1k)
+- shoulders?: 11 (0.9/1k)
 - gaze: 0 (0.0/1k)
 - tightened: 1 (0.1/1k)
 - swallowed: 0 (0.0/1k)
@@ -93,7 +93,7 @@ Source: `docs/ai-fiction-tells.md` Parts 2, 3, 5 and `docs/postmortem-boring.md`
 | 02 | 2,195 | 11.4 | 7.7 | 25% | 0.0 | 0.0 | 0.0 | 3 | mean short |
 | 03 | 2,160 | 12.8 | 9.9 | 25% | 0.0 | 0.0 | 0.0 | 2 | mean short |
 | 04 | 2,569 | 11.2 | 7.6 | 27% | 0.0 | 0.0 | 0.0 | 2 | mean short |
-| 05 | 2,388 | 14.2 | 9.6 | 18% | 0.0 | 0.0 | 0.0 | 3 | short |
+| 05 | 2,405 | 14.2 | 9.4 | 17% | 0.0 | 0.0 | 0.0 | 3 | short |
 
 Targets: mean 13–18 with real spread; ≤5-word sentences under 15%; codes under 2/1k; numerals under 12/1k; all-caps under 6/1k; no four sentences in a row with the same opener.
 
@@ -108,7 +108,7 @@ Targets: mean 13–18 with real spread; ≤5-word sentences under 15%; codes und
 - quiet: 8 (0.7/1k)
 - humm?(ing|ed)?: 0 (0.0/1k)
 - softly?: 0 (0.0/1k)
-- still(ness)?: 31 (2.6/1k)
+- still(ness)?: 30 (2.5/1k)
 - ghost(ly)?: 0 (0.0/1k)
 - echo(ed|es)?: 0 (0.0/1k)
 - shadow: 0 (0.0/1k)
@@ -137,7 +137,7 @@ Targets: mean 13–18 with real spread; ≤5-word sentences under 15%; codes und
 | em dashes | 2 | 1 | 0 | 1 | 0 | 4 | 0.3 | 2.0/1k |  |
 | semicolons | 0 | 0 | 0 | 0 | 0 | 0 | 0.0 | 2.0/1k |  |
 | perception filter (she noticed / could hear) | 0 | 0 | 1 | 3 | 1 | 5 | 0.4 | 1.0/1k |  |
-| one-sentence paragraph | 16 | 28 | 36 | 35 | 23 | 138 | 11.6 | report |  |
+| one-sentence paragraph | 16 | 28 | 36 | 35 | 21 | 136 | 11.4 | report |  |
 
 ### Scene cluster check (3+ tell groups in one scene → rewrite the scene, not the sentence)
 

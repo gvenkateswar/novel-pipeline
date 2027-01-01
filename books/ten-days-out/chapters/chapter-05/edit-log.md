@@ -22,3 +22,20 @@ Audit: nothing flagged in Ch 05. Scene cluster check empty. The one perception-f
 
 - [Flagged for writer]: Scenes 1, 3 and 4 each end on a quoted line fixed by the beat sheet or outline; scene 3 ("You could have asked.") is the punchiest. Left as assigned.
 - [Flagged for writer]: Scenes 1 and 3 run under their beat targets and scene 2 over. Rebalancing would need the writer.
+
+## Reader-fix round
+final.md edited in place by the prose writer. Estimated about 2,280 words, from 2,398 (not machine counted).
+
+- Woodstove argument rebuilt and cut: opens on the different-house plan, which now says what it would show. Beth refuses, then asks all three aloud for the key, the box and the ride. Cut: the loft, her own keys, the road house, the chimney line, "How, then?"
+- North-side house: the tour of rooms and locks is cut. Ned still lights the front-room lamp.
+- New last beat: they keep watch together, Beth on the floor against Dane's legs with his hand on her skin. She listens, he watches. The two chairs are gone.
+- Last exchange: "two days ago" and "two months ago" added, so it no longer depends on the month.
+- Hideout: why they go now, why Beth is in the truck, open snow round it, and how the kid beat that.
+- "Kitchen window" is now the front window, matching the chair. The reversing truck and the shots are simpler to follow.
+- Kid's age: "younger than Beth had taken him for on the ferry, nineteen at the most."
+- Phone call and milk line each given a plain clause. The walk back has Russ watching the trees.
+- Cut: one report joke, two wry summary lines about suspects and lost arguments, and the explained hands at the counter.
+
+**Commitments**
+- Beth and Dane keep the Saturday night watch together, Dane in the chair, Beth on the floor against him. No love scene.
+- Dane said aloud that one of the three may have sent the kid.

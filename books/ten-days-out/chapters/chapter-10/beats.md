@@ -1,6 +1,6 @@
 # Chapter 10 beats: Her Father's Kitchen
 
-*Built from `outline.md` v5. The old chapter is `chapters-v4-r1/chapter-13/final.md`. **[CARRY]** = word for word from it. **[CARRY, changed]** = nearly so. **[OUTLINE]** = fixed by the outline. Other quoted lines are new, checked against the contrast rule, and usable as written.*
+*Built from `outline.md` v5, and corrected to agree with `chapters/chapter-09/beats.md`. The old chapter is `chapters-v4-r1/chapter-13/final.md`. **[CARRY]** = word for word from it. **[CARRY, changed]** = nearly so. **[OUTLINE]** = fixed by the outline. Other quoted lines are new, checked against the contrast rule, and usable as written.*
 
 ## Flags
 
@@ -10,8 +10,8 @@
    - "It comes in on his boat!" is now "**The drugs come in on his boat!**" A listener needs the noun.
    - "I'd have been ashamed of you if you were" goes to **Dane**, as his answer to Beth's "I'm not sorry." The outline doesn't say who speaks it.
 3. **Mercer's half past eight** (the outline's day table) is said here as "before nine." Half past eight is already the hour the strap comes off Russ's leg, and a listener would tie the two together.
-4. **Resting on Ch 09, which was being planned in parallel. Check against its final text:** Ned has spent the night cuffed to the pipe at the town office with Russ's handcuffs. Dane still has Ned's phone and Ned's knife (left and right coat pockets, Ch 08). The first-aid box is in Tess's delivery truck with Beth. Beth has given Dane back his gun. If Ch 09 leaves Ned somewhere else, change one clause in Scene 6a.
-5. **Small additions, to close gaps:** the shot stops Mercer on the path, which gives Beth her two minutes (2, 3a). Russ's shotgun slides into the snow when he falls (2). Beth can't follow Tess because she is holding Russ down (3b). No other boat on the island floats, so nobody can chase the skiff (4). The father is seen in the crowd before he comes to the door (4).
+4. **State carried in from Ch 09.** The chapter opens minutes after Ch 09 ends. Mercer and one man are nearly at the shore below Beth's house, and the smoke is fresh. Ned is tied to the shelves in Tess's stockroom. Only Tess, Russ and Ned know the leads are alive. Beth hasn't slept for two nights, and her knee is taped again. Dane has his own gun, the kid's rifle and phone, and Ned's phone and knife. The first-aid box is at the store and has never been opened, so Beth picks it up on the way out. Ned is moved to the town office in Scene 6a.
+5. **Small additions, to close gaps:** Mercer waited for first light, because nobody can land on those rocks in the dark (1). The shot stops him on the path, which gives Beth her two minutes (2, 3a). Russ's shotgun slides into the snow when he falls (2). Beth can't follow Tess because she is holding Russ down (4). No other boat on the island floats, so nobody can chase the skiff (4). The father is seen in the crowd before he comes to the door (4).
 6. **Gone from the old chapter. Don't restore:** the hold, Russ and Dane watching all night, the pistol going off by Dane's ear, Tess's radio call for a helicopter, the stretcher, "I want you, Marshal. I haven't stopped," "They've got a boat," Mercer's visit to the town office, the gauze, the photo, "That coat's never been wet" (now in Ch 07), "Cancel it."
 
 ---
@@ -52,6 +52,7 @@
 | Payoff | Planted |
 |---|---|
 | Ned sold the boy | 09 |
+| "There's scissors in that box" (in part; said aloud in Ch 12) | 09 |
 | The kid can shoot at a shape and can't shoot at a face | 05, 07 |
 | The kid washes up | 05 |
 | Who wanted her picture in September (in part; Ned's half comes in Ch 11) | 05 |
@@ -61,7 +62,7 @@
 
 ### Numbers used (all in words)
 
-Ten minutes. Twice (Dane told Russ the side). Two men. Twenty to seven. Two thousand dollars. Ten steps. Twenty people. Thirty yards. Three shots (Dane). One shot (the kid). One shot (Mercer's man). Before nine. Half past eight (the strap). Six faces. Six men. Nineteen or so. Two years. Three towers. Twenty miles. Six (searchers). Nine. Three tomorrow. Monday.
+Ten minutes. Two nights (Beth without sleep). Twice (Dane told Russ the side). Two men. Twenty to seven. Two thousand dollars. Ten steps. Twenty people. Thirty yards. Three shots (Dane). One shot (the kid). One shot (Mercer's man). Before nine. Half past eight (the strap). Six faces. Six men. Nineteen or so. Two years. Three towers. Twenty miles. Six (searchers). Nine. Three tomorrow. Monday.
 
 ### Motif caps to watch
 
@@ -81,11 +82,11 @@ Ten minutes. Twice (Dane told Russ the side). Two men. Twenty to seven. Two thou
 
 **Surface action:**
 1. First sentence **[CARRY]**: "Dane Reyes lay in the snow under Beth's kitchen window at first light and watched the kid wash her dishes."
-2. The kid: **[CARRY, changed]** left arm bound to his chest in one of her dish towels. He washes a mug one-handed and sets it upside down. The pistol is on the drainboard. He stands on his right leg and lets the left one hang. He'd sat here all Tuesday in the cold, and last night he couldn't stand it and lit her stove. **[CARRY]** "The cold had beaten him."
-3. **The race, in two plain sentences.** Ned has sold this house to Hal Mercer. Mercer's skiff is on the stones down the shore, and two men are walking up from it. Ten minutes, maybe.
+2. The kid: **[CARRY, changed]** left arm bound to his chest in one of her dish towels. He washes a mug one-handed and sets it upside down. The pistol is on the drainboard. He stands on his right leg and lets the left one hang. He'd sat in this house all Tuesday in the cold, and before light this morning he couldn't stand it any longer and lit her stove. **[CARRY]** "The cold had beaten him."
+3. **The race, in two or three plain sentences.** Ned has sold this house to Hal Mercer. Mercer waited for first light, because nobody can land on those rocks in the dark, and now his skiff is feeling its way in below the hill with two men in it. Ten minutes, maybe.
 4. **What the boy is worth. [CARRY, changed]** "This boy could say who'd hired him. He could only do it alive."
-5. **Beth, in his head.** She's in Tess's delivery truck behind the rise, because she's supposed to be dead. **[CARRY, changed]** the exchange when he left her there: "If anybody bleeds, I'm coming up." / "Yes." / "You said yes fast." / "I've lost to you every day since the oar. I'm getting quick at it." She had looked at his mouth when he said it, and he'd carried that up the hill with him. Keep it under 60 words.
-6. Russ is round the front. Dane has told him twice to stand beside the door, behind the stone of the chimney.
+5. **Beth, in his head.** She's in Tess's delivery truck behind the rise with the ferry's first-aid box on her knees, because she's supposed to be dead. She hasn't slept for two nights. **[CARRY, changed]** the exchange when he left her there: "If anybody bleeds, I'm coming up." / "Yes." / "You said yes fast." / "I've lost to you every day since the oar. I'm getting quick at it." She had looked at his mouth when he said it, and he'd carried that up the hill with him. Keep it under 60 words.
+6. Russ is round the front with his shotgun. Dane has told him twice to stand beside the door, behind the stone of the chimney.
 7. **[CARRY]** "The kid lifted his head. His eyes came to the window and rested on the snow outside it." Dane doesn't breathe. The kid goes back to the mug.
 8. Russ's fist hits the front door.
 
@@ -114,7 +115,7 @@ Ten minutes. Twice (Dane told Russ the side). Two men. Twenty to seven. Two thou
 2. Russ, from beside the door, where he belongs: **[CARRY, changed]** "Hey in there! Russ Whitcomb, the constable. You're hurt, son, and it's cold, and there's two men coming up that path who want you worse than we do."
 3. **[CARRY]** "Then the voice moved, square in front of the door." **[CARRY]** "I've got nothing in my hands, look at them. Come on out."
 4. Dane understands it a second before it happens, and the page says so: Russ is showing his face to a shut door, and all the boy can see is a shape against the crack of light. Twice now this boy has had a face in front of his gun and couldn't do it. He has nothing to stop him this time.
-5. **[CARRY]** "The shot cracked through the door. Russ yelled and went down hard on the step." His shotgun goes off the step into the snow. **[CARRY]** "My leg! Damn it, he got my leg!"
+5. **[CARRY]** "The shot cracked through the door. Russ yelled and went down hard on the step." His shotgun, propped by the door, goes off the step into the snow with him. **[CARRY]** "My leg! Damn it, he got my leg!"
 6. Dane wants to run to him and holds the window, because anybody in that kitchen who has to run goes out over the sink. Beth told him that.
 7. The sash goes up. The pistol comes out first, in the good hand. Dane takes the wrist and bends it back on the frame. **[CARRY]** "Let go of it." The pistol drops in the snow. He hauls the boy out and puts him face down. Cable ties from Tess's store.
 8. **[CARRY]** "My arm." / "I know which one. I'm the one who shot it."
@@ -143,9 +144,9 @@ Ten minutes. Twice (Dane told Russ the side). Two men. Twenty to seven. Two thou
 
 **Surface action:**
 1. Name Dane in the first sentence. Russ is on his back on the step with both hands clamped on his thigh, and it's coming through his fingers. Dane puts his weight on it. It keeps coming. He can hold the leg or he can hold the gun, and there are two men round the side of the house.
-2. Tess's truck comes up the lane in low gear, in plain sight of the harbor road and the shore. Beth is out before it stops, first-aid box in one hand, gloves already off.
+2. Tess's truck comes up the lane in low gear, in plain sight of the harbor road and the shore. Beth is out before it stops, first-aid box in one hand, gloves already off. She goes down on the step on her bad knee as if she hadn't got one.
 3. **The choice, made with her eyes open.** Dane: "They're on the path, Beth. They'll see you." / "I know who'll see me. Move your hand."
-4. She opens the box. The scissors are rusted shut. She works them once, twice, and throws them in the snow. **[CARRY]** "Knife."
+4. She opens the box. It's the first time anybody has. The scissors are rusted shut. She works them once, twice, and throws them in the snow. **[CARRY]** "Knife."
 5. Dane puts Ned's rope knife in her hand. **The knife question, one beat only:** yesterday he asked Ned why he'd gone for a knife with a pair of scissors in the box beside him. There's something in that he wants to think about. Then Russ yells. **Nobody says it aloud.**
 6. She slits the trouser leg and packs the hole, two fingers deep. **[CARRY, changed]** "Shit," she tells the wound. "Press, Dane. Harder." She puts the strap from the box round the thigh above it, ties it, sticks the truck's wheel wrench through the knot and twists until the blood stops. Dane reads his watch aloud: **[CARRY]** "Twenty to seven." / **[CARRY]** "Remember it."
 7. Russ: **[CARRY, changed]** "Did I stand in the door? I stood in the door like a summer kid. You said the side." / **[CARRY]** "I did."
@@ -177,17 +178,17 @@ Ten minutes. Twice (Dane told Russ the side). Two men. Twenty to seven. Two thou
 
 **Surface action:**
 1. Mercer comes round the corner with his man behind him carrying a rifle, and stops. He looks at Beth, who was dead on a table at noon yesterday. **[OUTLINE]** "Captain," he says. "You're looking well."
-2. Dane is already behind the chimney stone with the rifle on him. Mercer's man keeps his own pointed at the ground. One rifle can't cover two men, and all three of them know it.
+2. Dane is already behind the chimney stone with the kid's rifle on him. Mercer's man keeps his own pointed at the ground. One rifle can't cover two men, and all three of them know it.
 3. **The sum, low, to Beth:** "He's the only one over there who knows you're alive. If he gets back to a phone, Danny's finished." / **[OUTLINE]** "So he doesn't get back," says Beth.
 4. **[OUTLINE]** "On your knees, Mr. Mercer." Very polite. Add: "You're under arrest."
-5. People are coming up the lane from the harbor road with coats over their nightclothes. Somebody says, "That's Beth." A man takes off his hat and doesn't seem to know he's done it.
+5. People are coming up the lane from the harbor road with coats over their nightclothes. Until this minute all of them thought the pair of them had drowned. Somebody says, "That's Beth." Somebody else says, "That's the marshal." A man takes off his hat and doesn't seem to know he's done it.
 6. **The kid starts to shout,** on his knees in the snow, at all of them, as loud as he can:
    - **[OUTLINE, changed]** "That's him! The drugs come in on his boat!"
    - **[OUTLINE]** "The lawyer paid me, two thousand dollars, behind the bus station!"
    - **[OUTLINE]** "They had me take her picture so I'd know her!"
    - New: "Now you all heard it! He can't shut up all of you!"
 7. What it does, said plainly. The drugs that killed two of this island's kids came in on that man's boat, and now everyone knows it. Beth hears about the picture and her face goes still: that was September. Nobody on the lane makes a sound. Mercer's smile goes. He starts to put his hands up. They're halfway.
-8. The red fire truck slides into the yard. Tess heard the shot and came. She's out of it before it stops. She sees Russ on the step and the blood, and nothing else.
+8. The red fire truck slides into the yard. Tess heard the shot from the store and came. She's out of it before it stops. She sees Russ on the step and the blood, and nothing else.
 
 **Subtext:** the boy is saving his own life, and he's worked out that the way to do it is to have no secrets left. For three seconds they have won everything.
 
@@ -243,7 +244,7 @@ Ten minutes. Twice (Dane told Russ the side). Two men. Twenty to seven. Two thou
 **Want:** Beth wants one thing in her own house to be where it belongs. *The reader learns it at* the mugs.
 
 **Surface action:**
-1. Beth washes to the elbows at the sink, and the water runs pink. She can't stop straightening things: a chair, a towel, the stove door.
+1. Beth washes to the elbows at the sink, and the water runs pink. She's been awake for two nights, and she can't stop straightening things: a chair, a towel, the stove door.
 2. She sees her handprints on his coat. "That won't come out." / "I wasn't going to try." She looks at him a second longer than she needs to.
 3. The mugs the kid washed are on her hooks with their handles out. **[CARRY]** "You put the mugs away wrong," she tells him. / "Sorry," says the boy who has just shot a constable, and he means it. **[CARRY, changed]** She takes one down, turns it, and hangs it back with the handle in. Dane laughs once through his nose and is ashamed of himself.
 4. The pantry door is open, where the kid has eaten off her shelves. On the inside of it is the pencil line. She stands in front of it a second too long. Dane watches her do it. She's thinking about her boat.
@@ -271,16 +272,16 @@ Ten minutes. Twice (Dane told Russ the side). Two men. Twenty to seven. Two thou
 
 **Surface action:**
 1. Open on the kid's finger. He's on the floor by the stove, looking at six faces on Dane's phone, and he puts his finger on the one in the good coat. "Him. He counted it out himself." Martin Sloan. So now somebody can say so.
-2. **What Ned did, in two sentences, as Dane glances round the room.** At half past eight he let the strap off Russ's leg, slow, with his fist in the packing, and the bleeding held. Then, without being asked, he dressed the arm of the boy he'd sold. Through the back-room door: Russ on a couch, Tess beside him with her right hand in a splint and a sling. Nothing can fly in this. She walked past Beth without a word.
+2. **What Ned did, in two or three sentences, as Dane glances round the room.** Dane had untied him from Tess's shelves and brought him over for the leg, since nobody else on the island could do it. At half past eight he let the strap off, slow, with his fist in the packing, and the bleeding held. Then, without being asked, he dressed the arm of the boy he'd sold. Through the back-room door: Russ on a couch, Tess beside him with her right hand in a splint and a sling. Nothing can fly in this. She walked past Beth without a word.
 3. Six men fill the doorway with their hats on. The one in front is the man from the path. He buried a son. "I want five minutes with that boy," he says.
 4. Dane gets up and stands in the door. He's polite. He'll have to hurt this man, and he doesn't want to.
-5. **Beth walks round Dane and up to the man,** with Russ's blood on her collar. He stood in the ice-room doorway for her yesterday with his hat off. "I heard you all," she says. "I'm sorry for it." Then **[OUTLINE]**: "He's nineteen or so. So was yours."
+5. **Beth walks round Dane and up to the man,** with Russ's blood on her collar. He came to the ice-room door for her yesterday with his hat off. "I heard you all," she says. "I'm sorry for it." Then **[OUTLINE]**: "He's nineteen or so. So was yours."
 6. He looks past her at the boy, for a long time. He turns round and goes, and the others go after him.
 7. Dane, low, while the room empties: **[OUTLINE]** "That man in the boat. He didn't get up." / "He shot at my neighbors." / "I know. I'll still be writing it down for a year." She puts her hand flat on the red prints on his coat and leaves it there a second.
 8. He tells her the kid and Ned will sleep on the ferry with him from tonight. "There's one door, and nobody's father on the other side of it."
 9. The door opens again, and it's the man. He's brought a shotgun, and he holds it pointed at the floor.
 
-**Subtext:** Dane has killed a man and wants her to know before anyone else says it. Beth stops something worse, by herself, with nine words.
+**Subtext:** Dane has killed a man and wants her to know before anyone else says it. Beth stops something worse, by herself, with a handful of words.
 
 **Texture budget:** six photographs on a phone. Ned's fist in the packing.
 
@@ -294,7 +295,7 @@ Ten minutes. Twice (Dane told Russ the side). Two men. Twenty to seven. Two thou
 
 ### Scene 6b
 
-**Setting:** the same room, a few minutes to nine, the door shut. Ned is cuffed to the pipe. His phone is on the desk, switched on. Sensory anchor: the phone rattling on the wood.
+**Setting:** the same room, a few minutes to nine, the door shut. Ned is on the floor by the pipe, with Russ's handcuffs on him now in place of the rope. His phone is on the desk, switched on. Sensory anchor: the phone rattling on the wood.
 
 **Characters:** Dane, Beth, Ned. (A voice.)
 
@@ -303,7 +304,7 @@ Ten minutes. Twice (Dane told Russ the side). Two men. Twenty to seven. Two thou
 **Surface action:**
 
 **Ned (about 130 words).**
-1. **[OUTLINE]** "You told Mercer where that boy was," Beth says. / "I did. He said they'd have the boy and leave mine be."
+1. **[OUTLINE]** "You told Mercer where that boy was," Beth says. / "I told him where I'd go, if I was a boy. He said they'd have him and leave mine be." (He guessed the house, and he guessed right.)
 2. She has worked something out from the kid's shouting. "Six years of Thursdays on that deck, and I saw one crate. How did the rest get across?"
 3. Ned: "Cole came down the pier one calm night, two years ago. Take it back across alone, he said, when the girl's gone home." He ran Cole's trucks over in the dark. **[OUTLINE]** "He paid me. I took it. It went on Danny." / "What was in them?" / **[OUTLINE]** "I never looked in one."
 4. **[OUTLINE]** "You're kind to whoever's in front of you, Ned. It's the ones you can't see." / **[OUTLINE]** "My boy's the one I can't see."
@@ -319,7 +320,7 @@ Ten minutes. Twice (Dane told Russ the side). Two men. Twenty to seven. Two thou
    - *Twenty miles of motels. Six of ours are going desk to desk, out of uniform.*
 9. **[OUTLINE]** "They're looking," Dane says. Ned reads it at arm's length. Then he stops looking at the phone and looks at Beth.
 
-**Subtext:** last night Beth was angry at Ned, and now she holds his son's life. Ned knows he has no right to ask her. Dane already knows what he wants her to do, and that it isn't his to say.
+**Subtext:** Beth came in here furious with Ned, and now she holds his son's life. Ned knows he has no right to ask her. Dane already knows what he wants her to do, and that it isn't his to say.
 
 **Texture budget:** the recording that proves nothing. The three towers (one clause; nobody explains it).
 
@@ -357,6 +358,7 @@ One scene ends on a prop. None ends on silence.
 | The scissors are rusted shut; she uses Ned's knife | 3a | Secret map: the knife |
 | "Twenty to seven," and the strap off at half past eight | 3a, 6a | Domain 9: within two hours |
 | "If he gets back to a phone, Danny's finished." / "So he doesn't get back." | 3b | B6 |
+| The neighbors see that Beth and Dane are both alive | 3b | Day table, Wednesday; lies table |
 | The drugs come in on his boat; the lawyer; two thousand dollars; the bus station; her picture | 3b | Day table, Wednesday; clue list |
 | Mercer holds Tess against his chest all the way to the boat; no clean shot | 4 | B6; Safer options 10 |
 | Mercer breaks her right hand himself, in two lines. "That's for the radio." | 4 | Author decision 5; Domain 11 |

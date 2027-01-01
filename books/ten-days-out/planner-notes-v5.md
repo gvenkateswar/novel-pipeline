@@ -42,3 +42,19 @@ Each planner reports facts the next planner must honor. Read before writing any 
 
 ## Orchestrator ruling: the kid's age
 - Ch 01 (fixed) says "maybe twenty-five" from a distance. From Ch 05 on, close up, he is younger than she thought: nineteen. Say it that way ("younger than she'd taken him for") so the two lines agree.
+
+## Correction to "From Ch 10 beats"
+- Ned starts Ch 10 tied in Tess's stockroom. Dane brings him to the town office for Russ's leg; he wears Russ's cuffs by nine and ends Ch 10 cuffed at the town office. He says he guessed the house: "I told him where I'd go, if I was a boy. He said they'd have him and leave mine be."
+
+## From Ch 05 final (reader-fix round)
+- Beth and Dane shared Saturday night's watch on the floor of the north-side house ("You watch. I'll listen."). No later chapter may say she slept upstairs or sat in the other chair that night.
+
+## From Ch 11 beats (state for Ch 12)
+- The three o'clock call comes first, with Ned cuffed above the hatch; he hears Beth's false yes and thanks her for the lie, which is his reason to wade out. By dusk Ned knows she lied to Sloan.
+- The secret sign: Mercer looks up at the sky and nods. Both leads say Ned left something out; the direction is not given.
+- The bag stays with Dane. Her license must be back on its nail by Ch 13. Dane would have had to ask for the new house and name on Friday; Ch 12 needs a clause saying he never asked.
+- She does not ask him to stay, and he does not offer (Ch 15 and 16 own that). Dane's "Shit" in Ch 11 is counted as the second time Beth has heard him swear: check against Ch 07.
+
+## From Ch 12 beats (state for Ch 13; full list at the end of that beat sheet)
+- The ropes were cut most of the way and the sea finished them. Beth steered one-handed while Dane wrapped her hands; giving him the wheel at the end is a first. The couple's question closes on "I'll let you know."
+- The chapter ends on wreckage rolling in the only way out: nobody can come in, so somebody must go out on Sunday night.
