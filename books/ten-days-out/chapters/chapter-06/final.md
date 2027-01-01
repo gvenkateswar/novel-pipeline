@@ -70,7 +70,7 @@ She jammed the boot on him and yanked the laces tight. Below them a flashlight w
 
 "Then I owe you a dollar." She had to get a breath to say the rest. "It's one of mine."
 
-It came out flat, she was that angry. Tess, Russ or Ned had told that boy where she'd be sleeping, and he had come and burned it. Her pan was still on the stove in there, in a house Russ had trusted her with.
+It came out flat, she was that angry. Tess, Russ or Ned had told that boy where she'd be sleeping, and he had come and burned it. Her pan was still on the stove, in a house Russ had trusted her with.
 
 "We follow his tracks," Dane said.
 
@@ -162,7 +162,7 @@ Dane was on his feet because Beth had his arm over her shoulders and most of his
 
 "Left foot. Flat one. Now up."
 
-She kept him down low, where every wave ran over their boots. "Walk where it's wet. It takes the tracks. It's a mile to the keeper's house, by the lighthouse. Say something, Marshal. Tell me what a jury'd make of this."
+She kept him down low, where every wave ran over their boots. "Walk where it's wet. It takes the tracks. It's a mile to the keeper's house, by the lighthouse. Say something, Marshal."
 
 He tried. Nothing came.
 

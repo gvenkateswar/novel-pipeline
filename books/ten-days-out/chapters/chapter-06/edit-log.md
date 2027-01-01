@@ -10,7 +10,7 @@ Word count by scene (body only) vs beat target: 1: 475/500. 2: 378/450. 3: 657 (
 - [Flagged for writer]: none.
 
 ## Reader-fix round
-Edited in place in final.md, 2026-12-31. No shell: length tallied by hand from the edits, at or just under the 2,818 input. Confirm with wc -w.
+Edited in place in final.md, 2026-12-31. No shell: length tallied by hand from the edits, about 2,814 (input 2,818); last scene about 905. Confirm with wc -w.
 1. Boss cleared in scene 2 (she's on the mainland; the Dyer house call came from somebody on Cutter). "It's one of mine" now follows that, after a breath, and the next paragraph says it plainly: Tess, Russ or Ned told the boy.
 2. Dane: "He couldn't shoot you to your face. A fire, he doesn't have to look at."
 3. Opens "Nobody came on Saturday night. On Sunday at dusk..."
@@ -19,7 +19,7 @@ Edited in place in final.md, 2026-12-31. No shell: length tallied by hand from t
 6. Dane's section starts with Beth dropping flat; the early "The wave took Dane off the rock" line is gone.
 7. Ending: his question, her hand still holding, then Beth: by morning somebody on the island will hear she's dead, and they'll be watching to see who.
 8. "Skiff": he gets in it and he's gone. "Swell": "The next wave came in, a long black swell."
-- Trims to pay for the additions: "Nobody could come up that way quietly"; "He was going to put his boots wherever she said"; "That frightened him more than the water did"; "From up there it would look like the end of them"; "and it didn't come back"; "He went where her voice said"; "Now she was asking him"; the shore-rocks comparison; "or tried to"; "He didn't tell her why"; "with salt on his tongue".
+- Trims to pay for the additions: "Nobody could come up that way quietly"; "He was going to put his boots wherever she said"; "That frightened him more than the water did"; "From up there it would look like the end of them"; "and it didn't come back"; "He went where her voice said"; "Now she was asking him"; the shore-rocks comparison; "or tried to"; "He didn't tell her why"; "with salt on his tongue"; "Tell me what a jury'd make of this."
 - Clarity: "their two sets of tracks"; "He felt her breathe in, and let it go" became "She was quiet a while."
 - Wave passage, "He opened his hand so it wouldn't take her too" and "He thinks we drowned" untouched.
 
