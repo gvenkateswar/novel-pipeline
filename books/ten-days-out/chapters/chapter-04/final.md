@@ -57,7 +57,13 @@ She put her hand over his mouth.
 
 She listened for a full minute. The wind. The water moving under the wharf. Nothing on the stair.
 
-Then she took her hand down and found his arm in the dark. His left sleeve was soaked to the wrist, and it was warm. The cut from Russ's window had been bleeding the whole way.
+Then she took her hand down.
+
+"There's one way up here," Dane said, low, "and it's an outside stair. He'd have to climb it on that foot, in the open, at my gun. He'll wait for light."
+
+She had just climbed that stair on two good feet, and she believed him.
+
+She found his arm in the dark. His left sleeve was soaked to the wrist, and it was warm. The cut from Russ's window had been bleeding the whole way.
 
 * * *
 
@@ -225,15 +231,9 @@ Beth put the bag on her shoulder.
 
 Russ looked at the tape on Dane's arm. "Blood on my woodpile. Yours, I figured."
 
-"When did you get home?" Beth said.
-
-Russ took his cap off and put it back on. "Late."
-
-Late wasn't a time. Russ always gave you a time, to the minute. She saw Dane hear it too.
-
 "And the Dyer house?" Dane said.
 
-"Empty." Russ leaned on the workbench. "Mrs. Dyer's been at her daughter's in Bangor since October. No boat on the shore, no tree on the roof. Back door open, and somebody used the phone on her kitchen wall."
+"Empty." Russ leaned on the workbench. "The summer people pay me to look in on the shut houses, and I keep the list. Mrs. Dyer's been at her daughter's in Bangor since October. No boat on the shore, no tree on the roof. Back door open, and somebody used the phone on her kitchen wall."
 
 "The Dyer house is out on the point across the harbor," Beth said. "An hour round by the road, with that foot. The call came from there at one, and twenty minutes later he was at your window. Did anybody pass you on that road?"
 

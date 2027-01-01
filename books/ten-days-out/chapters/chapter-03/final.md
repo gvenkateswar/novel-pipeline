@@ -18,13 +18,19 @@ He got in ahead of her by one step, which was the most he was going to get.
 
 Snow had sifted in under the sash over the sink and lay in a thin line on the floor. The house was empty. He had been sure it wouldn't be.
 
-She packed fast: clothes into a canvas bag, the phone in its zip bag, a thick wool sweater pulled on over her shirt.
+She packed fast, clothes into a canvas bag. She opened the pantry for matches. Inside the door was a pencil drawing of the rocks at the harbor mouth, with one line running through them.
+
+"What's that?" Dane said.
+
+"My father's way home. Alton Calloway didn't trust charts. Nobody's taken it since him." She shut the door.
+
+She sealed her phone in its zip bag and pulled a thick wool sweater on over her shirt.
 
 He wanted her. He'd wanted her since she swung an oar at his head, and it was the least useful thing he could think in a house a man had broken into. He looked out the window instead.
 
 Everything Cole's lawyer needed to make go away was standing in this kitchen, putting socks in a bag.
 
-Below, the ferry's ramp hung out over the water, and the lobster boats lay on the rocks. No way off.
+Below, the lobster boats lay on the rocks. No way off.
 
 At the door she shouldered the bag. "I'll sleep on the ferry. My old bunk in the crew room."
 
@@ -91,8 +97,6 @@ At eight Russ came in stamping snow, held his hands to the stove until they went
 By ten Dane had turned the kitchen light off so nobody on the road could see in. The only light was the stove's, orange through the crack in its door, and Russ's coffee sat on the back of it turning to tar. The generator roared through the wall, loud enough that anything said in this kitchen would stay in it.
 
 He stood at the edge of the window and watched the road.
-
-Out at the end of the porch Russ's phone lit his face. He talked into it low, with his back to the house. When he saw Dane at the glass, he put the phone away in his coat and looked at the road. Dane kept looking at him.
 
 Beth came and stood beside him, close. Her eyes were level with his. He didn't have to look down to fight with her.
 
@@ -174,7 +178,7 @@ Out on the porch the chair creaked as Russ shifted the shotgun. She let go of hi
 
 * * *
 
-At one in the morning the radio on Russ's porch rail crackled, loud.
+At one in the morning the island's radio crackled on Russ's porch rail, loud.
 
 Dane sat at the table with his back to the wall. Beth was asleep on the couch by the stove.
 
@@ -194,7 +198,7 @@ Dane couldn't argue with a man bleeding out. He couldn't go himself and leave he
 
 Russ keyed the radio. "This is Russ Whitcomb," he said, as formal as church. "On my way."
 
-He took the shotgun. "Twenty minutes." He went down the steps into the snow, and the porch was empty.
+He took the shotgun. "I'll be quick." He went down the steps into the snow, and the porch was empty.
 
 Dane talked, low and steady, because the house had gone too quiet. "My father drove one bus route in Lowell for thirty years," he said, "and he still can't win an argument about the thermostat."
 

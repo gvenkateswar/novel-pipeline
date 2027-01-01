@@ -1,4 +1,4 @@
-# Audit — . (chapters 01–04, 9,561 words)
+# Audit — . (chapters 01–04, 9,477 words)
 
 Source: `docs/ai-fiction-tells.md` Parts 2, 3, 5 and `docs/postmortem-boring.md` C. Counts are regex and approximate; judge flagged items by function. FLAG means over cap.
 
@@ -54,7 +54,7 @@ Source: `docs/ai-fiction-tells.md` Parts 2, 3, 5 and `docs/postmortem-boring.md`
 | "You left the wheel" (Ch 15 payoff) | 0 | 0 | 0 | 0 | 0 | 1 |  |
 | "You stopped talking" (Ch 15 payoff) | 0 | 0 | 0 | 0 | 0 | 1 |  |
 | "Ten days" (title phrase) | 2 | 0 | 0 | 0 | 2 | 6 |  |
-| "Her eyes are the case" | 0 | 1 | 0 | 0 | 1 | 3 |  |
+| "Her eyes are the case" | 0 | 0 | 0 | 0 | 0 | 3 |  |
 | "Good blanket" | 0 | 0 | 0 | 0 | 0 | 2 |  |
 | "Cancel it" (Ch 12–14) | 0 | 0 | 0 | 0 | 0 | 5 |  |
 | "Emergency protection" | 0 | 0 | 0 | 0 | 0 | 2 |  |
@@ -87,9 +87,9 @@ Source: `docs/ai-fiction-tells.md` Parts 2, 3, 5 and `docs/postmortem-boring.md`
 | Ch | Words | Mean sent. | SD | ≤5-word share | Codes/1k | Numerals/1k | ALLCAPS/1k | Max opener run | Flags |
 |---|---|---|---|---|---|---|---|---|---|
 | 01 | 2,553 | 12.0 | 9.5 | 33% | 0.0 | 0.4 | 0.0 | 3 | mean short |
-| 02 | 2,300 | 10.9 | 7.5 | 27% | 0.0 | 0.0 | 0.0 | 3 | mean short |
-| 03 | 2,164 | 13.0 | 9.9 | 24% | 0.0 | 0.0 | 0.0 | 2 | short |
-| 04 | 2,544 | 11.1 | 7.6 | 27% | 0.0 | 0.0 | 0.0 | 2 | mean short |
+| 02 | 2,195 | 11.4 | 7.7 | 25% | 0.0 | 0.0 | 0.0 | 3 | mean short |
+| 03 | 2,160 | 12.8 | 9.9 | 25% | 0.0 | 0.0 | 0.0 | 2 | mean short |
+| 04 | 2,569 | 11.2 | 7.6 | 27% | 0.0 | 0.0 | 0.0 | 2 | mean short |
 
 Targets: mean 13–18 with real spread; ≤5-word sentences under 15%; codes under 2/1k; numerals under 12/1k; all-caps under 6/1k; no four sentences in a row with the same opener.
 
@@ -104,7 +104,7 @@ Targets: mean 13–18 with real spread; ≤5-word sentences under 15%; codes und
 - quiet: 7 (0.7/1k)
 - humm?(ing|ed)?: 0 (0.0/1k)
 - softly?: 0 (0.0/1k)
-- still(ness)?: 30 (3.1/1k)
+- still(ness)?: 29 (3.1/1k)
 - ghost(ly)?: 0 (0.0/1k)
 - echo(ed|es)?: 0 (0.0/1k)
 - shadow: 0 (0.0/1k)
@@ -129,11 +129,11 @@ Targets: mean 13–18 with real spread; ≤5-word sentences under 15%; codes und
 | with the (precision|care...) of someone who | 0 | 0 | 0 | 0 | 0 | 0.0 | 1/ch |  |
 | not because ... but because | 0 | 0 | 0 | 0 | 0 | 0.0 | 1/ch |  |
 | contrast construction (not X but Y / wasn't X. It was Y) | 0 | 3 | 0 | 0 | 3 | 0.3 | 0.0/1k | FLAG |
-| sentence-initial And/But/And yet | 5 | 3 | 1 | 1 | 10 | 1.0 | 3.0/1k |  |
+| sentence-initial And/But/And yet | 5 | 2 | 1 | 1 | 9 | 0.9 | 3.0/1k |  |
 | em dashes | 2 | 1 | 0 | 1 | 4 | 0.4 | 2.0/1k |  |
 | semicolons | 0 | 0 | 0 | 0 | 0 | 0.0 | 2.0/1k |  |
 | perception filter (she noticed / could hear) | 0 | 0 | 1 | 3 | 4 | 0.4 | 1.0/1k |  |
-| one-sentence paragraph | 16 | 27 | 34 | 34 | 111 | 11.6 | report |  |
+| one-sentence paragraph | 16 | 28 | 36 | 35 | 115 | 12.1 | report |  |
 
 ### Scene cluster check (3+ tell groups in one scene → rewrite the scene, not the sentence)
 
@@ -147,6 +147,6 @@ Caps: at most 2 distinct terms in the book's first 1,000 words; at most 6 distin
 | Ch | Distinct | Uses | /1k | Top terms | |
 |---|---|---|---|---|---|
 | 01 | 2 | 3 | 1.2 | wheelhouse 2, grand jury 1 |  |
-| 02 | 3 | 6 | 2.6 | skiff 3, grand jury 2, wheelhouse 1 |  |
+| 02 | 3 | 5 | 2.3 | skiff 3, wheelhouse 1, grand jury 1 |  |
 | 03 | 1 | 2 | 0.9 | choke 2 |  |
 | 04 | 0 | 0 | 0.0 |  |  |

@@ -60,11 +60,9 @@ Dane put his boss on speaker.
 
 "She won't get on the boat. Tell her what you told me."
 
-"The truck was clean when the troopers stopped it. Cole's cold storage on the Pruett wharf has been hosed down. All we have is a little powder in the cracks of one crate. Her eyes are the case.
+"The truck was clean when the troopers stopped it, so her eyes are the whole case."
 
-"The grand jury sits Monday the twenty-third. The prosecutor could have a trooper read them your statement. She won't. She wants you in the room, and if they don't indict him that morning, he walks out at two."
-
-"The grand jury," Dane said to Beth, "is a room of ordinary people who decide whether there's enough for a trial. They've never heard of you. They're about to."
+"The grand jury sits Monday the twenty-third," Dane said to Beth. "That's a room of ordinary people who decide if there's a trial. The prosecutor wants you in the room, and if they don't indict him that morning, Cole walks at two."
 
 "Six hours," Beth said, "and I'm already 'the witness.'"
 
@@ -84,13 +82,11 @@ Dane looked at Beth. "Half past ten. You called at midnight. He was on his way b
 
 "Maybe. Who did you tell before you called?"
 
-"Ned, in the wheelhouse. Tess and Russ, at the store, on my way up the road. Tess said sleep on it. Russ said he'd call the troopers himself in the morning."
+"Ned, in the wheelhouse. Tess and Russ, at the store, on my way up the road. Tess said sleep on it, and Cole Varney holds the loan on her store. Russ said leave it till morning."
 
-"I'd have called them at seven," Russ said, to the snow.
+"So that's three," Dane said.
 
-"I didn't wait."
-
-Half past ten to three. He had crossed the bay in the sleet and sat out there in the dark, waiting for her lights to go out.
+Half past ten at night to three in the morning. The man had crossed the bay in the sleet and sat out there in the dark, waiting for her lights to go out.
 
 "I'm the only one who saw that kid with the drugs," Beth said. "If I run, Cole's people learn that kicking in a witness's door works. And look at Ned. He can't tie that boat up for a storm by himself."
 
@@ -122,7 +118,7 @@ By seven the wind had gone round, and it was pushing the ferry onto the pier.
 
 The ferry's steel side ground against the stone with every wave, a long low groan that came up through the pier into her boots. There was ice on the posts already. Snow came sideways through the pier lights.
 
-She and Ned were doubling the ropes. Every rope that held the ferry to the pier got a second one beside it. Ned worked the posts up on the pier. Beth worked below him on the float, between the ferry and the stone, where the back ropes came down. She pulled her gloves off with her teeth to tie the knots that mattered. Her fingers went white in a minute. She tied them anyway.
+She and Ned were doubling the ropes. Every rope that held the ferry to the pier got a second one beside it. Ned, whose own boy had lasted one winter on deck and gone to the mainland, worked the posts up on the pier. Beth worked below him on the float, between the ferry and the stone, where the back ropes came down. She pulled her gloves off with her teeth to tie the knots that mattered. Her fingers went white in a minute. She tied them anyway.
 
 Dane stood at the edge of the pier and passed down whatever she asked for. He had a teenager's knots from two summers on a lobster boat. They weren't hers, and he didn't pretend otherwise.
 
@@ -176,7 +172,7 @@ Dane was on his knees on the deck again.
 
 "You fell toward the boat," Beth said. "It's different."
 
-Ned climbed aboard and went slowly up the steel stairs to the wheel. He put both hands on the wheel and turned it. It spun. It spun all the way round with nothing on the other end, and he let go and watched it turn.
+Ned climbed aboard and went slowly up the steel stairs to the wheel. Over his head hung the two radios, the one that talked to the Coast Guard and the one only the island used. He put both hands on the wheel and turned it. It spun. It spun all the way round with nothing on the other end, and he let go and watched it turn.
 
 He slid the window open. "Snow's letting up a little," he called down. "It's not answering, Bethie."
 
@@ -184,21 +180,19 @@ He slid the window open. "Snow's letting up a little," he called down. "It's not
 
 The float was gone. One broken section was left, chained to the pier, tilted, half under water.
 
-The ferry's ramp hung out over the water. Two trucks were chained on the car deck, the open deck where the trucks park: a lumber truck and the co-op's bait truck. They'd gone aboard after the last crossing last night to be first off the morning run. There was no morning run. With the ramp over open water, they couldn't drive off, either.
-
 Ned came down off the ferry and sat on a post with his hand on his hip.
 
 "Your hip."
 
 "It's sixty-four, Bethie. It does what it likes."
 
-"You can't swim," Beth said. "And you still won't wear a life jacket."
+"You can't swim," Beth said.
 
-"Never needed one." He looked out at the harbor. "I don't go in."
+He looked out at the harbor. "I don't go in."
 
 Dane came off the ferry, stiff in both knees, and took hold of her. Both arms, in the snow. She let him.
 
-Over his shoulder, the lobster boats tied out in the harbor were dragging. The first one hit the rocks on the far side and rolled. Then the second. She watched Russ's boat go with them, slow, and lie down on the rocks like it was tired. Russ stood at the shore end of the pier and watched it go.
+Over his shoulder, the lobster boats tied out in the harbor were dragging onto the far side, one after another. She watched Russ's boat go with them, slow, and lie down on the rocks like it was tired.
 
 "You can let go," she said.
 
@@ -206,7 +200,7 @@ Over his shoulder, the lobster boats tied out in the harbor were dragging. The f
 
 He didn't, not for another breath. She didn't step back, either.
 
-There was no way off now. No police boat. No ferry. No float. And the island's own boats were on the rocks.
+There was no way off now: no police boat, no ferry, no float, and the island's own boats on the rocks.
 
 Ned got up off the post and limped up the harbor road toward home. At the top he looked back once and lifted a hand.
 
