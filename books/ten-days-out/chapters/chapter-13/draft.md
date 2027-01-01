@@ -102,8 +102,6 @@ He put down the knife. He put down the fork.
 
 The wave had been coming, and he'd let go so it wouldn't take her with him, and he'd gone under thinking that was the last he'd get of her, and he'd lain awake on that ferry thinking that was the second he lost her, and all week she'd been walking around with this. Nobody had ever loved him for letting go of something.
 
-He had a speech. He couldn't find it.
-
 "Can I kiss you? I'm asking."
 
 "Ask faster."
@@ -132,19 +130,19 @@ At dusk on Sunday Dane thanked the men on the pier and told them to go home and 
 
 "You saw her land it," he said. "It's not going anywhere till Tuesday."
 
-They believed him. He didn't enjoy it, but twenty people couldn't keep a thing off the radio, and Mercer had a radio.
+They believed him. He didn't enjoy it, but anything twenty people knew, Mercer would hear.
 
-The last to go was the father who'd buried a son. He stood under the pier lamp with a shotgun on his arm, looking at the cabin window, where the kid was. Dane went and stood in the way. Then Joan came and took the man by the arm. "Come on, dear. You've not eaten." By six the pier was empty.
+The last to go was the father who'd buried a son. He stood under the pier lamp with his shotgun, looking at the kid's window. Dane went and stood in the way. Then Joan came and took the man by the arm. "Come on, dear. You've not eaten." By six the pier was empty.
 
-At nine Dane told four people, each to their face, and each said it back: "Ten." Tess, in the fire truck with its radio lit on the dash, would put her light on the point. Russ, on his couch by the big radio, would listen for trouble, and he handed over his handheld. "Keep it off till you need it. That battery's older than me." Walt, with the co-op's radio on his coat, would throw the ropes. Joan, with a radio on her desk in the ferry office, would put out the lamps.
+At nine Dane told four people, each to their face, and each said it back: "Ten." Tess, in the fire truck with its radio lit, would put her light on the point. Russ, on his couch by the big radio, would listen for trouble, and he handed over his handheld. "Keep it off till you need it. That battery's older than me." Walt, with the co-op's radio on his coat, would throw the ropes. Joan, with a radio on her desk in the ferry office, would put out the lamps.
 
-"I'd tell nobody," he said to Beth, at the ramp. "But the ropes won't throw themselves."
+"I'd tell nobody," he said to Beth. "But the ropes won't throw themselves."
 
 "An hour," she said. "Who could do anything with an hour?"
 
 * * *
 
-Both radios over the ferry's wheel stayed switched off till they went. Down in the cabin, by one lantern, Dane was tying a life jacket on the kid.
+Down in the ferry's cabin, by one lantern, Dane was tying a life jacket on the kid.
 
 "Why've I got to go?"
 
@@ -168,7 +166,7 @@ Nobody had told him. Dane's hands stopped on the knot.
 
 "I did."
 
-"Or it's the other way about," said Dane, who'd sat through that call and thought it was about the weather.
+"Or it's the other way about," said Dane, who'd thought that call was about the weather.
 
 "Or it's the other way about," said Ned. "You've only got me."
 
@@ -178,7 +176,7 @@ Nobody had told him. Dane's hands stopped on the knot.
 
 "Then it's your call." He hated it, and he let her see it.
 
-She stood square in front of Ned. "If they see us go, your boy pays for it."
+She faced Ned. "If they see us go, your boy pays for it."
 
 "He pays at two o'clock Monday anyhow. Nobody'll need him after that. I can count."
 
@@ -206,13 +204,13 @@ There was a moon up there somewhere, nearly full, and none of it was getting thr
 
 "One boat, four men. He's got rifles," Dane said. "And the minute he stops answering, Sloan knows why, and Danny's dead. They'll have Mercer the second you're across."
 
-The pier went dark, lamp by lamp, and Walt threw the last rope. Beth switched on the two radios, the Coast Guard's and the island's, and took the ferry out with no lights on. Broken planks knocked along its side.
+The pier went dark, lamp by lamp, and Walt threw the last rope. Beth switched on the two radios, silent till now, the Coast Guard's and the island's, and took the ferry out with no lights on. Broken planks knocked along its side.
 
 "Left a touch," said Ned, listening.
 
 She went left. Then they were through, and Dane, with his hand flat on her back, felt her breathe out.
 
-The Coast Guard's radio screamed. It was a man: a fishing boat, six men, going down, off the north end. A plain voice talked over the end of it, to them. "Ferry, we've got to take that. Hold where you are."
+The Coast Guard's radio screamed. It was a man: a fishing boat, six men, going down, off the north end. A plain voice cut in. "Ferry, we've got to take that. Hold where you are."
 
 The white light swung north and went. Dane would have gone too.
 
