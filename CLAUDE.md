@@ -40,7 +40,7 @@ Two novellas went through this pipeline in October 2026 (`docs/changelog.md`). F
 2. **Every editing stage subtracted and none added.** Prohibitions piled up round by round and drained the prose. Rules now come in pairs: any new prohibition is paired with a positive requirement, and the bible's World rules have a ceiling of 20.
 3. **The pipeline could not see what the page had revealed, promised or cost.** Agents that have read the bible read the book they expect. The sample reader and cold reader never see planning files; the plot auditor and the commitments check exist to catch what a fix promises elsewhere.
 
-4. **Nobody owned the shape of the whole book** (added Dec 31, 2026). Ten Days Out took six revision rounds and fourteen tournaments and its whole-book pull stayed at 5.2, because its faults were in the plan: one loop repeated through the middle, a traitor the reader named in Ch 01, and nothing to wait for after the reveal. Tournaments choose among versions of the same beats. The story editor and the shape gate exist to change the beats.
+4. **Nobody owned the shape of the whole book** (added Dec 31, 2026). One book took six revision rounds and fourteen tournaments and its whole-book pull did not move, because its faults were in the plan for the book (details in `docs/changelog.md`; kept out of this file because blind readers load it). Tournaments choose among versions of the same beats. The story editor and the shape gate exist to change the beats.
 
 **Reader calibration (Oct 29, 2026).** 40 published romances and 611 scored reviews are summarized in `docs/reader-calibration.md`. Its rules are in the romance genre map and the agents: the one-talk test for every conflict between the leads (logic gate), age-true leads, the courtship on the page, motif caps on pet names, and the packaging check below.
 
@@ -115,7 +115,7 @@ The author can switch this on per book in `book-brief.md`. While on:
 3. @plot-auditor in **manuscript mode**: the causal audit plus the story-level audit from `docs/ai-fiction-tells.md` Part 7. Saves `reviews/manuscript-audit.md`.
 4. @domain-checker on the manuscript. Saves `research/domain-check-manuscript.md`.
 5. @cold-reader full read → `manuscript-reader-notes.md`. @sample-reader whole-book pull curve → `reviews/pull-curve.md`.
-5a. @story-editor in manuscript mode → `reviews/story-edit.md`. **If the verdict is REBUILD PART or REBUILD WHOLE, the revision round in step 7 is replaced by a rebuild:** the rebuild order goes to the author (it changes the approved outline); on approval, @story-architect re-outlines, then the logic gate and the shape gate run on the new outline, then the rebuilt chapters go through the chapter pipeline. **A whole-book pull-gate fail whose average did not move after a revision round always goes to the story editor, never to another round of tournaments** (Ten Days Out, Nov 6: 5.2 before and after).
+5a. @story-editor in manuscript mode → `reviews/story-edit.md`. **If the verdict is REBUILD PART or REBUILD WHOLE, the revision round in step 7 is replaced by a rebuild:** the rebuild order goes to the author (it changes the approved outline); on approval, @story-architect re-outlines, then the logic gate and the shape gate run on the new outline, then the rebuilt chapters go through the chapter pipeline. **A whole-book pull-gate fail whose average did not move after a revision round always goes to the story editor, never to another round of tournaments**.
 6. **Packaging check.** Orchestrator compares the brief's packaging promise (title promise, heat label, content notes, holiday) against the manuscript and the audit. Every mismatch is fixed in the packaging or the text before external review; readers punished every mismatch in the calibration set, both directions. Saves `reviews/packaging-check.md`.
 7. Orchestrator writes `reviews/revision-brief.md` from all of the above: binding, with completion questions a fresh reader must be able to answer from the page. Run one internal revision round (writer → continuity in **commitments mode** → dialogue doctor → voice → audit → cold read). Then the external review.
 
@@ -146,6 +146,7 @@ Any reader-notes or review file names the exact draft it read.
 
 - Never modify `story-bible.md` except in setup step 8 or when the author explicitly asks.
 - Never skip the continuity checker or the audit.
+- This file is loaded into every agent's session, blind readers included. Never put a plot fact, a culprit, a named weak chapter or a book-specific diagnosis in it; those go in `docs/changelog.md` or the book's own files. (Dec 31, 2026: a line here about one book's early-guessed secret primed the sample reader's suspect read.)
 - Never give the cold reader or the sample reader a planning file. Pass them chapter numbers only. `final.md` holds prose only; edit logs go in `edit-log.md` beside it.
 - An agent that flags an unresolvable conflict with the bible stops the pipeline; report to the author.
 - Chapter numbering is zero-padded: chapter-01, chapter-02.
