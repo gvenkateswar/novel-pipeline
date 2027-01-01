@@ -274,7 +274,7 @@ His palm came back to her breastbone. Now he could have her heart and the door b
 
 "That's a yes. I turned us round for it."
 
-When his fingers reached her she was wet, and behind her she heard him swallow. She laid her hand over his and eased him to the pace she wanted. The first time the sound came out of her it surprised them both, and he laughed against the back of her neck.
+His fingers got to where she was wet, and behind her she heard him swallow. She laid her hand over his and eased him to the pace she wanted. The first time the sound came out of her it surprised them both, and he laughed against the back of her neck.
 
 "I want you inside me," she said.
 
