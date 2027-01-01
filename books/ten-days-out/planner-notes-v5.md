@@ -16,3 +16,12 @@ Each planner reports facts the next planner must honor. Read before writing any 
 - The first-aid box is still shut (nobody knows the scissors are rusted). Blanket and dry socks are there. Ned's wrists are tied with rope.
 - Beth says "Danny" aloud for the first time. Ned has said only that the caller is "very polite"; no name; nobody has asked where Danny is. Dane's boss has Martin Sloan's name.
 - Ch 08 assumes from Ch 07: Beth's knee untaped, the skiff sunk in the cove, the kid still has his pistol, Beth has her house keys. Beth wears a dark sweatshirt; the stove stays unlit.
+
+## From Ch 07 beats
+- Dane has the kid's phone and rifle. The kid has a pistol, a left-arm wound, no boat, and knows they are alive. His skiff is sunk in the cove shallows. Beth's knee is packed with snow only; Dane has a scalp cut.
+- Dane's boss and the prosecutor know they are alive. Martin Sloan and Mercer are named in Ch 07.
+- Tess darned the glove's red thumb and took the glove home. Beth said "I'll have to tell her I stood here" (pays in Ch 09).
+- Line to avoid anywhere: "She was the case, and he had no other move." (In v5 the kid runs into Beth by accident.)
+
+## Orchestrator ruling: the first night's timing (Ch 01–02)
+- Beth told Ned in the wheelhouse, then Tess and Russ at the store on her way up the road, all **before** the kid's skiff left Pruett at half past ten. The ferry was back at the island by about half past nine. No page gives the hour she reached the store, and no chapter may put it after half past ten: if it were, the skiff's hour alone would clear Tess and Russ. Keep "half past ten" out of any scene where the three are weighed against each other.
