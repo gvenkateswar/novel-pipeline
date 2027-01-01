@@ -58,3 +58,19 @@ Each planner reports facts the next planner must honor. Read before writing any 
 ## From Ch 12 beats (state for Ch 13; full list at the end of that beat sheet)
 - The ropes were cut most of the way and the sea finished them. Beth steered one-handed while Dane wrapped her hands; giving him the wheel at the end is a first. The couple's question closes on "I'll let you know."
 - The chapter ends on wreckage rolling in the only way out: nobody can come in, so somebody must go out on Sunday night.
+
+## From Ch 08 revision
+- Drifts keep trucks out of the dentist's lane, so in Ch 09 they leave on foot. Ned believed Beth dead "two nights and a day". The page says plainly "Sloan had Ned's son."
+
+## From Ch 12 beats (after reconciling with Ch 11)
+- Her bag, license inside, is still aboard at the landing; Dane takes it up afterward and rehangs the license off the page. Dane never offers to stay and Beth never asks. Beth already told Sloan "The steering's gone" in Ch 11, so in Ch 14 it is Dane's first use of the line, not the book's.
+
+## From Ch 13 beats (state for Ch 14; wins over the Ch 14 planner's assumptions)
+- The cuff key hangs on twine round Beth's neck (her taped hands cannot work a pocket). Ned works out ten o'clock himself from high water. Beth is looking at Ned at twenty past nine (Ch 16 relies on it). The secret sign is the weather answer Ned gives Sloan.
+- The ferry's radios stay switched off until they cast off. The warning to Mercer went out on the island's radio at 9:20. Ch 16 needs a clause (for example, Mercer's deckhand says it came in on a channel nobody on Cutter uses), so the other three are not cleared by what they heard.
+- Supper is nine pork chops (the ham belongs to Ch 07 and Ch 16). Dane left his bag in her hall without asking; she calls him on it: "You ask me. Every time."
+- Ned's phone is on the shelf by the wheel. Dane has Russ's handheld radio, low battery. The kid's rifle needs a clause to put it aboard.
+
+## From Ch 14 beats (state for Ch 15)
+- The police have Danny, his minder and the minder's phone; Ch 15 must say so (Ch 14 does not). Beth's black hat is used up on Dane's wound. "Sloan's still loose" is said before Dane's last question.
+- Why Sloan believes Ned on the call: "At noon I thought it was. They never told me till they had me aboard." The swell is why the Coast Guard does not take Dane off.

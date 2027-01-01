@@ -1,6 +1,6 @@
 # Chapter 12 beats: The Wheel
 
-*Built from `outline.md` v5. The old chapter is `chapters-v4-r1/chapter-14/final.md` (its first three scenes only). **[CARRY]** = word for word from it. **[CARRY, changed]** = nearly so. **[OUTLINE]** = fixed by the outline. Other quoted lines are new, checked against the contrast rule, and usable as written.*
+*Built from `outline.md` v5, and corrected to agree with `chapters/chapter-11/beats.md`. The old chapter is `chapters-v4-r1/chapter-14/final.md` (its first three scenes only). **[CARRY]** = word for word from it. **[CARRY, changed]** = nearly so. **[OUTLINE]** = fixed by the outline. Other quoted lines are new, checked against the contrast rule, and usable as written.*
 
 ## Flags
 
@@ -9,8 +9,8 @@
 3. **The ropes were cut part way.** The outline says cut clean at dusk, but the ferry only breaks loose at night, with Dane aboard. So: cut most of the way through, low down where the ice hid it, and the sea did the rest. Without this, Dane looks careless.
 4. **One carry-over dropped.** In the old chapter Dane holds the wheel while he wraps her hands. The outline saves that for the end ("Hold the wheel a second"). So she steers with one hand while he wraps the other, and then changes over. **Nobody touches the wheel but Beth until the last lines of 2c.**
 5. **Lines adjusted, for the ear:** "I said 'so do we'" gets one clause saying what it ended. "The spare tiller" becomes "the spare bar for steering by hand." "Charge you for the gas" becomes "diesel," per the bible. No outline line failed the contrast rule.
-6. **Small additions:** Beth's jump from the pier into Dane (1a). The kid's picture of the New Bedford woman at her sink (2b). One question and answer, "And if they come for me here?" (2c), because the break was about exactly that.
-7. **Ch 11 had no beat sheet when this was written.** What this chapter assumes from it is listed near the end. Check it against Ch 11 before drafting.
+6. **Small additions:** Beth's jump from the pier into Dane (1a). The kid's picture of the New Bedford woman at her sink (2b). One question and answer, "And if they come for me here?" (2c), because the break was about exactly that. **His answer gives her the choice and offers nothing. He does not say he'd stay, and she doesn't ask him to** (Ch 15 and 16 own both).
+7. **Checked against the Ch 11 beats.** Ned knows she lied to Sloan (2a). Dane never asked for the house and the new name (2c).
 
 ---
 
@@ -36,7 +36,7 @@
 | Condition at a cost ("You ask me. Every time.") | Ch 13. **The cost is paid here, in 2c** |
 | Ordinary beat (supper) | Ch 13 |
 
-**Do not use here. All of it is Ch 13's:** "You ask me. Every time. Even when you're sure." "Then ask fast." "What do you want, Dane?" "On the other side." His term about telling her she's wrong. Any kiss. Any "I love you," or any mention of the five days.
+**Do not use here. All of it is Ch 13's:** "You ask me. Every time. Even when you're sure." "Then ask fast." "What do you want, Dane?" "On the other side." His term about telling her she's wrong. Any kiss. Any "I love you," or any mention of the five days. **Nor this, which is Ch 15's and 16's:** any offer from him to stay, or any request from her.
 
 ### Plant list
 
@@ -46,7 +46,7 @@
 | The patched steering rod, known to Walt and the people he works beside | 1a | 13, 14, 16 |
 | Two radios over the wheel: the Coast Guard's, and the island's own | 1b | 13, 14, 16 |
 | Tess's light on the rocks, worked with one hand | 1b | 14 |
-| Ned at her back in the wheelhouse | 2a | 13, 14 |
+| Ned at her back in the wheelhouse, knowing she lied | 2a | 13, 14 |
 | New Bedford: found by a Christmas card; being moved tonight | 2b, 2c | 16 |
 | Dane off her detail at six on Monday, and he'll answer for it under oath | 2c | 13, 15 |
 | Her hands: torn, wrapped, hard to close | 1b to 3 | 13 (taped), 14 (can't work a pocket), 15, 16 |
@@ -63,11 +63,12 @@
 | New Bedford, a new name in a new state | 07, 11 |
 | "And so do we" | 11 |
 | The bag he packed | 11 |
+| The house and the name he said he'd have to ask for on Friday | 11 |
 | The jury, and "if they ask, I say yes" | 03 |
 | Beth alone at the wheel, after eleven years | 01, 05 |
 | The rope that parted like a shot | 02 |
 | The lobster boats on the rocks | 02 |
-| Ned's lie that the wheel is past mending | 11 |
+| Ned telling Mercer the wheel is past mending (he believed it) | 11 |
 
 ### Numbers used (all in words)
 
@@ -75,7 +76,7 @@ Eleven years. One rope. Two radios. An hour in. Both palms. A few yards. Two and
 
 ### Motif caps to watch
 
-"Bethie" once (2a). "Good shirt" twice, in one exchange. Mercer's "one light" twice. "Captain," "good coat," "gold tooth," "fudge," "on the stroke," "keeping count," "here's how this goes": none. One mild swear, hers, at the wheel. "The steering's gone" is Ch 14's line. **Don't say it here.**
+"Bethie" once (2a). "Good shirt" twice, in one exchange. Mercer's "one light" twice. "Captain," "good coat," "gold tooth," "fudge," "on the stroke," "keeping count," "here's how this goes": none. One mild swear, hers, at the wheel. Dane's two are used up. "The steering's gone" is Ch 14's line. **Don't say it here.**
 
 ---
 
@@ -155,16 +156,16 @@ Eleven years. One rope. Two radios. An hour in. Both palms. A few yards. Two and
 
 **Surface action:**
 1. Dane puts the kid on the step, green and tied, and cuffs Ned to the rail at the back wall, behind Beth. He sees her hands on the wheel, and his talk stops. "First-aid box," he says, and he's gone down the stair.
-2. So she has no skin on her hands, and the man who sold her is a yard behind her, breathing. She keeps her eyes on the light.
+2. So she has no skin on her hands, and the man who sold her is a yard behind her, breathing. **Since last night he knows she lied to the lawyer, and that the lie could kill his son. Now he can feel the boat steer.** She keeps her eyes on the light.
 3. Ned has seen the blood. He has bandaged every man on that pier for thirty years, and he can't help it. "Let me see to those, Bethie. There's scissors in the box."
 4. **[OUTLINE, changed]** "There's no scissors," Beth says. "They're rusted shut. I threw them in my yard." She turns her head and looks at him when she says it.
 5. The kid: **[OUTLINE]** "He had a knife. At that house. Marshal said."
 6. Ned looks at the boy for a while. **[OUTLINE]** "It was for your sleeve, son. I'd been told the other thing."
-7. **Say it plainly in Beth's head, and let her react.** The lawyer had told him to kill this boy. He'd walked two and a half hours through a storm to cut a sleeve. She'd had that knife in her head since Tuesday, and she wants it to make more difference than it does.
+7. **Say it plainly in Beth's head, and let her react.** The lawyer had told him to kill this boy. He'd walked two and a half hours through a storm to cut a sleeve. She wants it to make more difference than it does.
 8. The kid: "Then you told Mercer where I was." / Ned: "I did that too."
 9. **[OUTLINE]** "You could have said," says Dane, from the door, with the box in his hand.
 
-**Subtext:** Ned is telling the truth, and it buys him nothing. He's gentle with the boy in front of him, the one he sold while he couldn't see him.
+**Subtext:** Ned is telling the truth, and it buys him nothing. He's gentle with the boy in front of him, the one he sold while he couldn't see him. He doesn't mention her lie, and neither does she.
 
 **Texture budget:** the cuff on the rail. Nothing else.
 
@@ -222,9 +223,9 @@ Eleven years. One rope. Two radios. An hour in. Both palms. A few yards. Two and
 1. He rings his boss. Beth has no hands, so it goes on the shelf, on speaker. He reads out the town the kid gave him. Leave the town unnamed. The line goes quiet for too long. So it's the right town. **[OUTLINE]** "I'll move her tonight," the boss says.
 
 **What he owns (about 170 words; play every line)**
-2. **[OUTLINE]** "Write something else down," Dane says. "Beth Calloway goes nowhere unless she says so. I packed a bag for her and didn't ask, because I knew what she'd say. I was scared, and I called it the job."
+2. **[OUTLINE]** "Write something else down," Dane says. "Beth Calloway goes nowhere unless she says so." **New, answering Ch 11:** "I was going to ask you for a house and a name for her today. I never asked. I'm not going to." **[OUTLINE]** "I packed a bag for her and didn't ask, because I knew what she'd say. I was scared, and I called it the job."
 3. He isn't talking to the phone any more. He's looking at Beth. **The line the chapter is built for [OUTLINE]:** "If that place had been as safe as a bank, it still wasn't mine to say. I knew that when I was folding the shirts."
-4. Beth says nothing. She thinks of him in her bedroom with her summer shirts, folding them properly, knowing. That's worse. It's also the first thing he's said since Thursday that she believes all the way down.
+4. Beth says nothing. She thinks of him with her summer shirts, folding them properly, knowing. That's worse. It's also the first thing he's said since Thursday that she believes all the way down.
 5. The boss waits. **[OUTLINE]** "And I'm involved with her. Write that down."
 6. **[OUTLINE]** "Then you're off her at six on Monday, and you'll answer for it under oath." Add, same voice: "I'd make it tonight if I had anyone who could get to you." / **[OUTLINE]** "Yes."
 7. He switches it off. **Say the price in one plain sentence:** nine years at the only job he's good at, and he's handed it over with no shirt on, in front of two prisoners. On the step the kid has stopped being sick to listen.
@@ -233,7 +234,7 @@ Eleven years. One rope. Two radios. An hour in. Both palms. A few yards. Two and
 8. Beth keeps her eyes on the light. Dane: "It wouldn't have held anyway. **[OUTLINE]** You'd have called Tess by Easter." / **[OUTLINE]** "She isn't speaking to me." / **[OUTLINE]** "You'd have called to tell her that." It nearly gets her. She has to look hard at the rocks.
 
 **The question, and what she owns (about 110 words)**
-9. Beth: "And if they come for me here?" / Dane: "Then I'd like to be here when they do. That's up to you as well."
+9. Beth: "And if they come for me here?" / Dane: "Then I'll hate it," he says. "It's still yours to say." **He stops there. He offers nothing, and she notices that he could have.**
 10. She steers for a while. Then **[OUTLINE, changed]**: "I said, 'And so do we.' I finished it for both of us, and I didn't ask you either. Same thing I was angry about."
 11. **[OUTLINE]** "Is that us square?" he says.
 
@@ -245,7 +246,7 @@ Eleven years. One rope. Two radios. An hour in. Both palms. A few yards. Two and
 
 **Texture budget:** the phone on the shelf. The sticking place in the wheel, which she trusts him with.
 
-**Point of view:** Beth. She hears him the way she hears an engine: is it sound? Dane's lines get shorter as they get truer. His last one is one word long.
+**Point of view:** Beth. She hears him the way she hears an engine: is it sound? Dane's lines get shorter as they get truer. To his boss, the last one is one word long.
 
 **Ends on:** dialogue. Last line **[OUTLINE]**: "I'll let you know."
 
@@ -310,10 +311,12 @@ One scene ends on a held action (2b). None ends on silence.
 | Two radios: the Coast Guard's is busy, the island's is silent | 1b | Domain 21; clue list |
 | The wheel sticks, tears loose, and takes the skin off both palms | 1b | Keep list; Domain 14 |
 | Tess's light on the rocks, worked with one hand | 1b | Keep list; Domain 11 |
+| Ned knows she lied to Sloan, and he's standing behind her | 2a | Ch 11 s3; danger map |
 | The scissors were rusted shut; the knife was for the sleeve; he'd been told to kill the boy | 2a | Secret map: the knife |
 | His shirt round her hands | 2b | Keep list |
 | They found the New Bedford woman, by a Christmas card | 2b | One-talk test: the fact that stops Dane |
 | "I'll move her tonight." | 2c | Day table |
+| He never asked for the house and the name, and won't | 2c | Ch 11 s4 |
 | "If that place had been as safe as a bank, it still wasn't mine to say." | 2c | One-talk test: what changes Dane |
 | "And I'm involved with her. Write that down." / off at six on Monday, under oath | 2c | The jury obstacle (03), paid here and in 15 |
 | Beth owns "And so do we" | 2c | Repair: accountability, hers |
@@ -338,30 +341,33 @@ One scene ends on a held action (2b). None ends on silence.
 - **Voices.** In danger Beth goes short and Dane talks low and steady. In 2c he starts long and gets shorter. Beth's verdicts stay dry. The boss gives orders and asks nothing she doesn't need.
 - **Dane is good at his job:** he reads the cut ropes, he stands clear of the last one, he keeps two prisoners alive in a flooding cabin, and he places the bent rod for the glasses. He has missed the knife work, and he says so against himself.
 - **The four.** Tess's light, Walt's patch and Walt's silence must not clear anyone or point at anyone. No line says "Tess is on our side" or "Walt would never."
-- **Ned.** No weather from him: it's his tell, and Ch 13 needs it. He doesn't mention the sign, and nobody asks what else he told Mercer.
+- **Ned.** No weather from him: it's his tell, and Ch 13 needs it. Both leads know from Thursday that he left something out of what he told Mercer, when Mercer looked at the sky and nodded. Nobody raises it here, and the narration doesn't guess.
 - **The pencil line** isn't mentioned. Beth may look along the rocks beside the gap a second too long, if there's room. Don't explain it.
 - **Beth's father** isn't in this chapter.
 - **No contrast constructions.** The risk is highest in Dane's apology.
 - **Plain words.** "Wheelhouse," "the steering rod," "the harbor mouth." Every boat is "it."
 
-## Assumed from Ch 11 (check before drafting)
+## Carried in from Ch 11 (checked against its beat sheet)
 
-- They ended it on the ferry's deck at dusk on Thursday, with her line "And so do we." They have hardly spoken since.
-- He had packed a bag for her without asking: summer clothes, her birth certificate, her captain's license, the school picture.
-- Ned told Mercer, in the water, that the wheel is past mending and that she's staying. Ned has not owned up to the sign.
-- Dane gave her the bent rod, and she took it to Walt's vise. Walt couldn't straighten it, so he made the patch. **If Ch 11 has the old rod saved, change 1a item 6.**
-- The old bent rod is back aboard, below deck, by Friday night.
-- Beth has been sleeping at the town office. Dane, Ned and the kid sleep on the ferry. Ned wears Russ's cuffs, and the kid is in cable ties.
+- They ended it on the ferry's deck on Thursday, nearly dark: "They stop. And so do we." They have hardly spoken since.
+- He had packed a bag for her without asking: gloves, summer clothes, her birth certificate, her captain's license, the school picture. **The bag is still on the ferry with him, license and all.**
+- He said he'd have to ask for a house and a new name on Friday. He hasn't.
+- Ned heard her promise Sloan she'd stay, and thanked her. By dusk he knew she was lying. He told Mercer she's staying and the wheel is past mending, and he believed the second part. He hasn't owned up to the sign.
+- Ned was half drowned on Thursday. Mercer's skiff has no windscreen. Beth has a small stone cut on one cheek.
+- Dane gave her the bent rod, and she took it to Walt. This chapter is the first to say it couldn't be saved. The old rod is back aboard, below deck, by Friday night.
+- Beth sleeps at the town office. Dane, Ned and the kid sleep on the ferry. Ned wears Russ's cuffs, and the kid is in cable ties.
 
 ## Facts the Ch 13 planner must know
 
-- **The couple, Saturday at first light:** speaking again, working well together, unsettled. Her last word on it is "I'll let you know." No kiss since before the break, no "I love you," no condition set, nothing about the five days. Both have owned their part. He has said, "Then I'd like to be here when they do. That's up to you as well." Ch 13 should not apologize again.
+- **The couple, Saturday at first light:** speaking again, working well together, unsettled. Her last word on it is "I'll let you know." No kiss since before the break, no "I love you," no condition set, nothing about the five days. Both have owned their part. To "And if they come for me here?" he said, "Then I'll hate it. It's still yours to say." **He has not offered to stay, and she has not asked.** Ch 13 should not apologize again.
+- **The house and the new name:** he never asked for them, and told his boss he won't.
 - **Dane's post:** his boss knows about them. He's off her detail at six on Monday and will answer for it under oath. He is still her guard until then.
 - **Dane has no shirt.** It's torn up round her hands. He needs one of Russ's by the time he cooks.
 - **Her hands:** both palms skinned, the old scar open, wrapped in strips of his shirt. They need clean wraps and tape. She can't grip or cut food. Neither of them slept on Friday night.
-- **The bag** is unmentioned after 2c. Putting her license and the school picture back, and carrying his own bag up to her house at dawn, happens off the page **after** this landing. Somebody has to sit with the prisoners while he does it.
+- **Her bag** is still aboard with Dane when the ferry lands, and came through the night dry. He takes it up to her house with his own **after** this landing, off the page, and puts the license back on its nail and the school picture back on the stair. Somebody has to sit with the prisoners while he does it.
 - **Mercer** is back behind the point. He saw the ferry drift in and hit, and he saw the bent rod. He's sure it can't be steered.
 - **Who knows the patch works:** Beth, Dane, Walt and "the people he works beside," and also Ned and the kid, who were in the wheelhouse all night. The men on the pier were told, "It's finished. It's not going anywhere." They believe it.
+- **Ned** now knows two things Mercer doesn't: she's going, and the ferry steers. He has said nothing to her about either. He still hasn't said what he left out.
 - **The patch** sticks at one point in the wheel's turn. Beth knows the place and steers round it. Dane has felt it too. He's the only other person she has let hold the wheel.
 - **Ned and the kid** heard the whole call. The kid knows the knife was for his sleeve. In the wheelhouse Ned was cuffed at the **back wall**, so putting him at her elbow on Sunday is new and worse.
 - **The passenger cabin** has a broken window. Board it up or mention it.
@@ -369,4 +375,4 @@ One scene ends on a held action (2b). None ends on silence.
 - **The harbor mouth:** both lights out, wreckage in the gap, the sea still breaking across it on Saturday. The Coast Guard can't come in for her in the dark. Their offer to wait **outside** is new in Ch 13.
 - **Radios:** the Coast Guard's was busy all night, and the island's stayed silent. The next voice on the island's radio should be Mercer's.
 - **Tess** lit the rocks all night, one-handed, and still hasn't spoken to Beth.
-- **"The steering's gone"** has not been said. It's free for Ch 14.
+- **"The steering's gone"** has not been said in this chapter. Beth said it to Sloan in Ch 11; Dane's use of it is Ch 14's.
