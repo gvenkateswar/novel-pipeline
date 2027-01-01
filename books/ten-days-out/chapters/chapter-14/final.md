@@ -4,7 +4,7 @@
 
 The big boat put its one light back on and came after them, and Beth Calloway knew in the first minute that she couldn't outrun it.
 
-It was a quarter past ten. The big boat was between her and the harbor. Pruett lay ahead, five hours off at this crawl, maybe six. On her left the island's point ran out into the bay, a long black arm of land with the ledges along it, the rocks just under the water.
+It was a quarter past ten. The big boat was between her and the harbor. Any other night Pruett was an hour off. On a patched wheel, creeping the long way round the point, it was five, maybe six. On her left the island's point ran out into the bay, a long black arm of land with the ledges along it, the rocks just under the water.
 
 There was nothing left to hide, so she put on every light but the one over the upper deck, where Dane was going.
 
@@ -28,7 +28,7 @@ Two radios hung over the wheel, the Coast Guard's and the island's, and his voic
 
 "I'm up. I'm at the back rail. It's behind you on your right. Coming up."
 
-"Keep talking," she said into the handset.
+"Keep talking," she said.
 
 "I'm still talking, so I'm still fine. Keep it straight. I'm going to shoot at it. Don't look at my form."
 
@@ -36,7 +36,7 @@ The rifle cracked above her, three times. The light dropped back.
 
 "It's coming again," he said. "Faster."
 
-She keyed the other radio, the Coast Guard's. "Mayday, mayday, mayday. This is the Cutter Island ferry, off the point toward Pruett. We're being fired on. Four of us aboard. That call was him. There's nobody sinking."
+She grabbed the other radio, the Coast Guard's. "Mayday, mayday, mayday. This is the Cutter Island ferry, off the point toward Pruett. We're being fired on. Four of us aboard. That call was him. There's nobody sinking."
 
 "Understood, ferry," a plain voice said. "We've got six men reported in the water."
 
@@ -44,7 +44,7 @@ She keyed the other radio, the Coast Guard's. "Mayday, mayday, mayday. This is t
 
 "We can't leave till we've looked. We'll come as fast as we can after. Call it an hour."
 
-Mercer had made the six men up, and they had cost her the only help there was.
+Mercer had made the six men up, and they had cost her the only help there was. She could have crossed on that Coast Guard boat, only Mercer never took his eyes off it, and if he'd seen her step aboard, Danny was dead.
 
 The island's radio clicked. "They're very thorough," a man said.
 
@@ -80,13 +80,13 @@ The hand went past the wheel and pointed into the dark.
 
 "White water on your left, Bethie."
 
-To get clear of it she had to bend right, toward Mercer, and if Ned was lying he was steering her under that boat's nose. She turned the wheel right. A second later the sea stood up white on her left, where they would have been.
+Getting clear of it meant turning toward Mercer, and if Ned was lying he was putting her under that boat's nose. She turned. A second later the sea stood up white on her left, where they would have been.
 
-Ned had been right. She was ashamed of how frightened she'd been, and she was still frightened, because he hadn't given Mercer an answer.
+Ned had been right, and she was ashamed, and she was still frightened, because he hadn't given Mercer an answer.
 
-The ledges started at the harbor mouth and ran on ahead for a mile. Close in to the shore, inside them, there was one narrow way. It was the pencil line her father, Alton, had drawn on her pantry door. One gap up ahead led in to it. There was still water enough for the ferry, and the big boat sat twice as deep. If it saw her go in on purpose, it would go round to the far end and wait. She needed it close behind her, following her lights, when she turned.
+Somewhere ahead there was one gap in that white water. Her father, Alton, had drawn it on her pantry door, a pencil line going in between two rocks. The ferry would fit. The big boat sat twice as deep, and it would hit. She needed it right behind her when she turned, and thinking she was helpless.
 
-She keyed the island's radio. "Dane. You still owe me an answer."
+She picked up the island's radio. "Dane. You still owe me an answer."
 
 "On the other side. When nobody's paying me to stand here. Get us there."
 
@@ -96,11 +96,11 @@ She wanted him talking, because his talking meant he was alive.
 
 The steering was fine. But Mercer was listening, and he knew that wheel was only mended, and a mended thing breaks. Dane had never once lied to her, so this lie was for Mercer.
 
-She keyed the island's radio again. "Tell them."
+She pressed the button again. "Tell them."
 
 "The steering's gone," Dane said.
 
-She let the wheel go loose in her hands. The ferry swung side-on to the sea, and its nose came round to the left, toward the white water.
+She let the wheel go loose in her hands. The ferry swung, and its nose came round toward the white water.
 
 "It's coming in fast," Dane said. "Behind you. Close. Closer."
 
@@ -120,13 +120,13 @@ She let the wheel go loose in her hands. The ferry swung side-on to the sea, and
 
 She put the wheel over hard toward the shore.
 
-The island's radio clicked. "Marshal. Truck's on the point. Light's on you."
+The island's radio clicked. "I see you, Marshal."
 
-It was Tess, speaking to Dane and still not to Beth. A white light came on along the shore, from the fire truck, and lay across the rocks ahead.
+It was Tess, speaking to Dane and still not to Beth, and saying no more than that, because Mercer could hear. The fire truck's white light came on along the shore and lay across the rocks ahead.
 
 In the light Beth saw the gap: two rocks standing up like the posts of a doorway, white water breaking on both sides of them, and black water between, hardly wider than her boat.
 
-The ferry went in between them on her father's line.
+The ferry went in between them on her father's line. Then the light lifted over her roof and went straight into the big boat's windows.
 
 "It's turning in after you," Dane said. "It's right behind you." A pause. "It's very big."
 
@@ -136,21 +136,19 @@ The radio hissed and said nothing.
 
 Behind her, steel hit rock.
 
-She felt it through the deck before she heard it: a long grinding crash, and the big engine screaming. The one light swung up and away. For one second, through the broken window, she saw Mercer in his own deck light behind his own glass: the gray beard, the open mouth.
+She felt it through the deck before she heard it: a long grinding crash, and the big engine screaming. The big boat's one light swung up and away. For one second, through the broken window, she saw Mercer in the white light behind his own glass: the gray beard, the open mouth, one arm up across his eyes.
 
 "It's on the rock beside the gap," Ned said.
 
-It had come in blind on her lights, and it sat twice as deep as the ferry. It backed off and limped away into the dark, holed and low in the water.
+Mercer had come in blinded, too close to stop, in a boat that sat too deep. It backed off and limped away into the dark, low in the water, with a hole in its side.
 
-"Both sides now," Ned said. "Hold it."
-
-The island's radio hissed. Russ's battery was old. It could easily be the battery.
+The island's radio hissed. It could easily be Russ's old battery.
 
 Then the last turn, past one rock standing alone, and if she let go now everyone aboard went on the rocks, and Dane with them, and she brought the wheel back in hard on her torn palms, and the ferry's side slid past the stones so close she could hear the sea sucking at them.
 
-They came out past the end of the point into open water, where the swell was long and black.
+They came out past the end of the point into open water.
 
-Beth keyed the island's radio.
+Beth picked up the island's radio.
 
 "Dane."
 
@@ -166,7 +164,15 @@ Beth hooked the cuff key, on its twine, off over her head with her wrist.
 
 "No."
 
-She got the key into the cuff with two fingers and turned it with her teeth, and it was slow enough that she could have changed her mind. If she was wrong, Ned could turn the boat round and have it on the ledges before she was off the ladder, and his boy was home for breakfast. She took the cuff off the rail, left it hanging open from his wrist, and ducked back into the twine.
+She got the key into the cuff with two fingers and bent to turn it with her teeth. It was slow enough that she could have changed her mind.
+
+"That knife was to cut the kid's sleeve," Ned said. "The scissors were rusted shut. Do you believe me?"
+
+If she was wrong about him, he could have them all on the rocks before she was off the ladder.
+
+"Yes," she said round the key, and turned it.
+
+She left the cuff hanging open from his wrist and put the twine back over her head.
 
 "You heard what he offered me," Ned said.
 
@@ -176,9 +182,9 @@ She got the key into the cuff with two fingers and turned it with her teeth, and
 
 He took the wheel where he had stood for thirty years. She went.
 
-Halfway up the iced ladder, hooking her wrists over the rungs, she remembered the phone. It was on the shelf by his hand, showing one bar. Dane had been quiet for four minutes. She went on up.
+Halfway up the iced ladder she remembered the phone. It was on the shelf by his hand, showing one bar. Dane had been quiet for four minutes. She went on up.
 
-The wind up top hit her full in the face. Empty brass rolled by the rail. Dane lay on his back beside it with the rifle at his side and Russ's radio still in his hand. A bullet had opened a line along his left ribs, and Russ's flannel shirt was soaked dark. His eyes were open.
+The wind up top hit her full in the face. Empty bullet cases rolled by the rail. Dane lay on his back beside it with Russ's radio still in his hand. A bullet had opened a line along his left ribs, and Russ's flannel shirt was soaked dark. His eyes were open.
 
 "You left the wheel," he said.
 
@@ -188,7 +194,7 @@ The wind up top hit her full in the face. Empty brass rolled by the rail. Dane l
 
 "Ned."
 
-There was nothing left in the first-aid box. She pulled off her black knit hat, folded it and pressed it into his side with both taped palms. They hurt. She pressed harder.
+She pulled off her black knit hat, folded it and pressed it into his side with both taped palms. They hurt.
 
 The hat went dark under her hands. They would not come off him.
 
@@ -204,15 +210,13 @@ She bent down, with her hands where they were, and kissed him. He tasted of salt
 
 Below her, the phone rang.
 
-It stopped. It rang again. The engine slowed, and the ferry began to turn.
-
-The ledges were behind them and to the left. That was all Mercer had asked him for.
+It stopped. It rang again. The engine slowed, and the ferry began to turn back toward the rocks. That was all Mercer had asked him for.
 
 "Go," Dane said.
 
 "I can't."
 
-If she lifted her hands, he bled. The turn kept coming. She shut her eyes and pressed.
+If she lifted her hands, he bled. She shut her eyes and pressed.
 
 Then the wind dropped off her back. Ned had slowed the boat and turned it until the wheelhouse stood between her and the weather, so that she could work.
 
@@ -246,7 +250,7 @@ He picked it up, and he watched her the whole time.
 
 "Marshal's shot. She's up top with him. I've got a minute, maybe."
 
-Half of it was true. Beth stood a foot from his face, on a boat that steered.
+Beth stood a foot from his face, on a boat that steered.
 
 "They'll come for us when it's light," Ned said, "and they'll sit me down and ask me things."
 
@@ -254,23 +258,23 @@ Half of it was true. Beth stood a foot from his face, on a boat that steered.
 
 "I'd know better if I'd heard my boy. So you put him on."
 
-Sloan was quiet. A minute of the boy cost him nothing, she guessed, and it would keep Ned grateful when the police came.
+Sloan was quiet. He needed Ned grateful when the police came.
 
 "One minute, then," said Sloan. "Don't upset him."
 
 There was a click, and a different hum.
 
-"Dad? What's happened? It's the middle of the night."
+"Dad? It's the middle of the night."
 
 "Are you eating, son?"
 
-"Am I eating." Danny laughed, and his voice shook. "It's all fudge, Dad. The guy gets it over the road, from the boot place. I'm going to lose my teeth. When can I come home?"
+"Am I eating." Danny laughed, and his voice shook. "It's all fudge, Dad. The guy runs out for it in his slippers. I'm going to lose my teeth. When can I come home?"
 
 "You mind your teeth," said Ned.
 
 "There now," said Sloan. "He's got his appetite."
 
-Sloan had heard an old man fussing. Beth had heard all of it, and she kept her face still. On the step the kid had both tied hands over his mouth. The line went dead.
+Sloan had heard an old man fussing over a boy's supper. Beth had heard that a man could fetch fudge in his slippers, in the snow, and she kept her face still. On the step the kid had both tied hands over his mouth. The line went dead.
 
 Then she was at the foot of the ladder, shouting. "The boot! Your fudge shop! He's over the road from it!"
 
@@ -280,15 +284,15 @@ Overhead Dane started to laugh, and it hurt him, and then Beth heard him on his 
 
 "Route 1. The motel across from a twelve-foot boot." He waited. "Yes, a boot."
 
-Six police had been going desk to desk on that road since Wednesday. He gave them one desk.
+Six police had been going desk to desk on that road since Wednesday, and somebody at a desk had lied to them. Now they could knock on every door of one motel.
 
-It took them eleven minutes. Beth had the wheel, warm from Ned's hands, and Ned had the rail, and he never took his eyes off the ladder. She kept off the island's radio, because somebody on Cutter had told Mercer the hour.
+It took them eleven minutes. Beth had the wheel, and Ned had the rail, and he never took his eyes off the ladder. She kept off the island's radio, because somebody on Cutter had told Mercer the hour.
 
 "Ned," Dane called down. "They've got him. He's asking if he can bring the fudge."
 
 Ned's knees went. He sat on the floor, an old man holding the bottom of the rail. Beth's own eyes stung, and she was angry that they did.
 
-Blue and white lights came across the water at last. "Ferry, we can't lift a man across in this swell," the plain voice said on the Coast Guard's radio. "Is he breathing?"
+Blue and white lights came across the water at last. "Ferry, we can't lift a man across in this sea," the plain voice said on the Coast Guard's radio. "Is he breathing?"
 
 "He's talking," said Beth.
 
@@ -300,21 +304,21 @@ After a while Ned got up. He found the open cuff hanging from his wrist and clos
 
 * * *
 
-Once before Pruett, Beth gave Ned the wheel again and went up. Dane lay packed round with life jackets, and she pressed the soaked hat back until he said she was fussing.
+Once more on the way Ned took the wheel while Beth went up and pressed the hat back, until Dane said she was fussing.
 
 A little before four the lights of Pruett came up. She brought the ferry in against the pier slowly, on the first try.
 
-Deputies came aboard. The first thing one took was Dane's gun, and Dane handed it down the ladder himself, butt first. Two of them carried him down after it on a stretcher.
+Deputies came aboard. Dane handed his gun down the ladder himself, handle first, and two of them carried him down after it on a stretcher.
 
 Another deputy took the key on its twine from Beth, freed Ned from the rail and closed the open cuff on his other wrist. At the top of the ramp Ned looked back once and lifted his cuffed hands. Beth didn't lift hers. The kid went separately, still talking.
 
-Snow lay on the planks. Beth kept her hand on the edge of the stretcher all the way up.
+Beth kept her hand on the edge of the stretcher all the way up.
 
 At the ambulance doors Dane turned his head to her.
 
-"Sloan's still loose. Ten o'clock. Will you go in without me?"
+"Sloan's still loose tonight. Ten o'clock. Will you go in without me?"
 
-If she said yes, she walked in to the grand jury alone, with Sloan somewhere near and Dane in a hospital bed.
+If she said yes, she walked in to the grand jury alone, with Sloan somewhere near and Dane in a hospital bed. Somebody on Cutter had told Mercer the hour, and could do it again, and she didn't know who.
 
 The ambulance man closed the doors.
 

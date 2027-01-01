@@ -198,6 +198,7 @@ Outside, over the water, the wind was rising. Somewhere out there in the dark, a
 
 And unless Dane was wrong, somebody had already given that man her name.
 
+
 # Chapter Two: First Light
 
 Waking up wanting the marshal was the most inconvenient thing to happen to Beth in a night that had included a man kicking in her back door.
@@ -260,11 +261,9 @@ Dane put his boss on speaker.
 
 "She won't get on the boat. Tell her what you told me."
 
-"The truck was clean when the troopers stopped it. Cole's cold storage on the Pruett wharf has been hosed down. All we have is a little powder in the cracks of one crate. Her eyes are the case.
+"The truck was clean when the troopers stopped it, so her eyes are the whole case."
 
-"The grand jury sits Monday the twenty-third. The prosecutor could have a trooper read them your statement. She won't. She wants you in the room, and if they don't indict him that morning, he walks out at two."
-
-"The grand jury," Dane said to Beth, "is a room of ordinary people who decide whether there's enough for a trial. They've never heard of you. They're about to."
+"The grand jury sits Monday the twenty-third," Dane said to Beth. "That's a room of ordinary people who decide if there's a trial. The prosecutor wants you in the room, and if they don't indict him that morning, Cole walks at two."
 
 "Six hours," Beth said, "and I'm already 'the witness.'"
 
@@ -284,13 +283,11 @@ Dane looked at Beth. "Half past ten. You called at midnight. He was on his way b
 
 "Maybe. Who did you tell before you called?"
 
-"Ned, in the wheelhouse. Tess and Russ, at the store, on my way up the road. Tess said sleep on it. Russ said he'd call the troopers himself in the morning."
+"Ned, in the wheelhouse. Tess and Russ, at the store, on my way up the road. Tess said sleep on it, and Cole Varney holds the loan on her store. Russ said leave it till morning."
 
-"I'd have called them at seven," Russ said, to the snow.
+"So that's three," Dane said.
 
-"I didn't wait."
-
-Half past ten to three. He had crossed the bay in the sleet and sat out there in the dark, waiting for her lights to go out.
+Half past ten at night to three in the morning. The man had crossed the bay in the sleet and sat out there in the dark, waiting for her lights to go out.
 
 "I'm the only one who saw that kid with the drugs," Beth said. "If I run, Cole's people learn that kicking in a witness's door works. And look at Ned. He can't tie that boat up for a storm by himself."
 
@@ -322,7 +319,7 @@ By seven the wind had gone round, and it was pushing the ferry onto the pier.
 
 The ferry's steel side ground against the stone with every wave, a long low groan that came up through the pier into her boots. There was ice on the posts already. Snow came sideways through the pier lights.
 
-She and Ned were doubling the ropes. Every rope that held the ferry to the pier got a second one beside it. Ned worked the posts up on the pier. Beth worked below him on the float, between the ferry and the stone, where the back ropes came down. She pulled her gloves off with her teeth to tie the knots that mattered. Her fingers went white in a minute. She tied them anyway.
+She and Ned were doubling the ropes. Every rope that held the ferry to the pier got a second one beside it. Ned, whose own boy had lasted one winter on deck and gone to the mainland, worked the posts up on the pier. Beth worked below him on the float, between the ferry and the stone, where the back ropes came down. She pulled her gloves off with her teeth to tie the knots that mattered. Her fingers went white in a minute. She tied them anyway.
 
 Dane stood at the edge of the pier and passed down whatever she asked for. He had a teenager's knots from two summers on a lobster boat. They weren't hers, and he didn't pretend otherwise.
 
@@ -376,7 +373,7 @@ Dane was on his knees on the deck again.
 
 "You fell toward the boat," Beth said. "It's different."
 
-Ned climbed aboard and went slowly up the steel stairs to the wheel. He put both hands on the wheel and turned it. It spun. It spun all the way round with nothing on the other end, and he let go and watched it turn.
+Ned climbed aboard and went slowly up the steel stairs to the wheel. Over his head hung the two radios, the one that talked to the Coast Guard and the one only the island used. He put both hands on the wheel and turned it. It spun. It spun all the way round with nothing on the other end, and he let go and watched it turn.
 
 He slid the window open. "Snow's letting up a little," he called down. "It's not answering, Bethie."
 
@@ -384,21 +381,19 @@ He slid the window open. "Snow's letting up a little," he called down. "It's not
 
 The float was gone. One broken section was left, chained to the pier, tilted, half under water.
 
-The ferry's ramp hung out over the water. Two trucks were chained on the car deck, the open deck where the trucks park: a lumber truck and the co-op's bait truck. They'd gone aboard after the last crossing last night to be first off the morning run. There was no morning run. With the ramp over open water, they couldn't drive off, either.
-
 Ned came down off the ferry and sat on a post with his hand on his hip.
 
 "Your hip."
 
 "It's sixty-four, Bethie. It does what it likes."
 
-"You can't swim," Beth said. "And you still won't wear a life jacket."
+"You can't swim," Beth said.
 
-"Never needed one." He looked out at the harbor. "I don't go in."
+He looked out at the harbor. "I don't go in."
 
 Dane came off the ferry, stiff in both knees, and took hold of her. Both arms, in the snow. She let him.
 
-Over his shoulder, the lobster boats tied out in the harbor were dragging. The first one hit the rocks on the far side and rolled. Then the second. She watched Russ's boat go with them, slow, and lie down on the rocks like it was tired. Russ stood at the shore end of the pier and watched it go.
+Over his shoulder, the lobster boats tied out in the harbor were dragging onto the far side, one after another. She watched Russ's boat go with them, slow, and lie down on the rocks like it was tired.
 
 "You can let go," she said.
 
@@ -406,7 +401,7 @@ Over his shoulder, the lobster boats tied out in the harbor were dragging. The f
 
 He didn't, not for another breath. She didn't step back, either.
 
-There was no way off now. No police boat. No ferry. No float. And the island's own boats were on the rocks.
+There was no way off now: no police boat, no ferry, no float, and the island's own boats on the rocks.
 
 Ned got up off the post and limped up the harbor road toward home. At the top he looked back once and lifted a hand.
 
@@ -421,6 +416,7 @@ Beth looked up the rise at her father's house. The board was across the back doo
 "Not there," Dane said beside her. He was looking where she was looking.
 
 She didn't argue. It was the first thing she'd let him decide.
+
 
 # Chapter Three: The Constable's Kitchen
 
@@ -442,13 +438,19 @@ He got in ahead of her by one step, which was the most he was going to get.
 
 Snow had sifted in under the sash over the sink and lay in a thin line on the floor. The house was empty. He had been sure it wouldn't be.
 
-She packed fast: clothes into a canvas bag, the phone in its zip bag, a thick wool sweater pulled on over her shirt.
+She packed fast, clothes into a canvas bag. She opened the pantry for matches. Inside the door was a pencil drawing of the rocks at the harbor mouth, with one line running through them.
+
+"What's that?" Dane said.
+
+"My father's way home. Alton Calloway didn't trust charts. Nobody's taken it since him." She shut the door.
+
+She sealed her phone in its zip bag and pulled a thick wool sweater on over her shirt.
 
 He wanted her. He'd wanted her since she swung an oar at his head, and it was the least useful thing he could think in a house a man had broken into. He looked out the window instead.
 
 Everything Cole's lawyer needed to make go away was standing in this kitchen, putting socks in a bag.
 
-Below, the ferry's ramp hung out over the water, and the lobster boats lay on the rocks. No way off.
+Below, the lobster boats lay on the rocks. No way off.
 
 At the door she shouldered the bag. "I'll sleep on the ferry. My old bunk in the crew room."
 
@@ -515,8 +517,6 @@ At eight Russ came in stamping snow, held his hands to the stove until they went
 By ten Dane had turned the kitchen light off so nobody on the road could see in. The only light was the stove's, orange through the crack in its door, and Russ's coffee sat on the back of it turning to tar. The generator roared through the wall, loud enough that anything said in this kitchen would stay in it.
 
 He stood at the edge of the window and watched the road.
-
-Out at the end of the porch Russ's phone lit his face. He talked into it low, with his back to the house. When he saw Dane at the glass, he put the phone away in his coat and looked at the road. Dane kept looking at him.
 
 Beth came and stood beside him, close. Her eyes were level with his. He didn't have to look down to fight with her.
 
@@ -598,7 +598,7 @@ Out on the porch the chair creaked as Russ shifted the shotgun. She let go of hi
 
 * * *
 
-At one in the morning the radio on Russ's porch rail crackled, loud.
+At one in the morning the island's radio crackled on Russ's porch rail, loud.
 
 Dane sat at the table with his back to the wall. Beth was asleep on the couch by the stove.
 
@@ -618,7 +618,7 @@ Dane couldn't argue with a man bleeding out. He couldn't go himself and leave he
 
 Russ keyed the radio. "This is Russ Whitcomb," he said, as formal as church. "On my way."
 
-He took the shotgun. "Twenty minutes." He went down the steps into the snow, and the porch was empty.
+He took the shotgun. "I'll be quick." He went down the steps into the snow, and the porch was empty.
 
 Dane talked, low and steady, because the house had gone too quiet. "My father drove one bus route in Lowell for thirty years," he said, "and he still can't win an argument about the thermostat."
 
@@ -671,6 +671,7 @@ Blood had come through his left sleeve, above the bruise she'd given him. Beth s
 He started to tell her how this was going to go. She put her hand flat on his chest, and he stopped. His heart was going hard under her palm. She had kissed him three hours ago, and he'd follow her anywhere on this island, and that was a terrible thing for a marshal to know about himself.
 
 "I know a place," she said.
+
 
 # Chapter Four: The Net Loft
 
@@ -731,7 +732,13 @@ She put her hand over his mouth.
 
 She listened for a full minute. The wind. The water moving under the wharf. Nothing on the stair.
 
-Then she took her hand down and found his arm in the dark. His left sleeve was soaked to the wrist, and it was warm. The cut from Russ's window had been bleeding the whole way.
+Then she took her hand down.
+
+"There's one way up here," Dane said, low, "and it's an outside stair. He'd have to climb it on that foot, in the open, at my gun. He'll wait for light."
+
+She had just climbed that stair on two good feet, and she believed him.
+
+She found his arm in the dark. His left sleeve was soaked to the wrist, and it was warm. The cut from Russ's window had been bleeding the whole way.
 
 * * *
 
@@ -899,15 +906,9 @@ Beth put the bag on her shoulder.
 
 Russ looked at the tape on Dane's arm. "Blood on my woodpile. Yours, I figured."
 
-"When did you get home?" Beth said.
-
-Russ took his cap off and put it back on. "Late."
-
-Late wasn't a time. Russ always gave you a time, to the minute. She saw Dane hear it too.
-
 "And the Dyer house?" Dane said.
 
-"Empty." Russ leaned on the workbench. "Mrs. Dyer's been at her daughter's in Bangor since October. No boat on the shore, no tree on the roof. Back door open, and somebody used the phone on her kitchen wall."
+"Empty." Russ leaned on the workbench. "The summer people pay me to look in on the shut houses, and I keep the list. Mrs. Dyer's been at her daughter's in Bangor since October. No boat on the shore, no tree on the roof. Back door open, and somebody used the phone on her kitchen wall."
 
 "The Dyer house is out on the point across the harbor," Beth said. "An hour round by the road, with that foot. The call came from there at one, and twenty minutes later he was at your window. Did anybody pass you on that road?"
 
@@ -917,347 +918,321 @@ Late wasn't a time. Russ always gave you a time, to the minute. She saw Dane hea
 
 She thought of every face on this island, faces she had known her whole life. Which one of them had walked into Mrs. Dyer's house in the dark and picked up the phone?
 
+
 # Chapter Five: Good Till Next August
 
-At nine in the morning, in front of Tess Marr, two lobstermen and God, Beth bought condoms at the island store, and Dane stood behind her.
+**Dane**
 
-She set the box on the counter like a can of beans. The lobstermen looked at it, then at Dane.
+At nine in the morning, in front of Tess Marr, Walt from the co-op, Joan from the ferry office and God, Beth bought condoms at the island store, and Dane stood behind her.
 
-Tess rang it up and told the whole store. "Four seventy-nine. Good till next August."
+She set the box on the counter like a can of beans.
+
+Tess turned it over, found the date, and told the whole store. "Four seventy-nine. Good till next August."
 
 "Do I get a receipt," Dane said, "or do I explain this to accounting from memory?"
 
 "You can expense it, Marshal," Beth said, without turning around.
 
-He could already see Cole's lawyer in a good coat, asking these two men slowly what the witness had bought on Saturday morning and who was standing behind her. He wasn't sorry.
-
-Last night in the net loft she had put her cold bare feet flat on his shins, and this morning she was buying these for tonight. He wanted one whole night with her in a bed, with neither of them listening for the stair.
+He could already see Cole's lawyer in a good coat, asking Walt and Joan, slowly, what the witness had bought on Saturday morning and who was standing behind her. He wasn't sorry. He wanted one whole night with her in a bed, with neither of them listening for the stair.
 
 Beth counted out four dollars and change and came up a penny short.
 
 "Forget the penny," Tess said.
 
-"No," Beth said. She dug one out of her coat pocket and set it on the counter, then zipped the box into the pocket inside her coat.
+"No." Beth dug one out of her coat pocket and set it on the counter. Then she zipped the box into the pocket inside her coat.
 
-Nobody on Cutter needed telling who the witness was. The whole harbor had seen the police boat wait for her at first light Friday, and the whole road had heard Russ's windows go last night.
+The whole road had heard Russ's windows go last night, and nobody needed telling who the witness was.
 
-"Cole Varney lent me the money for my new fuel tanks," Tess told the store. "They put him in prison, that loan gets called, and I lose this store. You did that, Calloway."
+"That's the most anybody's spent in here since they locked up Cole Varney," Walt said.
 
-Then she came around the counter and hugged Beth hard, eyes shut, cheek on her shoulder.
+"Hush, Walt," Joan said. "Everybody in here has owed Cole Varney something, you and me both."
 
-The lobstermen left.
+She steered him out by the elbow. Tess came around the counter and hugged Beth hard, eyes shut, cheek on her shoulder.
 
-Dane took the chair by the woodstove with its back to the wall. Beth took the other without being asked, then put two dollars on the counter and went to the urn for two coffees.
+On the counter Tess's phone buzzed. She had it before the second buzz.
 
-"Tell me how the call came in last night," Dane said.
+"Not now," she said, low, and turned it face down.
 
-Tess squared a rack of lighters by the register that was already square. "Screen said Dyer. A man, talking low, like he had his hand over it. He said send Russ, he could see his light from there. I sent Russ because the man said a tree was through the roof, and what was I supposed to do, ask for ID?"
+Through the window Dane saw Russ on the steps, lowering his own phone from his ear. Dane bent to Beth's ear. "Her phone rang while Russ had his at his ear. That was him calling her, and she hid it."
 
-From the Dyer house on the point you could look straight across the black water at the one lit porch on the harbor road. Somebody had sat in Mrs. Dyer's dark house and watched Russ on that porch.
+"Russ talks to Tess every day of his life."
 
-"A man covers the phone when you'd know his voice," Dane said.
+Russ came in, knocking the snow off his boots. "Did I go round the shut houses on my list? I did," he said. "There's one up the east road with its back window broken. And smoke at the chimney."
 
-"Well, I didn't," Tess said, too fast. Then, to Beth's back: "Your marshal's looking at me like I'm lying to him."
+"Leave Beth with me, Marshal," Tess said. "The door locks. Coffee's extra."
 
-"He looked at me that way first," Beth said from the urn. "I hit him with an oar."
+Dane liked Tess, and he couldn't rule her out.
 
-Tess's cell phone lay face up on the counter. It buzzed, and she had it before the first buzz was done. "Not now," she said low, her back half turned.
-
-Beth came back with the coffees. Tess hung up and turned the phone face down. Through the front window Dane saw Russ on the steps, lowering his own phone from his ear.
-
-At the door Dane bent close to Beth. "Her phone rang while Russ had his at his ear."
-
-"Russ talks to Tess every day of his life," Beth said.
-
-He opened the door. Russ stood on the steps with snow on his shoulders.
-
-"Summer house up the east road has its back window out," Russ said. "I saw it at five, when I was out hunting for you. I wanted you found before I went near it."
+"She comes with us," he said, and then, low, to Beth, "Somebody in this village sold you on Thursday, and they shop here like everybody else. I don't know who's buying milk."
 
 * * *
 
-Russ drove them up the east road, three across the bench seat. Beth's thigh was against Dane's, warm through two layers of denim. His right hand stayed free by the door, near the gun.
+Russ drove them up the east road, three across the bench seat. Smoke meant the man was in there now, and by dark he'd be in some other house. Dane couldn't rule Russ out either, but Russ had the truck and the only other gun. Beth's thigh was against his, warm through two layers of denim. He wanted to put his hand on it, and he kept the hand by his gun and watched the trees.
 
-Dane watched the road. "Who'd you tell she was sleeping at your place?"
+"Stop here," he told Russ, a little short of the house, with open snow on both sides of the road. "I can see the truck from that front window."
 
-"Nobody," Russ said. "Who'd I tell?"
+He wouldn't walk her into a room with a gunman in it, and he wouldn't leave her outside alone with Russ. That left the truck, which had a lock and an engine. He put her behind the wheel.
 
-He had answered before Dane finished asking. Dane filed that away. Nobody said anything more.
+"Engine running, doors locked," he told her. "If you hear a shot, you drive to the store and you don't stop. I'll walk back, and you'll hear about it."
 
-Every window was shuttered but two. One faced down the road. The one by the back door had lost its shutter. Dane had Russ stop short, where the bank hid the truck from the front one. The snow lay smooth on the front steps, and smoke was coming off the chimney of a house that ought to be dead cold.
+She had gone quiet. "Go," she said.
 
-The man who had looked in Russ's window before he fired was somewhere close, and Beth was in this truck.
+Dane took the front, Russ the back with the shotgun. Nobody was in the house. The kitchen stove was warm under Dane's palm, wool socks hung beside it in a neat row, the dishes were washed and stacked, and a chair had been pulled up to the front window, facing the road they had just driven.
 
-"Engine running, doors locked," he told her. "If you hear a shot, you drive to the store and you don't stop."
+"He washed up," Russ said. "I don't wash up."
 
-Beth was quiet. "Go."
+On the wet floor there was one clean boot print, and beside it a long smear where the other foot had dragged. This was the man who had come into Beth's kitchen and called her name.
 
-Dane took the front, Russ the back with the shotgun. Dane talked low the whole way in so Russ would know where he was. "Kitchen. Stove's going. Front room's clear. Back bedroom's clear." The house was empty.
+Russ saw it too. "That's the kid off Cole's boat. He worked the back of it two summers. Bad leg, the man in Pruett said. I should've had him then." He shook his head. "Everybody called him kid. I don't think anybody ever asked his name."
 
-The stove was warm under his palm. Cans of stew, a phone charger coiled on the table, the dishes washed and stacked, wet wool socks hung in a neat row by the stove. A kitchen chair stood at the front window, facing down the road they had come up.
+A square cut out of the island newsletter was pinned to the wall over the table. It was Beth, at the wheel of the ferry.
 
-Beside the back door the window was broken out, and a drift of snow lay under it on the floor. Out the door, boot prints went down through the snow toward the shore: one clean print, then the long smear the other foot leaves, the edges still sharp. Minutes old.
+Dane went cold down to his boots. The man who was trying to kill her had sat here and eaten his supper under her face. He looked from the wall to the window.
 
-The man had sat in that chair and watched them come, and then walked out the back.
+The kid was at her truck door.
 
-Russ stood at the sink, looking at the dishes. "He washed up," he said. "I don't wash up."
+He had his back to the house and a pistol against the glass, and he was talking. He had watched them come from that chair, gone round through the trees, and crossed the open snow on that foot, all in the minute Dane's back was to the window. He was good at this too.
 
-Dane turned. A square of newspaper was pinned with a thumbtack to the wall by the stove, and there was a face on it. He knew the face before he was close enough to see it.
+Dane had the gun up, and he couldn't fire.
+
+She was right behind him. From this window the boy and Beth were in one line with a sheet of glass between them, and a bullet that went through the boy would go on into her. Dane jerked his head at Russ, who went out the back with the shotgun to get a shot from the side, and that was a minute in deep snow, and she didn't have a minute. Dane took a step to the left to find a better line, and there was only her braid, and the boy's shoulder, and her braid again. He couldn't shout, because the boy would jump, and the finger on that trigger would jump with the rest of him. He could run for the door, but then he wouldn't be able to see her, and if the gun went off he would hear it from a stranger's front hall, and he'd know for the rest of his life that he had picked that seat for her. So he stood there with his arms out straight, and the tape she'd put on the left one pulling, and nine years of being good at this, and he did nothing at all, and the boy went on talking.
+
+Beth had turned her face to the glass. She looked straight at the kid, and she didn't look away, and she kept on not looking away, and one of her hands slid down off the wheel.
+
+The kid stopped talking. His head went down.
+
+She threw the truck into reverse.
+
+It went backward down the road with the engine screaming, ran off the edge, and dropped into the ditch with a bang. Dane was already out the door. The kid was ahead of him, limping down the road after the truck, with Beth square behind him again, and he raised his pistol and fired twice.
+
+Steam went up from the hood. He had shot the engine, so nobody could come after him.
+
+He looked back once, and Dane saw a thin, scared face with a split lip. Close up he was younger than Beth had taken him for on the ferry, nineteen at the most. Then he ran for the trees, keeping the truck between himself and Dane. Beth's head came up behind the windshield. Russ came wading round the side of the house, too late. Dane went thirty yards into the trees and stopped, because every yard was a yard away from her.
+
+He went back.
+
+"It's me," he said at the truck door. "Give me your hand. There's a drop, I'm standing in it. That's it. I'm right here." He talked her all the way into the warm kitchen, and he couldn't have said afterward what about.
+
+Russ stood in the back door with the shotgun, facing out.
+
+Beth was shaking so hard she held on to the table. "He asked me why I didn't get on the police boat. He said, 'Why didn't you just go?' He had it on me the whole time, and he couldn't look at me."
+
+"Last night he shot at a lit window," Dane said. "This morning he had your face in front of him, and he couldn't do it."
+
+"He wants me to leave so he won't have to."
+
+That frightened Dane more than the pistol had. Somebody had sent the boy, and sooner or later somebody would make him.
+
+"I locked you in a truck," he said, "and thought that was the job done."
+
+"You left me the keys, Marshal. That was the good part."
+
+Then she saw the picture. Her hand came up toward it and stopped an inch short.
+
+Dane put his hand flat at the small of her back. She leaned into it and let it stay.
+
+"I look like I'm being arrested," she said.
+
+"You look like you're about to tell somebody to move."
+
+"That's the day I got my captain's license," she said. "Three years ago. I was happy."
+
+A coffee mug had left a brown ring across one corner, and there were four old pinholes. She took it down.
+
+"That's Tess's," Beth said. "Off the board by her register."
 
 * * *
 
-Beth was in the kitchen doorway. He'd been in too long, so she had come to look.
+Dane dripped melted snow on Tess's floor and watched Beth hold the picture up to a pale square on the cork board. It fit.
 
-"Engine running," Dane said. "Doors locked." It came out hard, and his gun hand came down to his side.
+"First week of September," Tess said. "I figured some summer kid wanted it. I'm filling you a box, Beth." She went into the back.
 
-She saw the picture.
+Anybody who'd ever bought a stamp could have reached that board.
 
-It was Beth at thirty, in her orange work coat at the wheel of the ferry, on the day she got her captain's license. The island newsletter had run it. She had the license and had never once used it; Ned kept the wheel. Beth went quiet. Her hand came up toward the picture and stopped an inch short.
+Ned Haskell was at the counter, big and stooped, both hands round a mug. He was looking at the picture in Beth's hand, at Beth with her chin up and her fists on his wheel, and he kept on looking. Dane's father had looked at him like that once, the day he got his badge, and had then asked him what it paid.
 
-Dane put his hand flat at the small of her back. She leaned into it and let it stay. He kept his eyes on the back door.
+Beth had told him about the job on the walk down, with Russ behind them watching the trees. Ned was giving up the ferry in June, and if nobody on Cutter asked for it, the ferry board would hire a stranger.
 
-"I look like I'm being arrested," Beth said. Her voice came out thin.
+"He had that gun on me," she said, low, to Dane, "and I thought, I never asked Ned."
 
-"You look like you're about to tell somebody to move," Dane said.
+She turned round.
 
-Then she looked properly: a brown ring from a coffee mug across one corner, and four old pinholes.
+"I want your job in June, Ned. I'm asking for it."
 
-"That's Tess's," Beth said. "Off the board by her register. She put it up the week it ran, three years ago. I hate that picture. I never look at it. I don't know when it went."
+"It's yours," Ned said. "I've had the letter written since the day you got your license. I was waiting on you to ask."
 
-"That's the kid off Cole's boat," Russ said, his eyes on the prints by the back door. "That foot. He worked the back of Cole's boat two summers for cash and lived in Cole's trailer out the east road. I thought of him when the Pruett boatman called. Drove past the trailer at dawn, and nobody's been in it since Thursday. But I never once saw him walk on land. I wasn't sure till that drag."
+Beth's hands came down flat on the counter and stayed there. One of those hands had gone steady to the gearshift that morning with a pistol at her face. They were shaking now. Dane wanted to kiss her in front of the register, and for once in his life he had the sense to keep his mouth shut.
 
-"I only saw him far off on Cole's boat," Beth said, "or in a hood on the ferry."
+"You could have offered," she said.
 
-"Everybody called him kid," Russ said. "I don't think anybody ever asked his name."
-
-No name, no pay stub, no paper. "Then my office has nothing to look up," Dane said.
-
-"I could sit on this house," Russ said.
-
-"He watched your truck come up the road. He won't come back to tire tracks at the door." He'd pick another shut house. The island had plenty.
-
-Dane stood at the window, gun out. "Nobody hears where you sleep tonight," he said. "Nobody."
-
-Beth faced him. "The loft's found, and there's no food in it. I can't spend every night till Portland hiding from everybody I know, Dane. The houses I look after are all out this road, where he's been living. I need somebody else's key, and groceries." She tipped her head at Russ. "If he wanted me dead, he had me asleep in his kitchen."
-
-"Groceries, yes," Dane said. "But nobody kills a woman in his own kitchen. He sends her somewhere else."
-
-Beth turned to Russ. "You've got the key to the north-side house."
-
-Russ was already working it off his ring. She took it in her bare palm, over the white rope scar.
-
-Dane kept his voice polite and slow. "Then my boss hears it too, Ms. Calloway. And I'm asking her for the phone records of everybody you tell."
-
-Russ looked at the key in her palm, then out at the road, and said nothing.
+"You could have asked."
 
 * * *
 
-The store was nearly empty when they came back in the early afternoon. Tess was at the register. Ned Haskell stood at the counter, big and stooped, with both hands around a mug of coffee.
+"Tell each of them a different house," Dane said, with his mouth at Beth's ear. "Whichever one he turns up at, we'll know who sold you."
 
-Beth told them both straight. "We're at the north-side house tonight. The one Russ looks after."
+They were toe to toe at Tess's woodstove, their wet coats steaming. Across the store Tess was packing a box of groceries, Russ was watching the road, and Ned had his truck running at the steps.
 
-"It'll blow two more days, Bethie," Ned said. "Russ keeps that place tight." To Dane he said, "She'll feed you. She won't be nice about it."
+"I put Russ's truck in a ditch," Beth said, low, "and that boy's still out there. One of them is driving us to it."
 
-Ned went, and the bell rang behind him.
+"Then lie to the other two, Ms. Calloway."
 
-Beth put her list on the counter, and Tess started filling a box from the shelves.
+"They're helping me. I won't lie to their faces for it."
 
-On the cork board by the register, among the notices, was a pale square with a pinhole at each corner.
+"One of those faces may have sent him to your window."
 
-Beth looked at it. "When did my picture go off your board?"
+He saw that land. She stood there with it for a moment, and then she turned round.
 
-"First week of September," Tess said. "I figured some summer kid wanted the island's lady captain."
+"Russ, I need the key to the north-side house," she said, out loud, to all three. "Tess, I need that box. Ned, I need a ride up there."
 
-"It's on a wall up the east road," Beth said.
+Nobody made her ask twice. Russ laid the key in her palm. "Four miles," he said. "It's the last one on my list with wood in it." Tess put the box in Dane's arms, and Ned went to hold the door.
 
-Tess's hands stopped on the box. "Beth."
+"Then it's three," Dane said, for Beth alone. "If he finds us there, it's one of them, and you'll have to say so."
 
-Out on the steps the snow came flat off the harbor, and his phone found one bar. He checked the harbor road both ways before he called his boss on speaker. Beth stood beside him with the box on her hip.
+She looked at Russ, and at Tess, and at Ned holding the door for her. Her fingers had closed over the key until the knuckles went white.
 
-"Is she alive?" his boss said.
+"Fine," she said, and there was hardly any voice in it.
 
-"Holding groceries," Dane said. "The north-side summer house, tonight. Three islanders know it: Tess Marr, Russ Whitcomb and Ned Haskell. I want the phone records for all three."
+On the store steps, where his phone found one bar, he texted his boss the kid, the shots and the house, in full sentences with periods, and held the screen where Beth could read it.
 
-"Those three are mine, Dane," Beth said, to his face.
+By dark they were at the north-side house. Ned carried the wood in on his bad hip, lit the lamp in the front room for her, and went.
 
-"Then the records will say so," Dane said, "and I'll say I was wrong in front of Tess."
+Beth shut the bolt behind him. "There's a bed upstairs," she said, "and I bought something this morning."
 
-"The phone companies take three days," his boss said.
+A whole night, and a bed, and her. He wanted it so badly he had to look at the door.
 
-"She's got nine nights," Dane said. "Get them in two."
+"If I get in that bed, I'll stop listening."
 
-The line was quiet. "Two," his boss said. "Call me at six."
+"That's the idea, Marshal."
 
-Her free hand had stayed on his arm the whole time she fought him.
+"Three people on this island know this house," he said. "Give me tonight in the chair, and then I'm yours for as long as the box lasts."
 
-He put the phone away. "That's four people who know where you'll be tonight."
+She took his face in both hands and kissed him, once, slowly, for as long as she felt like it.
 
-"Three of them would die for me."
+"Sit, then," she said.
 
-"Somebody wanted your face on a wall in September."
+He sat. She got down on the floor between his boots, leaned back against him, and pulled his free hand down inside the collar of her sweater, flat on her bare skin.
+
+"I hear better than you do," she said. "You watch. I'll listen."
+
+In nine years he had never kept watch with anybody. Her heart went slow and even under his palm, and he wanted her, and he could feel her listening.
+
+After a while she held the picture up over her shoulder, into the lamplight, where they could both see it.
+
+"You saw that crate two days ago," he said. "This went missing two months ago. Somebody wanted your face on a wall in September."
 
 "In September I hadn't seen anything."
 
-# Chapter Six: Who Knew
 
-Smoke that wasn't hers came into the stranger's kitchen at dusk, while Beth fried onions and the marshal slept in the chair behind her.
+# Chapter Six: Cold Water
 
-She had found butter in the cold pantry and two onions in the grocery box. She had cut them thick and let them go slow in an iron pan. The smell had filled every shut room of the house before anything else was ready, the window over the sink had gone blue, and her feet were dry for the first time in three days.
+**Beth**
 
-The onions went from white to gold and stopped spitting.
+Nobody came on Saturday night. On Sunday at dusk Beth Calloway put onions in a pan, turned up the lamp in the front room, and walked out of the house.
 
-Dane had sat up all Saturday night in that chair with his gun on his knee and his face to the door. The condoms she had bought at Tess's counter were still zipped in her coat on the hook. At noon she'd made him take his boots off so his socks would dry.
+She left two of the summer people's old coats sitting by the lamp, buttoned up over two chairs, and from the spruces across from the front door they looked like a couple waiting on supper. The onions in their butter reached her all the way out there, flat on her stomach in the snow beside Dane, under one blanket.
 
-Twenty minutes ago she'd heard him go under, and she'd let him sleep. The wind had covered every sound on the hillside since Friday, and it had not let up all Sunday.
+"He's had a day to hear it and four miles to walk," he said, low. "If one of your three has talked, tonight's the night. I'd like to be outside for it."
 
-Tonight she was going to wake him on purpose and take him up to the big bed, where she had slept alone last night with the door open so she could hear his chair. He wasn't getting the chair again.
+"Tess packed the food. Russ gave me his key. Ned carried in the wood." She kept her eyes on the door. "I'll bet you a dollar nobody comes."
 
-Then a second smell came in under the onions: wet wood, and burning paint. Her stove smoke went up the chimney, so it took her a minute to know this was something else.
+"That's a dollar I'd love to lose."
 
-She slid the pan off the heat and stood still.
+He had one gun, and a house with two sides. So he had picked the one spot that showed him both the road and the front door, and for the back he'd strung her empty stew cans on twine all through the woods. The wind kept ringing them, and every time, he went round with the gun low, and came back to report.
 
-At the back of the house, where the wall met the woodpile, something was working, low and soft, like a kettle just before it boils.
+"Wind. Two branches down. Nobody."
 
-Fire makes almost no sound until it is too late. She had listened all day and heard it late.
+She watched his hands brush the snow off the gun. Beth liked a man who was good at a thing, and she wanted this one so much that it was hard to lie still next to him.
 
-She crossed the kitchen and put her palm on his chest.
+"These boots have soaked through," he said. "I can't run on feet I can't feel."
 
-He was out of the chair with the gun in his hand before his eyes were open.
+"One at a time, then. Left."
 
-"I was resting my eyes," Dane said.
+She pulled the boot off, and the wet sock, opened her coat, and put his bare foot flat against her stomach. It was like being handed a fish. She kept it there.
 
-She didn't laugh. She pointed.
+"Where did you buy these?"
 
-The back hall had gone orange. Smoke came along the ceiling, slow and gray.
+"A place that sells fudge."
 
-Dane went to the edge of the front window, his shoulder to the wall. Down by the steps a flashlight shone, low and steady, at the door.
+"That explains the boots."
 
-"He lit the back so we'd use the front," Dane said. "Light's low and off to one side. Dollar says he's crouched by the bottom step with the door in his sights. Which window's farthest from him?"
+"It's very good fudge," he said, looking at her mouth. "Off this hill, I kiss you for an hour."
 
-Beth could see the light from where she stood. "I don't bet on what I can see. Pantry."
+"An hour's not long, Marshal."
 
-"Coat and boots. Leave the rest."
+The cans rang, and he shoved his boot on, went, came back, and gave her the other foot.
 
-She had tried every window in this house today. The pantry one faced the woods, away from the steps, and it opened if you hit it.
+"That's the fourth tree I've held at gunpoint tonight," he said.
 
-She took her coat off the hook and pulled it on, then grabbed both pairs of boots off the mat. Her bag and the groceries stayed. On the way past she shut the little air vent on the stove. It was habit, and it was crazy.
+"Any of them talk?"
 
-The pantry window stuck. She hit the frame with the heel of her hand, the way you hit a swollen door, and it went up with a bang.
+Two hours went by like that. She was happy, and she let herself be.
 
-She went out first with both pairs of boots and dropped into the snow in her socks. She turned with her arms up for him. Above her, smoke rolled out over the sill into the last of the light.
+"That's a dollar," she said.
 
-* * *
+The cans rang again, all of them at once, and kept ringing.
 
-The snow came through her socks at once, wet and heavy and over her ankles.
+Dane was already up, one boot on, the gun out. Glass broke behind the house. Then the whole back wall went up orange.
 
-Dane dropped down beside her. The first night, this man had stood in the snow in his boots and put his coat around her. Now he stood in it in his socks.
-
-They crouched against the side wall, out of sight of the front steps. Around the back corner the fire was loud now, and orange light spilled onto the snow. Past the front corner the gunman's light lay on the snow, steady, waiting for the door.
-
-Her boots went on in two seconds. His wouldn't. He had pulled them off at noon without untying them, and the laces were still wet and knotted tight from the walk in.
-
-She tore her gloves off and shoved them in her pocket, knelt, and dug the knots loose with her nails. Bare fingers, fast, double knots. He kept the gun on the front corner.
-
-"Off this hill," he said over her head, "I kiss you for an hour."
-
-"Boots first." She yanked the last knot tight. "An hour's not long, Marshal."
-
-They went up into the spruces, away from the steps. Under the trees the snow came to their knees.
-
-She didn't stop at the biggest tree. She saw it going past: a log brushed clear, the snow around it trodden hard and gray, and one line of tracks coming in from the east woods straight to it. From the log there was a clean gap in the branches, down into the kitchen window, to the stove where her pan was.
-
-The man had watched her cook from there. All Sunday Dane had sat in that chair with the gun in his lap, and the man had wanted him asleep before he struck the match.
-
-Dane saw it too. His stride went short. In the firelight his face was gray. He had slept, and the man had waited for it, and she could see Dane telling himself so.
-
-She pulled his sleeve. "Dane. Move."
-
-Below them the flashlight left the front steps. It came fast around the corner of the house, along the side wall where they had crouched, and stopped on their tracks under the pantry window. Then it lifted toward the trees. Dane had her flat behind a trunk before it got there.
-
-The first shot cracked into the spruce over their heads. Snow came down off the branches onto them, all at once.
+Somebody had set the house on fire. Through the front window Beth could see the two coats sitting in their two chairs, with the flames coming up behind them, where she and Dane were supposed to be sitting.
 
 * * *
 
-Beth ran, and she had his hand. His left hand in her right, below the tape on his arm. His gun was in his other hand.
+Beth had his other boot in her lap, and the laces had frozen in knots.
 
-She took them along the slope and then down through the trees toward the north shore, wide of the house. The snow went from her knees to her shins, and then there was rock under it.
+She tore her gloves off, shoved them in her pocket, and dug at the ice with her fingernails. Dane stood over her with one bare foot in the snow and the gun on the trees, and he talked, low and steady.
 
-The flashlight came up the hill behind them, on their prints, and swung through the trunks above them, there and gone.
+"He's through the trees. One light. He's going for the shore. I can't see him, only the light, and I won't shoot at a light."
 
-They crouched behind a boulder. The light came over them, slow across the snow, stopped a few yards past the boulder with snow blowing through it, and went on. Between gusts the wind dropped, and sleet ticked in the needles. Dane's breath was at her ear, and he kept it there and gave her nothing else.
+It took her a minute, and they didn't have a minute.
 
-The man fired anyway, at a guess. The shot cracked close and loud in the trees and hit the boulder, and chips of rock stung her cheek. A second shot went into the dark past them.
+She jammed the boot on him and yanked the laces tight. Below them a flashlight was going away down the hill, and at every other step it dipped on a bad left foot. It was the kid.
 
-They ran.
+"He couldn't shoot you to your face," Dane said. "A fire, he doesn't have to look at."
 
-"Nobody could see this house from the road," Dane said, between breaths. "Somebody told him."
+"Only three people here knew this house."
 
-"Or he followed us up yesterday."
+"My boss knew it," he said, "but she's on the mainland, and it was somebody on Cutter who phoned from the Dyer place."
 
-"Then his track comes up the road behind ours. It came out of the east woods, straight to that tree. A man hunting for a house walks in circles."
+"Then I owe you a dollar." She had to get a breath to say the rest. "It's one of mine."
 
-"Your call on the store steps. On speaker."
+It came out flat, she was that angry. Tess, Russ or Ned had told that boy where she'd be sleeping, and he had come and burned it. Her pan was still on the stove, in a house Russ had trusted her with.
 
-"Nobody on those steps but you and the snow. I looked."
+"We follow his tracks," Dane said.
 
-He had. She had watched him look up and down the harbor road before he dialed.
+"Then we're a minute behind him all the way to the water, and he gets in his skiff and he's gone. He has to go round by the bank. We go straight across the low rocks, and we're standing in front of him."
 
-Only Russ had found the loft, and nobody had come for them there. Four people had known about this house by Saturday afternoon. Now it was burning behind her, and three of the four were hers.
+"The sea's on those rocks."
 
-Tess Marr had walked her home from every dance and every wake on this island. Tess owed Cole Varney for two fuel tanks. On Thursday night she had told Beth to sleep on it, and on Saturday she had turned her phone face down on the counter.
+"He knows who told him. I want to hear it."
 
-Russ Whitcomb had taught her to bait a trap when she was six. Russ had said "Nobody" before Dane finished asking, and "Late," as if late were an hour.
+Dane looked at the ice and the black water.
 
-Ned Haskell had hauled her off the float by her collar two mornings ago and hurt his hip doing it. That hip couldn't get him up the harbor road without a rest.
+"Every rock down there looks the same to me," he said. "You pick the feet."
 
-"And the fourth one is my boss," Dane said, running.
+She felt that go in.
 
-Three of them would die for me, she had told him yesterday. Now it sounded like what a woman says right before she finds out she's wrong.
+They ran. Where the snow stopped she went first, on her heels and her hands, and the ice took the skin off her palms. A glove worked out of her pocket, gray wool, with a thumb Tess had darned in red. The wind took it away down the rocks, and she didn't stop. Behind them their two sets of tracks ran down through the snow and ended at the rocks.
 
-And somebody had taken her face off Tess's board in September. In September she had been a woman who chained down trucks. Somebody had wanted the kid to know her face two months before there was anything on her deck to see. Somebody had known, back then, that the load would ride her ferry, and that she was the one who looked. Tess had known to the week when it went. Every one of her three had been in and out of that store since September, past the pale square by the register.
+Halfway over, she heard it.
 
-Her hand stayed in his, and she held on harder.
+The sea was pulling back off the shore, building and building. She could hear how big it was.
 
-They broke out of the trees at the top of the shore. Below them gray granite ran down into black water, white where the sea came up over it. Behind them, up the hill, the summer house was one whole lit window of fire, and they were standing in its light.
+She had brought him here.
 
-* * *
-
-The rocks below were glazed with ice where the spray had frozen. The sea came up white over the low ones and went back. Beth had known this shore since she could walk.
-
-At the top of the bank the flashlight came out of the trees and stopped.
-
-"Down to the water," she said. "The sea's breaking over the low rocks, and every track we leave goes with it. Under the bank it's black all the way north. He loses us down there."
-
-"And if we stay up here?"
-
-"Up here we're lit, and he's got the high ground."
-
-Dane looked at the rocks, and the ice, and the black water, and down at his own feet.
-
-"Every rock down there looks the same to me," he said. "You pick the feet. I'll watch the bank."
-
-"I know. I watched you jump."
-
-A shot cracked down from the bank and went wide, off the rock to their left.
-
-They went down. She went first, on her heels and her hands, and the ice burned her palms, because her gloves were still in her pocket. She put her feet only where she knew the rock: the round backs, the cracks that held. Above her his boots scraped and caught, scraped and caught.
-
-Then she heard it, out in the dark. A long gathering sound, the sea pulling back off the rocks and building. Dane couldn't see it yet. She could hear how big it was.
-
-She turned back to him on the rock, took his hand, and looked at him in the last of the fire's light. Out in the dark the wave came up white.
+She took his hand. Out in the dark the wave came up white.
 
 "Hold my hand and do exactly what I do."
 
-# Chapter Seven: Cold Water
+* * *
 
-The wave took Dane off the rock while he was doing exactly what she did.
+**Dane**
 
-The line had been hers: off the open ledge at the waterline, up onto the big rounded rocks, where the overhang of the bank hid them from the top.
-
-She dropped flat on a big rounded rock, still holding his hand, jammed her free arm into a crack on the high side, and put her face down on the ice.
+Beth dropped flat on a big round rock, still holding Dane's hand, and jammed her free arm into a crack on the high side.
 
 "Down. Arm in the crack. Face in."
 
-He shoved the gun into its holster and went flat beside her. He pushed his right arm into a crack up to the elbow and put his face on the rock.
+He holstered the gun, went flat beside her and pushed his own arm into a crack up to the elbow.
 
 "Mine's got ice in it," he said. "Of course it does."
 
@@ -1273,1044 +1248,583 @@ Then it went back out, and the going out was worse. It took his legs and his coa
 
 Her hand was still in his. The sea had him now, and it would take whatever he was holding. He opened his hand so it wouldn't take her too.
 
+"Dane!"
+
+Beth went quiet when she was scared. Now she screamed his name, and it was the last thing he heard before the water shut over him.
+
 Then the cold.
 
-For the first second it was only his chest, locking shut. Then he gasped, and the gasp was sea, salt down his throat. His breath went out of him and wouldn't come back. He tried to say her name, and nothing came. He had talked his way through every bad night of nine years, and now he had no voice at all.
+For the first second it was only his chest, locking shut. Then he gasped, and got one mouthful of sea, and shut his teeth against the rest. He had talked his way through every bad night of nine years, and now he had no voice at all.
 
-His coat filled. His boots filled. A rock he never saw hit his hip under the water, and he lost which way was up.
+His handcuffs tore off his belt. A rock came out of nowhere, caught his hip, and he lost which way was up. He was going to drown here, and she was going to have to watch.
 
 Then two hands closed on his coat collar.
 
-Beth had come down off her rock onto the next one, into the sea to her thighs, and she had his collar in both fists. The next swell lifted him. She waited for it, let the sea hand him to her, and hauled with her shoulders and her back, the way she hauled a ferry rope. He came up the rock on his stomach, coughing sea.
+Beth had come down off her rock after him, into the sea to her thighs, and she had his collar in both fists. His head came up.
 
-She dragged him along the waterline into the black under the bank, behind a big rock. He was shaking so hard his teeth knocked, loud as dice in a cup.
+The kid had heard her scream. From the bank above, his flashlight found them, two heads in white water. The next wave came in, a long black swell, and both their heads went under. For a second the sea all around Dane was lit up from above, and her fists were still in his collar. Then the swell carried them sideways, out of the light and in under the bank.
 
-She put her hand over his mouth, gently, and held his jaw still.
+She waited for the next one to lift him, let the sea hand him to her, and hauled with her shoulders and her back, the way she hauled a ferry rope. He came up the rock on his stomach.
 
-At the top of the bank the flashlight found the white water where he had gone in. It stopped there.
+She dragged him into the black behind a big rock, and there he coughed it up. He was shaking so hard his teeth knocked, loud as dice in a cup. Her palm came over his mouth and held his jaw still.
+
+His gun was on his hip. He told his right hand to go and get it, and the hand lay on the rock like somebody else's. If the boy came down here now, Dane couldn't fire a shot.
+
+The light was on the water where they had gone under.
 
 It stayed.
 
-The sea came up white through it and went back. A man who thought they were alive would have come down the rocks hunting. This one was waiting for a body. The cold was in his hands now, and in his jaw under her palm.
+The sea came up white through it and went back. A man who thought they were alive would have come down the rocks hunting. This one was waiting for a body. Dane counted the waves. He got to thirty, and the light was still there.
 
-His hands had stopped closing. He told the right one to make a fist, and it lay on the rock like somebody else's.
+Then it lifted and went away along the bank.
 
-The light lifted and swept once along the rocks toward them. It stopped a body-length short and went back to the water.
-
-Then it went away up the bank toward the fire, and it didn't come back.
-
-Beth took her hand off his mouth. Her lips were at his ear, and it was the first thing she had said since the wave.
+Beth took her hand off his mouth. Her lips were at his ear.
 
 "He thinks we drowned."
 
-He tried to answer. His teeth started again.
-
 * * *
 
-Beth had his arm over her shoulders and most of his weight, and she was talking.
+Dane was on his feet because Beth had his arm over her shoulders and most of his weight, and she was talking, because he couldn't.
 
 "Left foot. Flat one. Now up."
 
-He put his left foot where she said. His right knee had gone stiff, and every step on it came late.
+She kept him down low, where every wave ran over their boots. "Walk where it's wet. It takes the tracks. It's a mile to the keeper's house, by the lighthouse. Say something, Marshal."
 
-"Round the point. Then the lighthouse. It's a mile. Say something, Marshal."
+He tried. Nothing came.
 
-He couldn't.
-
-"Fine. I'll talk." She did it in orders, to feel his weight answer.
-
-He went down on one knee. "Dane." She had him up. "Dane. Feet."
+After a while he was down on one knee, and it seemed like a reasonable place to stay. She hauled him up by the belt.
 
 "I tried one of those dating apps once," she said, flat. "It found me nine men inside fifty miles, and two of them were my cousins."
 
-He laughed with no sound at all. She felt it in his ribs and kept walking.
+He laughed with no sound at all. It shook his ribs against her, and she kept walking.
 
-"The keeper's back window doesn't lock. Every kid on this island has been in that window."
+"The keeper's back window doesn't lock," she said, a long way after that. "Every kid on this island has been in that window."
 
-The keeper's house stood beside the tower, a summer rental, shut for the winter. She lifted the window on its frame, and it came up. She got him over the sill and followed.
+Inside it was black and smelled of mothballs and cold plaster.
 
-Inside it was black, and cold plaster, and mothballs.
+"No fire," she said. "Drowned people don't light stoves."
 
-"No fire, no light," she said. "Smoke shows white from the whole north end."
-
-Her hand found a switch on the wall and clicked it. Nothing. She found the pull cord of the small generator by the back door, and it came up slack in her raw hand, and nothing caught.
-
-She stripped him. His fingers couldn't do buttons. Hers were raw from the ice, and they just could. Coat, sweater, shirt. She dragged his boots off and tipped them, and the sea ran out onto a stranger's floor.
-
-She reached for the gun on his hip. He put his hand over hers and held it there. So she undid his belt with the holster still on it, laid belt and gun on the floor beside the bed, and put his hand on the gun. Then his jeans, heavy with sea.
-
-The tape on his arm was gone, and under her thumb the cut was shut and stiff with salt.
-
-"This is medical," she said, flat. He heard her hang her coat on the chair, then her wet jeans hit the floor, and her shirt after them. She was soaked to the waist, and her teeth were going too.
-
-He had the answer ready. He had no voice to put it in.
-
-Then the blankets. She made trips through the dark house, and they landed on the bed in loads until it was a hill. She got in and pulled him chest to chest.
-
-The first night, in the snow, he had rubbed her arms. She left his alone. She folded them in against his own body and put her whole front against his.
+She got the wet clothes off them both and dragged every blanket in the house onto one bed. Her phone's zip bag had split in her coat, and out came the sea, and then the phone, dead. She climbed in, put her whole front against his, and folded his arms in against his own chest.
 
 "You warm the middle first," she said.
 
-Then, lower: "Come here. You're shaking. Let me be the warm one for once."
+He thought about the cold and nothing else. The shaking came in long rounds, and then in shorter ones, and then his fingers started to burn.
 
-He shook. It came in long rounds from the jaw down, and let go, and came again smaller. Her heart went against his chest, fast and then slower. His hands came back, burning in every finger, which meant they were still his.
+"You let go of my hand," Beth said.
 
-Every part of him that could want anything was busy keeping him alive, under a hill of strangers' blankets, too cold to do one thing about it.
+"It was going to take you with me." His voice had come back with gravel in it. "I'd do it again."
 
-His voice came back rough.
-
-"I fell asleep on watch, and you nearly burned for it."
-
-"You'd been up three nights. I heard you go under, and I let you."
-
-"I felt it coming, and I sat there and let it, because you were cooking."
-
-"You let go of my hand."
-
-"It was going to take you with me."
-
-"I was holding the rock." An inch from his face, in the dark. "You don't get to decide what I can hold."
+"I was holding the rock. You don't get to decide what I can hold."
 
 "Is that the rule for everybody, or only for marshals who fall in?"
 
 "Everybody."
 
-The shaking came once more, small, and went.
+She was quiet a while.
 
-He'd had the line ready for twenty minutes.
-
-"Best medical I've ever had."
-
-She laughed out loud, right against his throat.
-
-Her breathing went long against his neck. He meant to stay awake for both of them. He didn't.
+"It was my shortcut," she said. "That's mine."
 
 * * *
 
-Dane Reyes woke warm, hours later, with dry feet.
+It was near midnight before Dane stopped shaking. Beth sat him up and kept her ear on his chest until she'd heard him breathe enough.
 
-She had put a summer person's wool socks on him in the dark, thick and dry. He moved his toes in them. His right hand closed when he told it to.
+"That's clear," she said.
 
-"I've been shot at, burned out of a house and drowned since dusk," he said, "and somebody's wool socks are the best thing that's happened to me all day, which tells you about my day."
+"I've been burned out of a house and drowned since dusk," he said, "and somebody's wool socks are the best thing that's happened to me all day, which tells you about my day."
 
-"Don't stretch them," she said. "They go back in the drawer. Nothing out there but wind. I've been listening."
+"Don't stretch them. They go back in the drawer."
 
-He believed her, and noticed that he did.
+His gun lay on the floor, wiped dry, and his phone beside it, alive in its rubber case, with no signal. The boy had watched that water till he was sure, and nobody hunts two people he's seen drown. For the first night since he'd met her, Dane had no door to watch.
 
-He took the gun apart on the blanket by feel, dried each piece on a pillowcase and put it back together blind. His phone lit up on the floor in its rubber case, with no signal. No check-in since Saturday. As far as his boss knew, Beth Calloway might already be dead, and he couldn't tell her different until the phone found a tower.
-
-"He watched the water a long time," he said, "and then he went to tell somebody it was done."
-
-"So I'm dead."
-
-"Since dusk. So if anybody comes for you now, somebody had to tell them you're alive. You stay dead. In daylight I take the phone up the tower, and only my boss hears."
-
-"Then he can take my picture down."
-
-"You said off that hill you'd kiss me for an hour."
+"You said off that hill you'd kiss me for an hour," Beth said.
 
 "I did. I'm good for it."
 
-"We've been off it a long time."
-
 "I want you. I'm saying it out loud so you can't pretend I didn't."
 
-She had asked him plain, with no joke on it.
+There was no joke on it. In three days he had seen her ask for one other thing, and it had cost her.
 
 "Beth," he said.
 
-She got out into the cold for her coat and came back fast, cold all down one side, and put something small in his hand. Foil.
+She went out into the cold for her coat and came back fast, and put something small in his hand. Foil.
 
 "The condom box is soup," she said. "These are fine."
 
-"I can't see you," he said.
+"I can't see you."
 
 "Then I'll tell you."
 
-She caught his wrist between both of hers and brought his hand to her breast.
+Her palms were skinned raw, so she caught his wrist between her two wrists and brought his hand to her breast.
 
 "Here," she said. "Slow."
 
-Her nipple was hard under his palm, cold from the room. He moved his thumb across it as slowly as she'd said. Her breath broke on his name.
+Her nipple was hard under his palm, cold from the room. He moved his thumb across it as slowly as she'd said, and her breath broke.
 
-She kissed him, and he started on the hour he owed her. Her lips were dry with salt, and so was her throat when he got there, and her shoulder, the whole sea still on her skin.
+She kissed him, and he started on the hour he owed her. Her mouth was dry with salt, and so was her throat when he got there, and her shoulder, the whole sea still on her skin.
 
-She touched him with the backs of her fingers, along his jaw and down his chest. He knew why. Her palms were skinned raw from the ice, and she kept them off him and touched him everywhere she could reach anyway.
+She touched him with the backs of her fingers, along his jaw and down his chest and everywhere else she could reach.
 
-Her knuckles stopped on two sore places below his collarbone, where she had hauled on his collar. "That's me," she said.
+Her knuckles stopped on two sore places under his collarbone, where she had hauled on his collar.
 
-He spread his hand on her back, over the long hard muscle that had hauled him out of the sea.
+"That's me," she said.
 
-In nine years there had always been something to watch, a window, a door, a road. Here there was no window and no door. There was her, and he couldn't see her. So he listened.
+So he listened.
 
-"Lower," she said.
+"Lower."
 
-He drew his hand down over her stomach, and it jumped.
+He drew his hand down over her stomach, and it jumped. She lifted her top leg over his hip, and he found her slick and hot under his fingers.
 
-She lifted her top leg over his hip, and he found her slick and hot under his fingers. "Slower than that," she said. "That."
+"Slower than that," she said. He went slower. "That."
 
-He learned her by her words, the way he had learned the shore rocks tonight, one order at a time.
+He learned her by her words, one order at a time.
 
-She reached down and closed only her fingertips around his cock, and stroked him once, slow.
+She reached down and closed just her fingertips around his cock, and stroked him once, slow.
 
-"Best I can do with these hands," she said.
+"Best I can do with these hands."
 
-He laughed, or tried to, and it came out as her name.
+He laughed with what breath he had.
 
-The foil took him two tries in the dark.
-
-He moved in close under her thigh, and his right knee cracked, loud in the dark.
+The foil took him two tries in the dark. He moved in close under her thigh, and his right knee cracked like a stick.
 
 "You creak like an old boat," she said.
 
-It was the nicest thing anyone had said to him in years. He didn't tell her why.
+It was the nicest thing anyone had said to him in years.
 
 "Tell me." He held still against her, and waited.
 
-"Yes. Now, Dane." Her heel pressed into the back of his bad knee.
+"Yes. Now, Dane."
 
-He went into her slowly, all the way, and they both stopped breathing and started again together.
+She reached for his shoulder, and her raw palm met it, and she hissed. So she felt along his arm until she found his hand, and closed it round her wrist.
 
-Hours ago she had been as cold as he was. Now she was warm everywhere he touched her, warmest where he was inside her.
+"This time," she said, "hold on."
+
+He held on. He went into her slowly, all the way, and he thought of the rock, and of his own hand coming open in the black water, and how quickly she was gone, and now he had her wrist in that same hand with her pulse going hard under his thumb, and she was warm all the way through, and warmest where he was inside her, and he could not have let go of her for anybody.
 
 Then she rocked against him, once, slow, and he forgot every plan he had ever made.
 
-"Stay there," she said.
+"Stay there," she said. Then, "Deeper."
 
-She held his face between her wrists. "Deeper."
+She found his other hand and pushed it down between them, to her clit, and kept it there.
 
-He gave her that, and the old bed knocked once against the wall.
-
-"Again." Her breath went out short and hard against his mouth. "Yes."
-
-She pushed his hand down between them with her wrist, to her clit, and held it there. "Both," she said. "Both at once."
+"Both. Both at once."
 
 He gave her both. She went quiet then, and for half a second it scared him. The last time she had gone that quiet, a wave was coming.
 
-Then it started in her. The long muscle of her back went tight under his other hand, and she came around him, slow and hard, saying his name into his mouth until she ran out of breath.
-
-He held still until she was done.
+Then it started in her. Her whole back went tight, and her wrist pulled in his hand, and he held on, and she came around him, slow and hard, saying his name into his mouth until she ran out of breath.
 
 "Forget the knee," she said.
 
-He forgot it. He moved hard, the blankets sliding off his back into the cold, and her heel dug into the bad knee to say she meant it.
+He forgot it. He moved hard, and her heel dug in behind the bad knee to say she meant it. He came saying her name and nothing else, his hand still shut round her wrist.
 
-He came saying her name and nothing else, with salt on his tongue and the cold of the room down his bare back.
+She put her head on his shoulder. The wind went round the tower next door.
 
-She put her head on his shoulder. The wind went around the tower next door.
+The grand jury sat in Portland on Monday the twenty-third, eight days off. After that she would go home to her ferry, and he would go wherever they sent him. She would never leave this island. He had known that since the oar. Under the blankets her hand found his and held it hard, the way it had on the rock.
 
-The grand jury sat in Portland on Monday the twenty-third, eight days off. After that she would go home to her ferry and her island, and he would go wherever they sent him next. She would never leave this island. He had known that since the oar.
+On the rock there had been no time to tell her what scared him. There was now.
 
 "I'm going to get you off this island alive," he said, "and then I'm going to lose you, aren't I?"
 
-She didn't answer. Under the blankets she found his hand and held it hard, the way she had held it on the rock before the sea, and she didn't let go.
+Her hand didn't let go.
 
-# Chapter Eight: The Tower
+"Get me off it first," she said. "By morning somebody on this island is going to hear that I'm dead. We'll be watching, Marshal, and we'll see who it is."
 
-The summer people had shut the generator's fuel off for the winter and left its spark plug black.
 
-Beth had dragged it out onto the back step under the eave, with sleet slanting past. She wiped the plug on her jeans and screwed it back by feel, and now the starter cord dragged across her skinned palms with every pull.
+# Chapter Seven: Nobody's Looking for Us
 
-Dane stood in the doorway with his gun down along his leg, watching the tree line. She'd been quiet ten minutes, so he was talking.
+**Beth**
 
-"My boss may think we're both dead, and I can't tell her different until my phone finds a tower, so I'm rooting for you, and I'm very good at it."
+Beth Calloway stood on somebody else's back step in the sleet, hauling on the cord of somebody else's generator, and it coughed and died.
+
+The cord dragged across her skinned palms. Dane's phone was down to its last sliver, hers was full of sea, and until this thing ran, nobody could be told anything.
+
+He stood in the doorway with his gun down along his leg, watching the trees. She'd gone quiet, so he was talking.
+
+"One of us has to stand here and look armed, so I'm rooting for you, and I'm very good at it."
 
 She pulled. It coughed and died.
 
 "I'm in love with you." His eyes stayed on the trees.
 
-Her hands stopped on the cord. Heat went up her neck into her face, out there in the sleet, and she kept her eyes on the plug, because she couldn't have looked at him and kept her face. She loved him. She had known it since the rock, when he opened his hand so the sea would take him and leave her, and she hadn't let herself say it even in her own head. Now it sat under her breastbone, warm and much too big.
+Her hands stopped on the cord. She loved him. She had known it since the rock, when he opened his hand so the sea would take him and leave her, and she hadn't let herself say it even in her own head.
 
-She pulled again, hard, and it caught. The engine coughed, then held one steady note, and inside the house the summer people's refrigerator began to hum.
+She pulled again, hard, and it caught.
 
-She kept her hands on the machine. "Ask me in five days."
+"Ask me in five days," she said to the machine.
 
 "Why five?"
 
-"Last night I hauled you out of the sea. I don't trust a word I'd say the morning after that."
+"Last night I hauled you out of the sea. I don't trust a word I'd say the morning after that. But I'm in front of that jury in seven, and you'll have your answer first."
 
-His gun hand eased on the grip. He didn't turn from the trees. "How far does that carry?"
+He took it without sulking, and she liked him for that.
 
-"Not past the wind." She left it running.
+He plugged his phone in beside the keeper's stove. The stove was electric, so nothing would show at the chimney. He had cut the one tin of ham as thick as books, and he was frying all of it.
 
-Inside, the stove coil went red. They had one phone between them now; hers had drowned on the rocks when its bag split. He had already opened the one tin of ham and cut it as thick as books, as if the whole lighthouse was coming to lunch.
+"That ham is load-bearing," she said.
 
-She looked at the pan. "That ham is load-bearing."
+"From twelve on I cooked for everybody on our floor who was hungry, and everybody was, and I never learned to cook for two."
 
-"My mother worked nights," he said, and fried all of it. "From twelve on I cooked for the whole family and whoever on our floor was hungry. I never learned to cook for two."
+"You've got five days."
 
-She ate the first slab standing at the stove, too hot to hold, salt and fat after a night of seawater. She burned her mouth and didn't care.
+She ate the first slab standing up, too hot to hold, salt and fat after a night of seawater. Then she got him by the front of his coat.
 
-She took the tower key off its hook and went out the door with a second slab in her other hand. Dane followed, shrugging into his coat, phone in his fist.
+"I said five days. Nobody said you couldn't kiss me till then."
 
-* * *
+He put down the fork. He tasted of salt, and his jaw was rough, and it went on longer than breakfast allowed.
 
-At the tower door Dane took the key from her, unlocked it and went up first, testing every step with his weight before he gave it hers. The iron stair ached through her gloves.
+Afterward she shut the generator off and took the tower key from its hook.
 
-"I had a boat to see on Saturday," he said, "before your phone call."
-
-"What does a marshal want with a boat?"
-
-"A witness told me once that everybody who doesn't know what they'd do instead wants a boat." He kept climbing. "What do you want?"
-
-"Ned's job. He retires in June. I've got the license and eleven years on that deck, and I've never asked him."
-
-"Why not?"
-
-"Asking means saying out loud that he's old. And that I want something."
-
-"I dare you to ask him. Out loud, in a sentence with a verb in it, and if he says no, you can blame me, I'm used to it."
-
-"Keep climbing, Marshal."
-
-He went up the ladder ahead of her, and the back of his neck was right there, red with cold where his hair was cut short. She thought about her mouth on it and kept climbing.
-
-He shoved the hatch open, looked out along the walkway both ways, and only then went through. She came up after him on her hands and knees.
-
-Up here the wind had nothing in its way. Ice coated the walkway around the top and the railing, and the railing came only to her hip. Past it, a long way down, was the rock.
-
-"Back to the glass," Dane said. "Both hands on the rail. Move when I move."
-
-He set his shoulders against the lamp housing, braced a boot against the foot of the railing, and held the phone up into the wind. It found a signal and started going off.
-
-Beth had both hands on the rail. Below lay the north beach, pale between its rocks, the trees black along the top. She had seen it from the ferry all her life and never from up here, laid flat, the way a man in those trees would see it. She leaned out to find where the trees came closest to the sand.
-
-A gust came, and a sheet of ice let go under her boot.
-
-She went sideways into the railing. It caught her at the hip, too low, and the rest of her kept going, gloves skating off the iced iron, the rock a long way down.
-
-A fist took the back of her coat.
-
-It was fast and hard, wool yanked tight between her shoulder blades, and it stopped her with her chest out over the drop. She heard him go down on the ice behind her, his boot slamming against the railing foot. He held her right there and let the wind lean on them both.
-
-"Don't grab," he said. "Let the gust go by."
-
-She didn't grab. Then the wind went slack for a breath, and he hauled once with his whole back, and she came over the railing and down onto the ice against him.
-
-His fist was still in her coat. His other hand held the phone up out of the snow, ringing.
-
-"I was looking at the beach," she said.
-
-He looked past her, down at it, and let it ring twice more.
+"You've got a boss who thinks you're dead, Marshal," she said. "Bring your phone."
 
 * * *
 
-He answered crouched at the foot of the lamp, out of the wind, the phone on speaker between their heads. His other hand stayed in her coat.
+"Once I've talked to that jury," Beth said, halfway up the iron stair inside the lighthouse, "nobody needs me dead."
 
-"Dane," his boss said, and then nothing.
+Dane climbed two more steps before he answered.
 
-"We're both alive," he said, "at the old lighthouse on the north point, and nobody else knows."
-
-The line stayed quiet a little too long.
-
-"The constable told me there were two people in the house that burned," his boss said.
-
-"We went out a pantry window," Dane said, "and she went first, which will look great in my report."
-
-"Marine Patrol will send a boat tomorrow at three, when the wind drops. It needs somebody on the island radio who can see the beach."
-
-"That's Tess," Beth said. "Bring it to the north beach, right under us. The pier's a mile of open road through the village. I can be on that sand in ten minutes."
-
-"Then Tess has three o'clock," Dane said, "and by supper so does the store. Let her tell her people five, and bring the boat at three."
-
-"No." His boss didn't hurry it. "Her three get the true hour, from her. If anybody's in those trees at three, it came off one of three phones, and I'll have all three phones' records. That's the test. You're between her and the trees."
-
-Dane looked at Beth. "So you're the cheese, and I'm the man standing next to the cheese with a gun, and we're calling that a plan?"
-
-"We're calling it Tuesday," Beth said.
-
-"Cole's held in Portland until the hearing, Monday the twenty-third at two," his boss said. "The grand jury hears her that morning, or he walks. Call me back with who has it." She was gone.
-
-Dane held the phone against his chest. "Right now the man with the gun thinks you're at the bottom of the bay. Every person you tell can tell him different."
-
-"If they hear I'm alive, they hear it from me."
-
-She looked down at his fist. "You've still got my coat."
-
-"Keep arguing. I'll keep hold of it." He looked down at the beach a long time. "Then here are my terms. You stand at those rocks at the far end. The trees can't see that end. You say the hour and 'the north beach.' Nothing about this tower, nothing about which end. And I'm between you and the trees from the time you leave that door till you're on the boat."
-
-"Done." She held out her hand, and he put the phone in it.
-
-She dialed from memory and left it on speaker. Tess picked up before the first ring was done.
-
-"Tess. It's me."
-
-"I drove the fire truck up to that north-side house last night and it was burned to the cellar, and Russ walked the shore till two, and I sat in the cab and thought I'd be washing you for your coffin, Calloway." Her voice went. "Beth."
-
-"I'm fine. A boat's coming for me tomorrow at three, to the north beach, and they want you on the radio to bring it in. Sit on it."
-
-"I'm sitting. You owe me a fire truck's worth of diesel." Tess hung up.
-
-Ned gave her the weather first. "Wind's going round to the north. It ought to lie down by tomorrow noon, or near it." When she told him the hour, he said, "I'll be there, Bethie."
-
-The job question was right there in her mouth, and she kept it for the beach.
-
-She was dialing Russ when the generator stopped.
-
-Below them its one steady note went ragged, coughed twice and quit. The quiet came up the tower after it.
-
-Dane's hand came out of her coat. He was up on one knee at the rail with the gun out, looking straight down at the back step. Beth went flat on the ice.
-
-"Stay down."
-
-The step was white. Two lines of tracks crossed it, hers and his, from the back door to the tower door, and nothing else. Nothing moved at the tree line. Sleet ticked on the lamp glass.
-
-He watched a full minute.
-
-"It coughed," Beth said into the ice. "A man shutting it off doesn't make it cough. They left it a quarter tank for the winter, and we've had our quarter."
-
-He let his breath out. "So I've just held a gun on a generator from sixty feet up, over a family from Connecticut who won't fill a gas can. Is that going in my report too?"
-
-"Leave out Connecticut."
-
-She rang Russ with the wind in the microphone.
-
-"Beth." A breath. "I walked that shore till two."
-
-She told him the hour.
-
-"Leave the harbor road with that boy loose? Who'd watch it? Nobody." He didn't say he'd come.
-
-Dane took the phone back. "Everybody you love has the hour now. Which one would you like me to stop trusting first, or do I get to pick?"
-
-"None of them. Watching them is your job. Calling them was mine."
-
-He called his boss back himself. "Three o'clock, the north beach. Tess Marr, Ned Haskell and Russ Whitcomb have it. She told them herself."
-
-His boss said the names back slowly, one at a time, writing.
-
-"Tess Marr. Ned Haskell. Russ Whitcomb."
-
-Then a pause, with the wind in it.
-
-"And me," his boss said.
-
-# Chapter Nine: The North Beach
-
-A lantern came along the shore at half past two, low and swinging, and Dane had his gun on it before he could see whose hand held it.
-
-The north beach was a long curve of sand with rocks at both ends and spruce trees along the top. Beth was behind him in the rocks at the north end, the one place the tower had shown him the trees couldn't see.
-
-The swell sucked in under the rocks and went quiet, and came again, slow now that the wind was down.
-
-The lantern was a long way off yet. Dane worked out how long the drive was from the Portland office to the Pruett ferry, and whether a man could ask to stay on in Maine. A man had no business working that out about a witness.
-
-"Does the ferry run all winter?" he said, with the gun still on the light.
-
-"When the sea lets it," Beth said. "Why?"
-
-"No reason."
-
-The lantern came up onto the iced rocks: a big stooped man in a green wool jacket, slow on his bad hip, with the lantern in one hand and a long pole with a hook in the other.
-
-"It's Ned," Beth said.
-
-Dane kept the gun where it was. "Afternoon, Ned. Lean that pole on the rock and open your jacket for me, slowly, because I can watch your hands or I can watch the trees, and I'd rather be watching the trees."
-
-"Dane. He's sixty-four."
-
-The gun didn't move. Ned leaned the boat hook against the rock and set the lantern down beside it. He opened the old green wool. Under it was a sweater and nothing else. Dane watched his hands before his face. They were big and red and empty, and they shook a little.
-
-"Your marshal's got that thing on me, Bethie."
-
-"He had it on a seagull this morning," Beth said.
-
-"The seagull knows what it did," Dane said, and lowered the gun.
-
-Ned didn't smile. He buttoned up.
-
-"What's the pole for?" Dane said.
-
-"Swell's still running in under these rocks. That boat'll come in close, and somebody has to push it off with a pole, or it'll touch and stay."
-
-Beth stood up straight. Dane saw her get ready, the way she got ready to throw a heavy rope.
-
-"I want your job in June, Ned. I'm asking for it."
-
-Ned looked at the sea. "Sea's going down." Then he looked at her. "It's yours. I've had the letter to the board written since the day you got your license. I was waiting on you to ask."
-
-Beth's face went red under the wind-burn, and she didn't know what to do with her hands.
-
-"You could have offered," Beth said.
-
-"You could have asked."
-
-"Then you'd better hear the rest," Ned said, "since you're going."
-
-He didn't look at Dane. "Thursday night, when that crate split, I wasn't surprised. Six years Cole's truck has come across on my deck, and I never once opened it. I'd guessed. I let myself not know."
-
-"Ned."
-
-"My boy in Portland's on that stuff, Bethie. Since the summer. Some nights I don't know where he sleeps." His big red hands opened and shut at his sides. "And every Thursday I stood on that deck and let it ride past me."
-
-"Two kids, Ned."
-
-She put both fists against his chest and left them there. He didn't step back.
-
-"I taught one of them to row."
-
-Ned put one hand over her fists and looked at the sea.
-
-Dane had watched Ned's hands the whole time, and they had stayed open. He thought it through once, fast and plain. Three people had known about three o'clock since yesterday afternoon. One of them was standing here with nothing in his hands. One had said there was nobody to watch the harbor road. One would be sitting in a red fire truck where the beach road came down, with the only radio.
-
-He said it to her face, with Ned there to hear it.
-
-"If one of them sold the hour, the kid's in those trees now."
-
-* * *
-
-Dane put a hand on her shoulder and was already getting her down behind the biggest rock at the end.
-
-"I can't reach anybody from this beach, and the only radio is Tess's, up the road behind those trees," he said, low. "If I wave this boat off, there won't be another one before the storm blows out."
-
-No helicopter would come up through icing for a woman who wasn't dying.
-
-"You stay behind this rock until I say go. When I say go, you go straight into the water and out to the boat. You don't set foot on the sand."
-
-"Ned, I'd like you on the sand, one step ahead of me and on my left."
-
-Ned stepped down onto the sand without a word.
-
-Tess's red fire truck sat at the south end, where the road came down. The sky beyond it had gone black.
-
-Beth crouched against the granite, wet-eyed, one hand flat on the rock.
-
-"After Monday nobody needs me dead."
-
-Dane crouched so his face was level with hers. "Two years ago in New Bedford, Cole's people burned down the house of a woman who'd testified. After."
+"Two years ago a woman in New Bedford testified against Cole's people, and everybody was locked up, and then somebody burned her house down. We had to give her a new name in a new state."
 
 "Then I'll keep a bucket by the stove."
 
-He heard the engine before he saw the boat. Then it came out of the gray off the middle of the beach, lifting and dropping in the swell: the Marine Patrol boat, the state's marine police, the one his boss had sent.
+He didn't laugh.
 
-Tess was in her fire truck with the island radio, talking the boat in, and her voice came thin across the water from a speaker on its cabin.
+The last of it was a ladder, its bars burning cold through her one glove and her one bare hand. The back of his neck was right there, red with cold where his hair was cut short. She thought about her mouth on it and kept climbing.
 
-"Bring it to the north rocks. There's a rock just under the water off the point. Keep it on your left. Come in slow. Slower than that."
+On the iced walkway around the top, he kept them both low behind the railing until his phone found a signal.
 
-Dane stepped out past the edge of the rock and lifted one arm, so the boat saw him and the trees didn't see her.
+"It's Dane," he said, and for a second his boss didn't say anything.
 
-The boat swung toward the rocks. Anyone in the trees could see now where it was headed. He kept his arm up.
+"Your constable rang me," she said. "The house burned. Two sets of tracks go down to the rocks and don't come back."
 
-It came in as close as the officer at the wheel dared and held there, rising and falling. The second officer leaned out over the side with one arm reaching.
+"They're ours. We're both alive, and the man hunting her thinks she drowned."
 
-"Go," Dane said.
+"Then stay dead. Nothing can cross today. There's a second storm right behind the first. I'll tell the prosecutor and nobody else."
 
-Beth went into the sea. Dane waded in behind her to his thighs, between her and the trees.
+Dane touched Beth's arm and pointed down through the railing.
 
-Snow was coming off the spruce at the middle of the tree line. One bough dropped its load, then the next, then the next, a line of falling snow moving along the top of the beach toward the rocks, as fast as the boat. Somebody was moving through those trees, keeping pace with the boat.
+The north beach lay below them, a long curve of gray sand with spruce along the top. The red fire truck was parked where the road came down. Russ was walking the edge of the surf with a pole.
 
-The next bough over let go, closer.
+She put the keeper's field glasses, his heavy old binoculars, to her eyes. Russ was pushing the pole into the weed, and taking a step, and pushing it in again. He was looking for her body.
+
+Russ stooped, and came up with something small and gray, streaming water. It was her glove.
+
+Tess came down the sand, fast, and took it from him, and turned it over to the thumb. Tess had darned that thumb last winter, in red because red was what she had, and charged Beth a dollar for the wool. Tess put the glove on her own hand. She worked the fingers down one at a time. Then she sat down in the wet sand, all at once, without looking for a place.
+
+Her mouth was open. The wind was blowing straight down off the tower, and it took the sound the other way.
+
+Russ got down on his knees in front of her. He took her face in both hands and kissed her, and it was plainly not the first time.
+
+"Oh," Beth said. "That was Russ on Tess's phone, at the store."
+
+Twenty years Tess Marr had told this island she was single on purpose. Beth had a laugh ready for that, and it got as far as her throat.
+
+She watched them a long while. People who had sold her wouldn't sit in the sand like that. That cleared them both, and for about one breath she was so glad she could have lain down on the ice.
+
+Then she did the sum. Three people had known that house. Two of them were down there. That left one.
+
+She would not say his name, even in her own head.
+
+"Your boss knew which house we were in," she said.
+
+"She did. I'd give her to you if I could." He said it gently. "My boss is clear of it. Whoever sold you did it on Thursday, before she'd ever heard your name. Beth—"
+
+"Don't," she said.
+
+He didn't.
+
+"The wind's right," he said, after a while. "One shout and she'd hear you. I won't tell you which."
+
+Beth had both hands on the rail, and she had the breath in already. Tess had walked her home from every dance and every wake on this island. She wanted to shout with her whole body, and she held on to the iron and kept her teeth shut.
+
+"She'd be at his door with the good news inside the hour," she said. "And by dark that boy would know."
+
+She had said "his door." She heard it, and so did Dane, and he didn't ask her whose.
+
+"I could ring Russ," he said. "Just Russ."
+
+"Look at him. He couldn't keep it off his face, and she'd have it out of him before they got to the truck."
+
+She let the breath go. It made a little cloud, and the wind took it down toward the beach.
+
+"Put the glasses down, Beth."
+
+"No. If I'm doing this to her, I'll look at it."
+
+She watched Russ get Tess up, and Tess's knees not hold, and Russ get her up again. She watched them go up the sand with the pole left lying, and the red thumb going with them on Tess's hand. At the truck Tess stopped and turned round to the sea, and she stood there so long that Beth's eyes ran, and Beth didn't wipe them.
+
+If it had been Tess up here and Beth down there, Tess would have shouted.
+
+"I'll have to tell her I stood here," Beth said.
+
+Dane stayed beside her till the truck had gone.
+
+Above the beach, a spruce bough dropped its load, then the next, then the next, a line of falling snow moving east along the top of the sand. The kid was walking under it. He had stood in there and watched them look for her.
+
+"He's leaving," Dane said. "He thinks it's done."
+
+"His skiff's only a rowboat with an engine. There's one cove that way it could sit in."
+
+"Right now, if you die, the whole case dies with you," he said. "Put that boy in a cell and get him talking, and killing you won't shut it up."
+
+She badly wanted somebody to go after.
+
+"Nobody's looking for us," Dane said. "For once we get to go first."
 
 * * *
 
-"Beth, get down!"
+Beth lay flat on the iced rock above the east cove and watched a strange skiff grind in on the stones beside the kid's.
 
-She dropped to her chin in the water behind the swell, and the first shot from the trees went over her head.
+Dane had asked her which way along the shore was quietest, and he'd never once told her to stay behind. It had taken them until the light was going.
 
-It hit the officer leaning out for her hand. He sat down hard on the deck, holding his shoulder.
+They were pressed together from shoulder to boot, his chest across her back, so anybody looking up would see one shape. His breath was in her ear. She was cold, and she was frightened, and she wanted him.
 
-"Shit," Dane said.
+In the shelter of the point sat the big fishing boat the strange skiff had come from, showing one light. Nothing could cross from the mainland, and it hadn't tried. It was white with old ice, so it must have sat out the storm behind the next island and crept round in the lull. One man stayed at the skiff's engine with a rifle across his knees. The other came ashore and stood over the kid. He was big and slow, in his sixties, with a gray beard and no hat, in a stiff new orange coat.
 
-The flash had come from the trees at this end, right above the rocks, where the line of falling snow had stopped. The shooter had watched which end the boat swung to and come along the tree line above it. Dane came back out of the swell onto the end of the rocks, got his chest down on the iced granite and his elbows set, and held the gun on that place.
+"That coat's never been wet," Beth said, very low.
 
-He waited.
+Dane's breath of a laugh went down her neck.
 
-The second flash came from the same spot, and the shot went through the side of the boat, low down near the water. Dane fired once, at the flash.
+The cove was out of the wind, and the voices came up clear.
 
-Up in the trees something lurched. A branch shook. Then the snow up there stopped moving.
+"It's done," the kid said. "I want the rest of my money, and I want off."
 
-The officer at the wheel shouted, "He's put one through the side! We're taking water!"
+The big man smiled around a gold tooth. "That's fine work. Where's the body?"
 
-Another shot came, wild, and smacked into the sea beside Ned.
+"The sea's got it, Mr. Mercer."
 
-Ned was in the sea. He had come off the sand past Dane with nothing in his hands, and waded out until the swell came up to his chest, and now he stood at Beth's shoulder, between her and the trees.
+"The lawyer pays when he's seen her face," Mercer said.
 
-Dane had put him on his left so he could watch his hands. Now Ned had walked into water too deep for a man who couldn't swim, to stand in front of her.
+"Cole's only got one lawyer," Dane said in her ear. "Martin Sloan."
 
-The hurt man was bleeding onto the deck, the boat had a hole in it, and the swell was too high to get Beth up that side with a man shooting. The officer at the wheel looked at Dane.
+So the man in the good coat had a name. Cole Varney's lawyer was paying to have her killed, and he wanted to look at her afterward.
 
-Dane waved them off with his free arm. "Take him in. Go."
+"Take me on the boat," the kid said. Mercer didn't answer. "I don't eat much. Take me on the boat." His voice cracked in the middle.
 
-He went back into the swell, got Beth by the arm and Ned by the back of the jacket and dragged them both toward the rocks, and he talked the whole way, his eyes on the trees.
+Mercer patted his cheek.
 
-"He was right above the rocks, where the snow quit coming down. I think I hit him. Nothing's moved up there since, which means he's down or he's crawling off. Keep low. Rock's in front of you."
+"You're half frozen," he said. "That's a shame. Find her, or stay here with her."
 
-"Ned can't swim," Beth said.
+She wanted Dane to go down there and take him right now.
 
-"I've got his jacket," Dane said. "Up you go."
+"He's got a boat full of men a shout away, and I've got one gun and you," Dane said, before she could ask. "I want the boy. The boy talks."
 
-He shoved Beth up onto the iced granite and in behind the biggest rock, and hauled Ned up after her. Then he went down over her, his body on hers on the ice, and laid his gun across the rock over her shoulder.
+They lay still until Mercer's engine was gone, and then longer.
 
-He watched a long time. The snow stayed on the boughs.
+The kid sat down on the edge of his own skiff with the rifle on his back and held up his phone, hunting for a signal. In its light he looked about twelve, and nobody was coming for him.
 
-Then he got his arms around her. She was shaking so hard he could hear her teeth. He held her and kept his chin over her shoulder.
-
-He shut his eyes against her hair for one breath. Then he opened them.
-
-Ned sat against the rock with the sea running out of his jacket, his empty hands on his knees.
-
-Out on the water the boat backed off and swung away into the swell, with the hurt officer on the deck and the sea getting in at the side. Tess's voice was still coming out of its speaker.
-
-"Beth? Beth."
-
-Then: "Calloway."
-
-The voice got thinner as the boat went, and then there was only the swell, sucking in under the rocks and going quiet.
+Dane's weight came off her back, and the cold came in where he'd been.
 
 * * *
 
-"Go home along the shore, Ned, and get dry," Dane said. "I won't leave her to walk you in, and the only man on this island I could hand you to is on my list."
+Beth got up on one knee at the edge of the rock and lost Dane in the trees.
 
-"Get her in before dark," Ned said.
+Then he was behind the kid, shin deep in the sea, where no stones could give him away. He didn't say a word. He got the rifle by its strap and hauled the boy over backward into the water.
 
-He picked up his lantern, which had blown out on the rocks, and went.
+The phone went skittering up the stones. The kid was all bones, and he fought with his elbows and his heels and his teeth. Dane wrenched the rifle off him and flung it up the beach. A wave broke over the pair of them, and they came up out of it with Dane's arm locked round the boy's chest.
 
-Beth got up without a word and went the other way, up the rocks and into the edge of the trees, away from the beach road. It was her shore, and she knew every rock of it. Dane kept his gun out and stayed between her and the woods. Her wet clothes were freezing stiff, and they crackled when she climbed.
+The boy's right hand was inside his hoodie, and Dane couldn't see it.
 
-Just inside the tree line, right above the rocks' end, the snow was red.
+She hadn't shouted for Tess. She shouted now.
 
-Blood lay in it the size of a hand, then drops, then a long scraped line where one foot had dragged, going off into the woods toward the east side.
+"Pistol!"
 
-"I hit him," Dane said.
+She was already going down the rocks.
 
-He didn't follow it. Following it meant leaving her.
+Dane fired once. He put it through the boy's left arm, because he needed the rest of him alive. The wind took the sound inland.
 
-At a big split rock farther along the shore, where the land turned and the beach was out of sight, he got her down out of the wind and took out his phone. No signal. His boss would hear about the beach from the Marine Patrol before she heard it from him.
+Her boot slid. She came down hard on the stones at the water's edge, and her knee hit a rock and opened. She didn't feel it yet. She got her head up, and the kid was two feet in front of her on his knees, with Dane's arm still round him and the pistol in his good hand.
 
-"Anybody could guess the north beach, Dane Reyes," Beth said. "It's the only sand on this end of the island."
+He went white.
 
-"He knew three o'clock. The wind was down by one, which means a boat could have come at one, and he sat in those trees and waited for three."
+"You're dead," he said. "I said you were dead."
 
-She didn't answer.
+"Said to who?"
 
-"My side goes on the list too," Dane said. "The Marine Patrol had three o'clock, and my boss had it from me, and she gave it to them."
+"I don't know! It's just a number!" The pistol was shaking. "They told me you'd be in your kitchen. The first night!"
 
-"So it's one of your three, or it's one of mine."
+For a second Beth forgot there was a pistol.
 
-"Tess sent that boat to the north rocks before I ever lifted my arm."
+He couldn't shoot her. She could see that. But his hand was blue and jumping, and his finger was on the trigger.
 
-"Tess has known where I'd go since we were six."
+Dane had him, and all he had to do was hold on. He let go, threw himself in front of her, and knocked the pistol up at the sky.
 
-"So has everybody listening to that radio."
+The kid swung it back across Dane's head. "Fuck," Dane said, and went down on one knee in the water, and the kid was off up the beach and into the spruce, dragging his foot, his left arm hanging and the pistol still in his other hand.
 
-Beth turned her head back the way they had come, toward the south end of the beach and the red truck she couldn't see from here. Dane saw her look and said nothing.
+Dane got up. The boy was lame and bleeding, and he hadn't gone thirty yards. Beth tried to stand, and her leg folded.
 
-There would be no boat now until the storm blew through, and Monday was six days off.
+Dane looked at the trees once. She watched him decide, and he came back to her.
 
-"Which one?" Beth said.
+Blood was coming through the torn knee of her jeans, and out of his hair into one eyebrow.
 
-# Chapter Ten: The Blood Trail
+"You could have caught him," she said.
 
-"Not Ned," Beth said, and heard how it sounded out loud.
+"You were down here."
 
-Dane crouched in front of her behind the split rock. To the south the storm stood like a black wall, and the first hard snow hissed on the granite by her face.
+"He knows we're alive," she said.
 
-"He knew the hour," Dane said. "So did two other people you love."
+"He does, and I've got his phone." He picked it up off the stones, and the rifle after it. "So to tell anybody, he's got to walk there, on that foot, bleeding."
 
-"He stood in the sea for me."
+Beth looked at the kid's skiff.
 
-"I know. Every night so far the kid's picked the place. Tonight he's bleeding, and the snow holds his trail for under an hour."
+"There's an hour till the storm. That thing wouldn't get us halfway."
 
-She put her cold hand inside his coat, flat on his wet shirt, for the warmth.
+Dane lifted a rock off the beach and put it through the bottom of the skiff, twice. It settled in the shallows.
 
-He didn't stop arguing, and he didn't move her hand.
-
-"And that hand's my next point. You're wet to the neck. Sit behind this rock and you freeze."
-
-"It's nearly dark," she said. "There's a storm coming. He's got a gun, and you'll be in front of it."
-
-"I go first, which you'll hate. If it turns toward houses, we come back. I don't follow it anywhere I can't see."
-
-"Where it runs near the shore, I lead," she said. "I know where a man can go on it and where he can't."
-
-"So you get the shore, I get the trail, and he gets to shoot whichever of us he likes better. Is that the deal?"
-
-"That's the deal."
-
-She stood up first, went down off the rock onto the shore stones and headed east, and she heard him come down after her.
-
-* * *
-
-They cut up to the tree line and found the trail going east.
-
-Dane went first and said nothing at all.
-
-He stopped at a spruce and pointed. Blood was black on the bark at shoulder height, where the kid had leaned his hurt left arm.
-
-Farther on, a hollow in the snow the shape of a man, and a handprint where he had pushed himself up.
-
-Then the groove the bad foot had plowed at every step, a line the snow hadn't filled yet.
-
-Beth watched his hands. She watched everybody's hands, to see whether they knew what they were doing. His did.
-
-At a big rock the groove turned downhill, away from the houses.
-
-"He's going to his boat," Beth said. "Between here and the village there's one cove a skiff can sit in."
-
-So she led them down onto the shore rocks under the bank. The woods and the road above were his. The shore was hers.
-
-She heard the cove before she saw it: a flat bottom grinding over stones in short drags.
-
-From the north lip of the cove she looked down. The kid had got his skiff to the water one-handed and stopped there, his rifle slung on his back. His phone was lit at his ear, and from the way he waited, nobody answered.
-
-In its light she saw his face. Young, scared, and gray.
-
-Dane's hand pressed once on her shoulder. Stay. He went down the rocks fast and quiet, gun out.
-
-"Put it down."
-
-The kid dropped the phone and swung the rifle on its strap, but Dane was on him first. Dane tore the strap off his shoulder, the rifle hit the stones, and he kicked it away and took the kid by the collar. His cuffs were at the bottom of the bay, gone off his belt with the wave.
-
-The kid tore loose with a high sound, his hurt arm wrenched, and came up the rocks at Beth, dragging a pistol out of his hoodie pocket.
-
-She was the case, and he had no other move.
-
-She was just above him, in the line. If Dane fired, he fired at her too. She saw Dane see it.
-
-She threw herself sideways off the rock and came down hard on the stones. Her knee hit a rock edge and opened. She didn't feel it yet.
-
-"Fuck," Dane said, going up the rocks after him.
-
-The kid was a step from her with the pistol coming up. Dane caught him by the hood and hauled him backward off the rock. The kid swung the pistol back across Dane's head, Dane went to one knee, and the kid was off into the spruce, uphill and inland, gone.
-
-Dane came to her. His hand was on her before she sat up.
-
-Blood was coming through the torn knee of her jeans, and out of his hair into one eyebrow. They looked at each other's blood and said nothing.
-
-He got up, took the kid's phone off the stones while it was still lit, and kept his thumb moving on it so the screen wouldn't lock. He checked the rifle and slung it.
-
-Beth looked south at the sky, then at the skiff.
-
-"He'd have been swamped at the ledges, the rocks just under the water at the harbor mouth. The ferry takes an hour to cross. A skiff in that sea would take three, and the storm's here inside the hour."
-
-"He was going to try."
-
-"He's got nothing to lose."
-
-Dane lifted a rock off the beach and put it through the bottom of the skiff, twice.
-
-"Now there's one way off this island."
+"Now there's one way off this island," he said.
 
 "And it's my ferry, once I fix the steering."
 
-The skiff settled on the stones with the sea coming in through the hole. Then the snow came, all at once, sideways out of the south.
-
 * * *
 
-The storm hit as they climbed the path from the cove.
+Beth sat on the stones in the last of the light with Dane kneeling in front of her, packing her knee with snow. The snow turned red, and he packed on more.
 
-"The road's his tonight," Dane said against her ear.
+"It's a clean cut, which is good," he said, low. "I'll want to tape it shut, and I'll want a lamp for that, and you're going to tell me I'm doing it wrong."
 
-"The shore's two hours back in the dark," Beth said, "under rocks he could shoot down from."
+"Go home, lock your door, and do what's right from your own kitchen," she said. "That's what he told me, Thursday, on the boat. So that's where I sat."
 
-"So we stay up here. He went inland bleeding. He won't come back to a sunk boat and a man carrying his rifle."
+Dane's hands stopped.
 
-"The Pruett dentist's house," she said. "I closed it up in October. The key's on the ring in my pocket. It went in the sea with me. Saturday I'd have had to walk you out the east road in daylight, past every window in the village, to get here."
+On Friday the same man had pulled her out from under the ferry by her collar, and she'd said thank you.
 
-It stood at the top of the path, every window shuttered.
+"You don't have to say it tonight," he said.
 
-She opened the back door by feel, and it swung in on the black kitchen. She turned in the doorway and kissed him, hard and cold-faced, with the rifle strap between them and his blood on her cheek. He kissed her back the same way.
+"I said I would."
 
-Then, against her mouth: "Door first."
+Her throat had shut. It hurt to open it.
 
-She let him go.
+"Ned," she said.
 
-He cleared the house fast by phone light: the kitchen, the front room, the back bedroom. He checked the front door's bolt, the one she had set in October, and the shutters. He wedged a kitchen chair under the back door's knob, stood the rifle at the end of the daybed by the stove, and laid his gun on the other chair.
 
-Their breath showed white in the light. The shut house was colder than outdoors and smelled of somebody else's soap.
+# Chapter Eight: Somebody's Boy
 
-"I'm lighting the stove," he said. "Before you say smoke: he already knows where we are, the storm will hide it, and you're soaked, which is the bigger risk tonight."
+**Dane**
 
-"Pull the left damper," Beth said. "All the way out."
+The kid wrote the way kids wrote, all small letters, and by midnight Dane could write it too. No names. The phone was a cheap one with no lock, and Beth was reading it aloud by its own light, her breath showing.
 
-He lit it, pulled the left one, and set the stove door open a crack. Orange light came across the floor.
+She sat on the daybed in the kitchen of an island summer house, up the path from the cove. It belonged to a dentist from Pruett, and she shut it up for him every October. Dane knelt on the floor with gauze and tape from the man's bathroom cabinet, closing her knee.
 
-In that light the blood showed through her torn knee, and he looked at it. He sat her on the daybed, and that was when the knee started to hurt. He cut her jeans open above it and cleaned the cut. He closed it with thin strips from the trauma kit that pulled the edges together, then a pad and tape, quick and sure.
+"This is Friday," she said. "The number with no name wrote to the boy."
 
+*constable's house. i'll get him off the porch.*
 
-"You're good at this," she said.
+"Saturday," she said. "The same number."
 
-"I've been good at this the whole time. You've only seen the bad days."
+*north side house. lamp in the front room.*
 
-She laughed and reached for the blood in his hair. He moved her hand away, gently.
+She stopped. "Ned lit that lamp," she said. "He lit it so I'd have a light." She went on. "Then the number again."
 
-"After."
+*check this phone on the hour. keep it off in between.*
 
-He finished, put the kit away and got up. He fed the stove, tried the chair once more, and stood at the shuttered window, listening.
+"This is the boy answering, on Sunday."
 
-"You said door first," Beth said from the daybed. "Both doors are done."
+*it's done. both in the water.*
 
-He turned from the window.
+An hour after that, the number with no name had written back.
 
-He came across the room and lay down beside her, minding the knee.
+*was it quick.*
 
-This time it was slow, and the orange from the stove was on his face, and she could see him.
+The kid had never answered. Whoever typed that believed she was dead, and had sold her, and loved her, and the one man Dane could fit all three inside had a white beard.
 
-The wet things came off in the cold room, quick and plain: her salt-stiff jeans, his sea-heavy clothes. The dentist's big quilt came up over them both.
+"Tell me I'm wrong," Beth said.
 
-He lay on his side facing her, his back to the room. Then he stopped, lifted his head, and looked over his shoulder at the back door.
+"I'd give a month's pay to." He pressed the tape down. "It's a phone in nobody's name. If I knock, it's in the stove before he's got his boots on."
 
-She didn't argue, and she didn't make a joke of it.
+"And that boy's out there bleeding, and he knows we're alive. He could knock on any door on this island."
 
-"Then look at it."
+He hadn't tried this one. The snow at both doors had been unbroken when they came, and Dane had strung the dentist's saucepans across the cove path.
 
-She went over him on her good knee and lay on her good side at the outside edge, facing the room. She pulled his arm over her, and he came in behind her with his back to the wall. Her bad leg lay straight on top, and his hand settled over the dressing. The rifle stood within reach.
+So it was tonight.
 
-"Can you see it?"
+"What gets Ned out in this?" he said.
 
-"Yes."
+"A hurt boy." She didn't have to think. "Nobody on this island lets a boy bleed to death in the snow."
 
-His hand came off the dressing and up the inside of her thigh, slow, and stopped an inch short of where she wanted it. His mouth was on the back of her neck, under her wet braid.
+Dane reached for the quilt, to roll it up long.
 
-"Beth?" he said.
+"A quilt doesn't breathe," she said. "He'll look at that bed from the doorway before he sets foot in here. If he doesn't see a hurt boy he's gone, and the phone with him."
 
-"That's a yes. I turned us round for it."
+"So I'll lie on it."
 
-His fingers found her wet, and behind her she heard him swallow.
+"Then who's holding the gun? It's my face he finds."
 
-The door was across the room with the chair under its knob, and the stove light ran along the floor to it, and his fingers were slow on her, and on the cove rocks a pistol had come up at her, and his hand had closed on a hood, and the quilt smelled of the dentist's soap and his wet hair of the sea, and she had stopped putting any of it in order, and the shutters shook on their hooks.
+"I hate that. You're right, which I'm going to hold against you."
 
-She turned her head and found his mouth over her shoulder. He tasted of cold air and woodsmoke.
+"Hold it against me later," Beth said.
 
-"I want you inside me," she said.
+"If the kid walks in, you stay flat, and I shoot. And if it's Tess?"
 
-"There's foil in my coat pocket, on the chair."
+"Then I'm going out the back. I've been dead since yesterday. She'll kill me."
 
-He reached up past their heads to the chair without a word. She heard the wrapper tear.
+The tape was done. He put his mouth on her knee above it, once. Her hand came down on the back of his neck and stayed there until he stood up. He wanted her, and he was about to help her catch the man who had raised her on that boat.
 
-Then he was inside her by inches, careful of the leg, and she let out a long breath, and for the first time that night it didn't show. He was hard and slow and she felt all of him. She pushed back until he was in to the hilt, and they both stopped there, breathing.
+At the kitchen window, where there was one bar, he texted his boss with the screen turned so Beth could read it.
 
-She had meant to tell him where she wanted his hand. It was there before she found the words, his fingers back on her clit, slow, the way she would have asked.
+*The lawyer is Martin Sloan. I think Ned Haskell is the leak. I want to bring him here with a text from the kid's phone. Beth plays the boy. I take the door.*
 
-Then he began to move. The stove's iron creaked as it took the heat.
+His boss took four minutes to answer.
 
-He was as careful with her as he had been with the strips on her knee, and she could feel what it cost him to be.
+*I've got the prosecutor on the other line. We both hate it. I can't get anybody to you before that boy finds a door. Go.*
 
-She reached back and found the lump in his hair where the pistol had hit him, the blood gone stiff around it.
+As far as Ned knew, the marshal had drowned, so the boy would have to have shot himself. At ten to one Dane typed it the kid's way, reading it to her under his breath, and sent it from the kid's phone.
 
-"Does that hurt?"
+*gun went off. my arm. bleeding bad. can't walk. east cove, the house up the hill. back door open. come alone.*
 
-"It will tomorrow."
+At one exactly the phone rang in his hand. Beth looked at it. One touch and she'd hear the voice. He shook his head, let it ring out, and typed as the kid.
 
-She kept her fingers in his hair, clear of it, and he moved in her slow and steady, and the room went on warming around them. The daybed springs answered every move he made.
+*can't talk. somebody on the road.*
 
-"That's the dentist's good quilt," she said, when she could. "I'll be the one washing it before the summer people come back."
-
-He laughed into her shoulder and didn't stop moving.
-
-"I'll dry," he said.
-
-She pushed back to meet him, and he let her set the pace, and his fingers never left her, and the quilt slid off her shoulder to the floor and neither of them went after it. She reached back for his hip and pulled him in deep again, with the wind in the chimney and his blood under her nails.
-
-"I've watched your hands all day," she said.
-
-Then his other arm, the one under her, came up across her breasts and held her hard against him, and his mouth was at her ear.
-
-"Beth. I—"
-
-She put her hand over his, flat on her breastbone.
-
-"Don't say it again. Not till I can answer you."
-
-He didn't. He only gave her more of what he was already doing.
-
-His breath was going short against her ear, and hers was worse.
-
-It came up in her from a long way off. The door was right there in front of her, and then she couldn't watch anything. It went through her in long rolls, like a swell under the ferry, and she didn't try to keep quiet, because the wind was louder than anything she could do.
-
-He came a moment later with one hard breath against her neck and nothing said, and his hand pressed flat on her stomach.
-
-The stove let a log go with a crack.
-
-Her knee throbbed under the dressing. Behind her he lay awake. She could feel it.
-
-"I'll take the first watch," she said.
-
-He didn't answer. His hand stayed flat on her stomach, and over her shoulder his eyes were on the door.
-
-* * *
-
-Hours later the stove was a red bed behind its door. Dane sat on the floor against the daybed with the kid's phone open. Beth, on the daybed behind him, cleaned the cut in his scalp with the kit's last gauze and read over his shoulder.
-
-One number, no names:
-
-*constable's. ill get him off the porch.*
-
-*north side house. russ has the key.*
-
-*north beach 3.*
-
-Under the last one the kid had written back: *ok*
-
-"My boss was the only one who knew we were at the lighthouse," Dane said. "This number never sent it. So it isn't my boss."
-
-"And your Marine Patrol never had the north-side house," Beth said.
-
-She knew all three of their numbers by heart, and this was none of them. She put her thumb over the number, as if that would keep it from being anybody.
-
-"Another number's called him four times since the beach," Dane said. "Never once texted."
-
-He took his own phone to the kitchen window, found one bar, and texted his boss with the screen turned so she could read it.
-
-*I have the kid's phone. One number sent him our beds and the beach hour. Please run it against her three.*
-
-Her answer came back inside a minute.
-
-*Records on her three came back clean. Keep it on. Don't answer it without me.*
-
-Clean records meant nothing. Whoever it was had a second phone, one nobody knew about.
-
-At two the kid's phone lit up on the chair.
-
-*where r u. answer me.*
-
-Somebody she had loved all her life was awake in a dark house on this island, waiting for a boy to write back.
-
-"Answer him," she said.
-
-She held the kid's phone out to him across the quilt, lit. He didn't take it yet. He was already reaching for his own.
-
-# Chapter Eleven: Somebody's Boy
-
-The kid wrote the way kids wrote, all small letters, no names, a period after most of it, and by half past two in the morning Dane Reyes could write it too.
-
-The kid's phone held a few other short texts, to numbers with no names: *cant*, *ill*. Nothing about Cole or the ferry or Beth.
-
-At a quarter past two Dane had rung the leak's number from his own phone. It was off. The leak kept that phone switched off and turned it on only to send a text or to wait for one. So the one way to get it switched on, in somebody's pocket and in a room with them, was to send it a text it had to answer.
-
-He set the kid's phone to silent, so the number that kept calling couldn't ring in the dark. The leak's texts would still light it.
-
-Beth sat on the daybed with her bad leg straight.
-
-"What gets somebody out the door in this?" he asked.
-
-"Nobody on this island lets a boy bleed to death in the snow," she said. "Say he's shot. Say he can't walk."
-
-Dane wrote it the boy's way and held the screen out to her.
-
-"That's him," she said.
-
-He fetched the second quilt and rolled it long. "Right. This goes on the daybed, and you go in the back bedroom."
-
-"No." She didn't move. "Whoever comes will kneel and put a hand on him. A quilt doesn't breathe. I want to be the one they find."
-
-He held the quilt and looked at her. "If the kid comes instead, you're lying in the dark with your back to the door."
-
-"With you at the door."
-
-He looked at her a while longer. Then he threw the quilt back through the bedroom door. "You're right, which I'm going to hold against you. The first hand on it would know, and they'd be gone before I could stop them."
-
-He stood a moment with his hands empty.
-
-"Whoever walks in here is one of yours," he said, "and they'll come because they're kind."
-
-"I know. So it's my face they find."
-
-He unlocked the front door so it would open fast, and left it shut. "This is the kid's cove, and the road's his too. He's got a pistol and no boat. If that door opens on him, you go out the front when I say go."
-
-"Fine. If it's the kid, I go. Anyone else, I stay till I've seen the face."
-
-"If it's the kid, the plan is I shoot him. If it's Tess, you explain to her why I've got a gun on her."
-
-"If it's Tess, I'm going out the back. She'll skin us both."
-
-"You'd leave me here with her."
-
-"I'd leave you with anybody. You'd have them sitting down by the stove in a minute."
-
-Beth leaned over and shut the stove's damper, and the red behind its door began to go dull.
-
-Dane stood the kid's rifle in his own corner behind the back door, out of reach of anybody kneeling at the bed.
-
-Then he crouched with the phone's light on her knee.
-
-"You did that once already," she said.
-
-"By stove light, with you arguing, which isn't how they teach it."
-
-"I wasn't arguing."
-
-"You argued with the tape."
-
-The tape had held. He put his mouth on her knee above it, once. Her hand came down on the back of his neck and stayed there until he stood up.
-
-At the kitchen window, where the one bar was, he texted his boss with the screen turned so Beth could read it.
-
-*I want to bring the leak here with a text from the kid's phone. Beth plays the boy on the daybed. I take the door. I need your go.*
-
-He waited eleven minutes, with the cold coming up through the floor.
-
-*Go. Your call, your badge.*
-
-He sent the bait.
-
-*marshal shot me. bleeding bad. cant walk. east cove the house up the hill. back door open. come alone. bring something for blood.*
-
-Four minutes later the kid's phone lit in his hand.
+A minute went by, and the number with no name answered.
 
 *coming.*
 
-At a quarter past it had been off. Now somebody was awake with it, waiting.
-
-Dane pulled the chair out from under the back door's knob. The storm leaned on the door, and cold came in around its edge. He stood the chair in his corner and set the kid's phone face down on its seat. Its light showed only at the edges.
-
 * * *
 
-By three the stove had gone black and cold to look at, and their breath showed in the kitchen. Dane laid a hand on the iron once. It was still warm.
+Dane stood behind the back door, on the hinge side, so it would swing in and hide him. One step out gave him the whole kitchen, and a shot that missed the bed. Beth lay on the daybed with her back to the room, in the dentist's black sweatshirt with the hood up, one arm outside the quilt the way a hurt boy would leave it, and the front door unbolted in case she had to run.
 
-Beth lay on the daybed under the dentist's quilt the way a hurt boy would lie. Dane stood in the corner behind the back door, on the hinge side, so the door would swing in and hide him. The whole black kitchen lay between them. The only light was a thin line around the edge of the phone on the chair.
+No truck could get down that lane in the drifts. It was a long road for a man with a bad hip, and two hours went by with nothing in them but the cold coming up through his boots.
 
-The cold came up through his boots, and the cut in his scalp ached with it. Wind moaned on the shutters, and below the house the sea went in and out of the cove.
-
-He held his gun at his side and listened for the road.
-
-Something knocked on the stones below the house. Then a long scrape, wood over rock.
-
-He was at the cove-side shutter with his gun up before the scrape stopped. Across the kitchen Beth had quit breathing. He could hear that she had.
-
-It came again.
+Something knocked on the stones below the house, and Dane was at the cove-side shutter with his gun up before it knocked again.
 
 "The skiff," Beth said from the dark.
 
-It came again, and again, in time with the sea: the kid's skiff, half full of water, lifting on the tide and dropping back onto the stones.
+He had put a rock through it himself that afternoon. Now the tide was lifting it and dropping it, and he was holding a gun on it. He went back to his corner.
 
-Dane listened until he was sure it kept time with the sea and nothing else. Then he went back to his corner.
+"Talk to me," Beth said.
 
-"Talk to me," Beth said into the dark.
-
-He started talking.
-
-"There's a boat I want to buy," he whispered across the kitchen. "An old wooden lobster boat, about the size of the one I worked on at sixteen. They always want thirty-some thousand dollars for one, and they always tell you it only needs a little work."
+"There's a boat I want to buy," he whispered. "An old wooden lobster boat, like the one I worked on at sixteen. They want thirty-some thousand dollars, and they swear it only needs a little work."
 
 "Does it?"
 
-"It needs everything. First I'd fix the floor at the back, where you stand to haul. On an old boat it's always soft. You put your boot down, and it gives."
+"It needs everything. I had an appointment to see one Saturday, and somebody swung an oar at me."
 
-"It'll leak," Beth said.
+"It'll leak."
 
 "They all leak. That's the little work."
 
-He kept on in a whisper about the soft boards, and under every word was how much he loved her, and that whoever walked down that road tonight would be somebody she loved too, and that nothing he knew how to do would make it anybody else.
+"It'll creak." There was almost a smile in her whisper.
 
-Through the gap at the road-side shutter, where one hook didn't seat, a light showed.
+"So I've been told."
 
-Far off on the east road, it came slowly along and turned down the dentist's lane.
+"Who's going to show you how to fix it?"
 
-Dane stopped talking.
+"I was hoping somebody would come down to the dock and tell me what I was doing wrong."
 
-Beth came off the daybed on her good leg to the gap, and her shoulder came against his.
+He heard her take a breath.
 
-The light dipped and rose and dipped again, on every other step. A big man, favoring one hip.
+"I'd do that," Beth said.
 
-A lit lantern on that road was a light anybody in those woods could see.
+She had told him to wait five days, and she had just given him a piece of next summer. He loved her so much he could hardly stand in his corner. He kept on about the soft boards, and under every word he knew that whoever walked down that road tonight would be somebody she loved too.
+
+Through a gap in the road-side shutter, a light showed.
+
+Dane stopped talking and crossed to the gap.
+
+Beth came off the daybed on her good leg, and her shoulder came against his. The light dipped and rose and dipped again, on every other step. A big man, favoring one hip.
 
 "I know whose it is," Beth said.
 
-She went back to the daybed, lay down again, knees drawn up, and pulled the quilt over her head. Dane stepped into his corner behind the door with his gun down along his leg.
-
-Outside, a boot came down on the back step.
-
 * * *
+
+Dane was back in his corner, and Beth was down again with her face to the wall, when a boot came down on the back step.
 
 The door swung in and stopped a hand's width from his face.
 
@@ -2318,43 +1832,47 @@ Snow blew in across the floor. Then light, low and orange, from a lantern. Then 
 
 "Son? It's all right, son."
 
-Through the crack at the hinges Dane saw a green wool jacket white with snow, the lantern, the ferry's first-aid box, and a blanket. Ned was breathing hard from an hour of road. He went straight to the daybed.
+Through the crack at the hinges Dane saw a green wool jacket white with snow, the lantern, the ferry's first-aid box, and a blanket. Ned set the lantern on the floor, and every shadow went up the walls. He knelt by the daybed slowly, minding the bad hip, and talked the whole way down.
 
-He set the lantern on the floor, and every shadow went up the walls. He knelt by the daybed slowly, minding the bad hip, and talked the whole way down.
+"Dirty night to be out in, son. I've got the box off the boat. You're cold, that's all, so I brought my good blanket."
 
-"I've got the box off the boat, son. Gauze and tape. It's all right now. You're cold, that's all, so I brought my good blanket." He shook it out over the shape and smoothed it down. "There. Let's have a look at you."
+He took a pair of dry socks from inside his jacket and set them on the bed. He shook the blanket out over the shape and smoothed it down. "There. Let's have a look at you."
 
-Snow melted off his jacket onto the dentist's floor. The kitchen smelled of kerosene.
+The kitchen smelled of kerosene and wet wool. The box sat on the floor by his knee with its lid still shut. He took hold of her sleeve, and his other hand went to his belt, to the rope knife every man on the ferry wore.
 
-His hand went to his belt, to the rope knife every man on the ferry wore for cutting a rope in a hurry. The blade came out over Beth.
+The blade came out over Beth.
 
-Dane's gun came up.
+Dane's gun came up. He had taken his one step, and he had a clean shot over the bed. He couldn't shout, with the steel that close to her arm, and she couldn't see it, and he had never been so frightened in his life.
 
-Beth sat up out from under both blankets.
+Beth turned over and sat up, and the hood fell back.
 
 "Hello, Ned."
 
-Ned's hand stopped on the knife.
+The knife dropped on the boards.
 
-Dane shut the door behind him.
+Dane raked it back across the floor with his boot, shut the door and put his gun away, and Ned never turned his head from Beth. He lifted one big hand, with snow water running off the cuff, and put it out slowly, as if she might go if he hurried, and laid it against her face.
 
-Ned turned his head. He saw the marshal and the gun, and his eyes went to Beth and stayed there.
+"You're warm," he said.
 
-From then on Ned looked at Beth before every answer, and only at Beth.
+His thumb moved on her cheekbone. "You're warm," he said again, lower. He was crying. It ran down into his beard. "You're warm," he said, and that time his voice went.
 
-Dane picked the kid's phone off the chair and rang the leak's number. A man walking an hour to a hurt boy kept his phone on, in case the boy wrote again.
+Beth let the hand stay. Her own came up off the blanket, halfway to it, and stopped there in the air.
 
-Ned's coat buzzed.
+There was still one way this could be all right. The whole island thought she had drowned, and anybody who loved her would have cried. The boy might have got to somebody's door, and an old man might have heard he was hurt, and come. Dane watched her hold on to that for as long as she could.
 
-"Take it out," Dane said.
+"Ring it," she said to Dane, looking at Ned.
 
-Ned took out a cheap phone. It was lit and shaking in his big hand, with the kid's number calling.
+Dane took out the kid's phone and rang the number.
 
-Dane ended the call and put the kid's phone in his shirt pocket. He took the knife off Ned's belt and put it in his right coat pocket, then held out his free hand. Ned gave him the phone, and it went in the left coat pocket. The knife on the right, Ned's phone on the left, the kid's phone over his heart, the gun in his hand.
+For a second there was only the wind. Then Ned's coat buzzed. It buzzed again, loud, and all three of them listened to it.
 
-Dane, who talked through everything, stood by the door of a stranger's kitchen with his mouth shut. This was hers. He hated watching her do it, and he would not take one word of it from her, and at the back of his head Cole's lawyer was already asking twelve people from Maine to picture an old man on his knees with a blanket.
+Ned took his hand away from her face.
 
-Beth sat with one hand flat on the daybed beside her.
+"He told me you were both in the water," he said, when he could.
+
+For two nights and a day Ned had believed that she was dead, and that he had done it. Now she was alive in front of him, and he was caught, and he was so glad that his shoulders shook. Dane had never seen anything worse.
+
+Dane, who talked through everything, stood by the door of a stranger's kitchen with his mouth shut. This was hers. He wanted to take every word of it off her.
 
 "Russ's porch," she said.
 
@@ -2364,889 +1882,1487 @@ She waited.
 
 "That was me."
 
-"The north-side house."
+Dane came and put out his hand. Ned dug the phone from his coat and gave it up, still lit. Dane ended the call and put it in his left coat pocket. He picked up the knife on his way back. Ned had carried a first-aid box all that way and gone for this, with the box still shut. Dane put it in his right pocket and meant to ask him why.
+
+"The north-side house," Beth said.
 
 "Me."
 
-"The beach at three."
+The lantern had begun to smoke, and Ned reached over out of habit and turned the wick.
 
-"Me."
+"You lit the lamp," she said.
 
-Her hand stayed flat on the daybed, pressed until the fingertips went white.
+His hand stopped where it was. He nodded.
 
-"The Dyer phone," she said.
+"You asked him was it quick."
 
-"I could see his light from there. I told Tess so. I wanted Russ off that porch, and I didn't want him hurt."
+Ned opened his mouth, and nothing came. She gave him time, and what he gave her in the end was something smaller.
 
-Tess had said those words across her counter on Saturday. Now they had Ned's voice.
+"The Dyers' phone, that was me as well," he said. "I drove out before dark and put my truck in their barn. Russ went right past me." He shut his eyes. "I wanted Russ off that porch, and I didn't want him hurt."
 
-"You stood in the water," Beth said.
+"You looked out for Russ," Beth said.
 
-"I did that too."
+She picked up the socks he'd brought, still warm from his coat.
 
-"And tonight you walked an hour in this. What for?"
+"You thought he'd drowned me," she said. "And you walked out in this with dry socks for him. What for?"
 
 "He's somebody's boy, Bethie."
 
-Beth pulled his blanket off her legs and folded it square.
-
-"You keep that," Ned said. "You're shaking."
-
-"I'm fine."
-
-She put it in his arms. He set it on the chair by the daybed.
-
-"Ned," Dane said, "you're under arrest." It came out rough.
+"Ned," Dane said, "you're under arrest." It came out rough. His handcuffs were at the bottom of the sea.
 
 Ned held his wrists out together. He held them out to Beth.
 
-Dane had no cuffs.
+She put the socks down. She got up, and limped to the woodbox, and took the rope from around the kindling. When she came back Ned turned his wrists over so she could reach, and he held still for her, as patient as if they had all night and she was only learning.
 
-Beth got up off the daybed, took the length of rope from around the kindling in the woodbox and came back. She knelt on her good knee in front of him and tied his wrists with the knot he had taught her on the car deck when she was nine, the one that only pulls tighter.
+"Mind your slack," he said.
 
-Ned looked at the cold stove.
+"I know how it goes," Beth said.
 
-Beth held the end of the rope she had tied him with, and she asked him, "Why?"
-
-# Chapter Twelve: The Hold
-
-At first light on the east road a crack came off the stone wall across the field, and Beth Calloway hit the ditch with Dane's fist in her coat.
-
-Ned came down on top of her, roped wrists first, landed on the bad hip and rolled until his back lay between her and the field.
-
-She looked for Dane before she looked for the wall. He was up on one knee at the lip of the ditch with the kid's rifle.
-
-She shoved Ned with both hands. "Get off me."
-
-"Ned, he's aiming at her," Dane said, "and you're lying in my spot. I'd like it back."
-
-Up by the wall the island made no sound. In a storm it always made some.
-
-Dane fired once.
-
-At the far end a shape broke loose, bent double, and ran west along the stones toward the village, the bad foot plowing a line.
-
-Dane's finger came off the trigger. His eyes went to the roofs past the wall, then to her and Ned, and he stayed on his knee.
-
-"Up, please," he said, "before he works out he can stop running."
-
-They climbed out, Ned an inch at a time. Dane walked uphill of them. The rope's end was still in Beth's bare hand.
-
-She kept her eyes on the road. "Why?"
-
-"Snow's set in for the day," Ned said. He went three steps. "Two years ago Cole came down the pier on a calm night. He said, after the deckhand's gone home, you take it back across alone. So I did. I ran his trucks over in the dark. He gave me a phone for it. Only number he ever called me on."
-
-Beth stopped on the rope. "On the beach you told me you'd never opened a truck."
-
-"On the beach I lied to you," Ned said. "Fuel runs, I told the co-op. Nobody asks the captain why he moves his own boat."
-
-"A man called me on that phone the morning after the crate split," Ned said. "He told me the street my boy sleeps on."
-
-The rope went slack in her hand. She walked again, and now it jerked at every step his hip took.
-
-"Why my Thursday?"
-
-"The blow was coming. No night run till it passed, and Cole wouldn't wait on it." Ned kept his eyes on his boots. "He said you never open a truck."
-
-"The truck was clean because you called him."
-
-"From Pruett, while you were on the ramp photographing his plate. I told him you'd call. I know you."
-
-"Did you know he'd send somebody to my door?"
-
-"Cole said nobody'd be touched. I didn't ask him twice."
-
-Beth stopped walking. Dane stopped with her, the rifle still on the wall.
-
-"The kid had my picture in September."
-
-"In September Cole asked me who'd have the boat after me, come June," Ned said. "I told him you. I was proud of it."
-
-"Where does Cole get it, Ned?" Dane said.
-
-Ned answered Beth. "It comes in from offshore. A boat. I never saw it." Ditch snow still clung down the back of his coat. "I came down that beach to stand where he'd have to shoot me first."
-
-She pulled on the rope, and he came.
-
-At the top of the rise Dane's phone found one bar. He called Russ: the island radio, every door locked, a boy with a pistol coming in from the east, meet at the town office.
-
-His hand came onto her back, once, between her shoulders, and went.
-
-Below them on the harbor road a door shut. Then another.
+Her hands were steady. Dane watched them because he couldn't watch her face. She knelt on her good knee in front of him and tied his wrists with the knot he had taught her on the car deck when she was nine, the one that only pulls tighter.
 
 * * *
 
-Russ came up the town office step in his shirt sleeves with his shotgun. Tess came up behind him.
+Dane got Ned up and into a chair, because of the hip. Ned looked past the lantern at the dark window.
 
-Everybody stopped.
+"There's more snow behind this," he said. "What time is it?"
 
-"Late," Beth said.
+Dane looked at his watch. "Ten to four."
 
-"Later than that," Russ said.
+"There's a man rings me at six. On the stroke."
 
-"Not one word, Calloway," Tess said.
+"What man?"
 
-Russ turned to Dane, his ears red. "You asked me who I told she was sleeping at my place, and I said nobody. I told her. Friday night, from my porch, before the shooting. Did I lie to you to keep her name out of it? I did."
+"He's never said. He's very polite."
 
-Tess stood in a man's coat on the open step, where the whole road could see. Beth looked at the snow. Her sleeve was against Dane's, and she left it there.
+Dane had the name already. Martin Sloan, Cole's lawyer, who was paying to have her killed.
 
-"You've owned the one lie that put you on my list," Dane said. "Take him."
+"Let him ring," Beth said.
 
-Russ took his cuffs out. Beth held out the rope, and Russ put his hand on it. She held on a breath longer. Then she let go.
+"He's got my boy," Ned said.
 
-Dane put Ned's knife in her hand and closed her fingers on it with his own, a second longer than it took. She cut the knot she had tied and handed back the knife. Russ's cuffs closed where the rope had been.
+"Danny?" She had hold of the end of the rope, and it went still in her hand.
 
-In the doorway Ned turned once and looked back at her. His hands were cuffed, so he nodded.
+Sloan had Ned's son. Dane's stomach turned over.
 
-"Your truck and the shotgun to the foot of her lane," Dane told Russ. "A hurt boy goes to ground he knows."
+Ned was looking at Beth, alive, a foot away from him. He had cried for joy over that a quarter of an hour ago.
 
-Russ went.
+Dane saw what catching him had done. Ned knew she was alive, and at six he would have to talk to that man.
 
-Inside, Dane turned the clerk's chair to the stove. "Sit."
+"He's only keeping him alive because you're dead, Bethie."
 
-"That's mine," Beth said. "I say sit."
 
-"I'm borrowing it, because I spent a long time on that knee last night, and you've stood on it all morning like it owes you money."
+# Chapter Nine: The Ice Room
 
-She sat. "Once."
+**Beth**
 
-"Once is how everything starts with you."
+At two minutes to six Ned's phone lay on the dentist's table, and Beth Calloway sat on her hands so she wouldn't touch it.
 
-Ned's cheap phone buzzed and rattled against the kid's. Dane turned the screen to her.
+Ned had given them Danny's street at four, and now Dane read out the answer. "The room's empty. A man in a good coat paid the rent to the end of the month."
 
-*the kid isnt answering. ned, your son is next. go finish it.*
+Somebody had moved Danny, and nobody knew where.
 
-Ned came up off the back-room floor in his cuffs, faster than that hip should have let him. "Let me answer him. Let me tell him it's done. He'll leave my boy be."
+Dane held up Ned's phone. "From nine last night."
 
-Beth got to the doorway first on the bad knee. She put both hands on his chest and walked him back down the wall.
+*The young man shouldn't travel. See to it, Captain.*
 
-"Sit down, Ned."
+"He wanted you to kill that boy," Beth said.
 
-He sat. On her way back she passed behind Dane at the window, and he drew his elbow in to let her by. There was room without it.
+"What was the knife for, Ned?" said Dane.
 
-He held the kid's phone beside Ned's. The number that had called the kid four times had called Ned once.
+"His sleeve."
 
-"That's him," Ned said from the floor. "Cole's lawyer."
+"There's scissors in that box."
 
-Dane called Portland police and asked for a car, now. "Ned. The address, the way you'd give it to a stranger."
+Ned opened his mouth. Dane looked at the clock.
 
-"Grant Street, the blue house, second floor, the door round the back."
+"I'm recording this. All right?"
 
-Dane was making a desk in Portland do what he said, for the man who had sold her, and Beth wanted to cross the room and put her mouth on his while he was still talking.
+Ned nodded, and it rang. Six, on the stroke.
 
-Ned's thumbs worked at the rope burn. His eyes stayed on Beth. The stove ticked.
+"Good morning, Captain." The voice was soft and kind, like a doctor's. "How's the weather out there?"
 
-Dane listened. "Ned, they've got him. He'd used, and he's breathing, and he's in an ambulance."
+"Blowing," Ned said.
 
-Ned bent over his cuffed hands until his forehead was on his knees. Beth pulled the back-room door half shut and left her hand on it.
+"There's somebody who'd like a word."
 
-At noon the boss's voice came out of the phone on the sill, three feet from Beth. "A lawyer who can find a man's son in a morning can find a woman on an island. After she testifies there's witness protection. A new name in a new state. She can't come back here, and she can't tell anyone from here where she is. Not her friends, not this island, and not you. Reyes, ask her."
+A click, and a different hum behind it.
 
-"She's here," Beth said. "She's been here the whole call, and she can hear you fine. No."
+"Dad? It's all right here. I've got a TV. I'm eating and everything."
 
-"Then our part ends after Monday. Call me back, Reyes."
+He sounded happy. Danny thought somebody was being good to him, and he didn't know he was a prisoner.
 
-Dane stayed at the window. His thumb moved on the screen. Beth watched it. He sent it to his boss.
+The click again, and the soft voice. "And the young man?"
 
-Then he crossed to her, close enough that she smelled stove smoke in his coat, and turned the screen to her. She didn't step back.
+"I can't find him," Ned said.
 
-"I've asked for a hold," he said. "After you testify Monday, the prosecutor asks a judge to keep you in Portland under guard until the trial, or until you sign, and that one doesn't need your yes. You'd have heard it from a judge. You hear it from me."
+"I'd like to be sure about the young lady. I'm told the sea can keep people for weeks."
 
-"Cancel it."
+Ned looked at Beth, alive, a foot away.
 
-"No."
+"It can," he said. "She was wedged in the rocks. The tide shifted her last night. She's in the co-op ice room."
 
-Twenty minutes later his boss called back. He set the phone on the sill on speaker.
+Nobody had told him to say it.
 
-"The prosecutor's agreed to ask for the hold," the boss said. "Two o'clock Monday."
+"I could send you a picture."
 
-"Can you stop it?" Beth said.
+"I've seen a lot of pictures, Captain. Our friend on the boat will look for me. He'll bring his own camera. Shall we say noon?"
 
-"It rests on my deputy's word that you'll be killed if you go home. Only his word takes it back. I don't overrule the man on the ground."
+"That's Sloan," Beth said, when the line went dead.
 
-Beth turned to Dane. "I could tell her I won't go in that room Monday till it's gone." She let it sit. "I won't tell her that. I'm going in that room. You don't get to make me trade it."
+"That's him."
 
-She took her coat off the hook.
+"He never said one name."
 
-"Where?" Dane said.
+"No. And at noon Mercer wants to see a body."
 
-"My boat's broken."
+"He can see mine."
 
-"Reyes?" the phone said from the sill. Dane's thumb ended it as he passed.
+"I hate it," Dane said, "and I've been sitting here trying to beat it, and I can't."
 
-He hauled Ned up by the arm. "Walk where you like," he told her back. "I'm paid to."
+Half an hour later Beth was tying Ned's scarf at the door when the phone company wrote back.
 
-Beth had the door open, and snow blew in across the boards.
+"The call came from downtown," Dane read. "Ten thousand people, and Sloan's office is one of the doors. He rang a second phone, the one Danny was on, and they haven't found it."
 
-"One second to get him down the step," Dane said behind her, "which is harder than it looks with a rifle, and then—"
+He had the first-aid box under his arm, still shut. His free hand rested at her back longer than it needed to.
 
-The wind took the door out of her hand and banged it shut on the rest.
+"Anybody Mercer asks on that road has to believe it."
+
+"Then I'd better go and tell Tess I'm alive," Beth said, "so she can tell everybody I'm dead."
 
 * * *
 
-Beth walked the harbor road into the snow. Dane came behind with Ned on his arm.
+At nearly nine Beth knocked at Tess's back door. They'd come on foot by the shore, in snow so thick the road was gone, with Ned's rope round Dane's fist.
 
-"Ms. Calloway," he said. "I'm going to say this once, slowly, and I'd like to say it somewhere with fewer windows."
+Tess opened it with a pencil through her hair. Behind her were coffee and a murmur of people out front.
 
-"Then walk faster."
+Then she had hold of Beth, shaking, so hard it hurt. She let go, and slapped her.
 
-In the store window Tess watched them pass and let the blind down.
+"I picked your hymns," Tess said.
 
-The ferry knocked against the bare stone where the float used to be, the two stuck trucks chained on its car deck under snow. Dane moved one of Ned's cuffs to the rail, where he could see him from the hatch.
+"I was up the lighthouse yesterday," Beth said. "I saw you with my glove. I saw you sit down in the sand. I didn't call out."
 
-"Wind's going round west by dark," Ned said.
+Tess waited.
 
-Beth threw the steering hatch open and went down the ladder on the bad knee with the ferry's wrench.
+"Whoever sold me had to go on thinking I was dead."
 
-"I'll hold the light," Dane said.
+Tess looked past her, at the tied hands. "Haskell?"
 
-"Don't hold the light."
+"It was me, Tess," said Ned.
 
-He stood over her with the rifle, watching the pier.
+She went gray, and put a hand on the shelf.
 
-The rod from the wheel to the rudder hung loose and bent. In the first storm the pin at the rudder end had sheared. The pin at the top was frozen. She hit it with the wrench, and the whole hull rang.
+"Cole's lawyer has got Danny," Beth said. "He lives as long as I'm dead. A man's coming at noon to look at my body. I need the ice room, and I need you to tell them the tide shifted me."
 
-After the third blow Dane said, "Is she always like this down there?"
+Tess turned her back on her.
 
-"Snow's letting up," Ned said. Then: "Since she was nine."
+She took the ice room key off its nail and put it in Dane's hand. Then a clean sheet. Then a tin of flour.
 
-She looked up. Dane was watching her hands on the wrench, and the pier was on its own. He turned his eyes to the pier too late.
+"Flour goes on her bill. How white do you want her, Marshal?"
 
-"New Bedford," he said down to her, politely and slowly. "A woman testified there, and they burned her house after, because testifying ends nothing. On Tuesday a pistol came up at you on the cove rocks, and this morning a boy shot at you off a wall, and the man who loved you most on this island sold you for his son. The next one will sell you for less."
+Beth had walked in here with one friend like that in the world.
 
-Ned looked at the sea.
+Tess wiped her face with both hands and went.
 
-"On the beach you wanted them told the truth by you," Dane said, "and a man got shot in the shoulder at three."
+Russ came out of the back half buttoned, saw Beth, and sat down on a sack of feed.
 
-The pin moved a hair. She came up the ladder to the waist and worked it from there, her shoulder in the wrench.
+"She'll do it," he said. "She just won't be talking to you."
 
-"That's Cole winning, Dane Reyes. Slower." The wrench rang. "If I leave my island because a boy shot at me, then shooting at me works, and every one of them learns it."
+Out front the murmur stopped. Tess's voice came through the wall, cracked down the middle.
 
-Snow came down between them.
-
-"You're right about New Bedford. And the wall, and Ned. And the beach. I wanted them told, and a man paid for it." She leaned on the wrench. "It's still my life to spend."
-
-The pin let go with a crack. She drew the rod up into the light, bent along its whole length.
-
-"I'd lose you to keep you alive."
-
-He didn't make a joke after it.
-
-"You will," she said.
-
-"I know. It's the one thing my job can still do for you, and I've done it."
-
-The bad knee wouldn't take the last rung with the rod in her other hand. She reached up. He gave her his hand, and she came up on it.
-
-At the top she still had hold of him. "Then they stop. And so do we."
-
-She let go.
-
-He took it standing. "I'm still your guard until Monday."
-
-"Then stand there."
-
-She sat on the edge of the hatch with the bent rod across her knees and worked the rust off it. "Co-op vise in the morning," she said. He stood there.
+"They've found Beth."
 
 * * *
 
-Ned said it first, facing the east rise. "Wind's backed west."
+Beth lay on crushed ice in the old plank end of the co-op, with Tess's sheet up to her chin, and the cold came up into her spine.
 
-Beth lifted her head from the rod.
+Dane had rubbed a little dry flour into her cheeks. He had both her hands shut in his, inside his coat, because in a minute they had to be cold.
 
-"Somebody's lit your stove," Ned said.
+"If he touches you, I'm coming out," he said.
 
-Over the roofs, smoke stood up from her chimney into the last of the light. At the foot of her lane Russ's truck sat where it had sat all day. Her house had stood empty and cold for five days.
+"You come out and Danny's dead."
 
-Dane's rifle came off his shoulder. Beth pushed the wrench into her coat pocket and stood, the bent rod in her hand, and the three of them looked up at the smoke.
+"I know. I'd still come out."
 
-Ned's cuff chain ticked against the rail in the wind.
+"Then I'd better be good."
 
-# Chapter Thirteen: Her Father's Kitchen
+"Tess is out on the road with her eye to a crack in the door. If his glove comes off, she's bringing the whole store in."
+
+He couldn't touch Mercer, who had to walk out of here and tell Sloan what he saw. Ned's phone would be on in his coat, with the call open, so Dane could listen.
+
+He wet her lashes with a piece of ice, and they froze shut. The last thing she saw was his face, and she wanted it. Then he laid her hands down on the ice.
+
+"Squeeze if you're in there."
+
+She squeezed his finger. Then he was gone, into the closet with the rifle.
+
+The door on the harbor side opened. Ned's step, short on one side. A heavy one behind it. In this cold every breath showed. She took one breath, let half of it go, and stopped.
+
+Light moved over her lids and went dark. Ned had hung the lantern behind himself, and his own shadow lay across her face.
+
+The sheet slid down off her neck. A stiff coat creaked.
+
+"Captain," said Mercer, right over her, like a man just up from a good dinner. "Come June, wasn't it."
+
+He knew the ferry was to be hers.
+
+"And where's our marshal?"
+
+"Sea kept him," said Ned.
+
+All she had to do was nothing. The air sat easy in her chest, and then it closed up into a fist, and a shiver started low in her back, and that was harder than the air, and she locked her legs against it, and her knee opened. She felt it go, warm, running down the side.
+
+The dead don't bleed.
+
+Wool came down over her legs. Ned had shaken out his blanket.
+
+"She won't feel that," Mercer said.
+
+"I know it," said Ned.
+
+He leaned in to tuck it, and his breath came down damp over her mouth, and under it she let out one thread of her own. She loved him and she'd have liked to kill him.
+
+Mercer's camera flashed, white, straight through her eyelids. The ice held her lashes shut.
+
+Her chest was on fire. She waited for the boots to turn, and they didn't, and there were red spots swimming in the dark, and she thought about opening her mouth, and that Danny would be dead by supper, and she kept it shut. A glove came off. She felt the heat of two fingers coming down toward the pulse in her throat, and she thought, now, Tess.
+
+The door to the road banged open. Daylight, and snow on her face.
+
+"You take your hand off her," Tess said.
+
+Eight or nine people were breathing in that doorway. Mercer had his picture. Beth heard his hand go into his pocket.
+
+"That's enough looking," Ned said, and drew the sheet up over her face. He and Mercer went out by the harbor door together, and she couldn't follow.
+
+Under the sheet she got one sip of air through her nose, and held again.
+
+"That's near enough," said Tess. "One minute, and then you go home."
+
+They came past one at a time. Walt said her name, once. Joan got by Tess's arm, laid her scarf over Beth's boots, and clucked, as if at a child with no mittens.
+
+Then a woman's voice, and Beth knew whose. They had buried her son.
+
+"She taught my boy to row."
+
+Beth's eyes filled under the ice, and it began to melt. She had never once wondered who would come.
+
+When the last boots had gone she breathed, loud and ugly, and out in a great white cloud, and in again.
+
+* * *
+
+Dane was out of the closet before Beth had sat up, with her hands back inside his coat and his mouth against her hair, saying her name.
+
+"Ned's phone went dead on me the second they got outside," he said. "Two minutes, and I couldn't open this door, with nine people out there who think I drowned."
+
+Ned came in from the harbor steps, alone, and held out his wrists. "Mercer put out his hand for the phone. He'd have seen it was lit, so I shut it off first."
+
+"What did he want?" Beth said.
+
+"The boy. I said I don't know where he is."
+
+"Do you?"
+
+"No," said Ned, looking right at her, and that was true. Then he looked at the ice. "He says it'll clear by Sunday."
+
+Last night she'd asked him about Russ's porch, and got the wind.
+
+"That's weather, Ned," she said. Her teeth had started to knock. "You give me weather when you're hiding something. What did you tell him?"
+
+"Be cold behind it," said Ned.
+
+At one, on the stroke, in Tess's stockroom, Ned's phone lit.
+
+*My condolences. Your son is comfortable.*
+
+"He bought it," Dane said.
+
+Ned put his tied hands over his face. Beth wanted to shout, and she was dead, so she couldn't.
+
+Dane asked him about the two minutes, and about the knife, until dark. He got the wind and the tide. Sloan had Ned's son, and they had nothing to scare him with that was worse.
+
+"He did something out there, and I don't know what," Beth said at the gap in the blind. Her own house stood on its hill, no smoke, no tracks.
+
+"No boat can land before daylight," Dane said, "and Russ is on the stairs with a shotgun."
+
+"Somebody ought to knock at my house."
+
+"Russ will, first thing. He's going up for a dress to bury you in."
+
+* * *
+
+The room over the store had a lamp, and a bed with clean sheets. A box sat on the pillow, with a slip in Tess's writing.
+
+*$4.79.*
+
+"Is that forgiveness?" Dane said.
+
+"That's a bill," said Beth.
+
+He shut the door. She still had flour in her eyebrows, and he licked his thumb and wiped it off. His fingers kept going back to the inside of her wrist.
+
+"I watched you through a crack in that door," he said, "and you didn't breathe, and I knew why, and it didn't help."
+
+She undid her shirt, took his hand, and put it flat on her breastbone.
+
+"Count, then."
+
+He counted under his breath. At nineteen she kissed him, and he lost his place and had to start again, and she didn't let him.
+
+They got everything off, and by lamplight she looked at him for as long as she liked. He was hard, and he was blushing.
+
+"I've been dead all day," she whispered. "I'd like to make some noise."
+
+She couldn't. The store was shut, and Tess and Russ knew, but anybody walking by on the road could hear her.
+
+He lay down facing her and took his time at her breast, all warm mouth and stubble, until she had a fist in his hair and her teeth shut. Then he lifted his head and looked over his shoulder at the door.
+
+"Then look at it," she said.
+
+She climbed over him, minding the knee he'd taped, and lay back against his chest, so they both faced the door, with his gun on the chair by her hand.
+
+His palm came back to her breastbone. His mouth was on the back of her neck. His other hand came up the inside of her thigh, slow, and stopped short.
+
+"Beth?" he said.
+
+"That's a yes. I turned us round for it."
+
+His fingers got to where she was wet, and behind her she heard him swallow. She laid her hand over his and eased him to the pace she wanted. A sound started up in her, a big one. She took his palm off her heart and put it over her mouth.
+
+He went still. Her breath was going in and out against his hand, hot and fast. He'd waited at a crack in a door all noon for that.
+
+"There you are," he said in her ear.
+
+She moved his hand an inch. "I want you inside me," she said.
+
+She took one from the box and passed it back over her shoulder, and heard it tear.
+
+He came into her by inches, careful of the leg, and they both stopped there, breathing.
+
+"Squeeze if you're in there," he whispered.
+
+She squeezed, and she didn't use her hand. He got his mouth against her shoulder just in time, and she was very pleased with herself.
+
+Then he moved, slowly, because the bed creaked, and there was the lamp, and the door, and at noon there had been ice all down her back and now there was him, hot the whole length of her, and everything she couldn't say out loud went down into her hips and stayed there and got worse. Her eyes watered. She had his wrist in both hands.
+
+She felt him lift his head again. The door.
+
+She moved his hand. "I'm watching it," she said. "Shut your eyes."
+
+It took him a second. Then his forehead came down between her shoulders, and she felt his lashes close against her skin. She kept her eyes on the door, and she'd have shot anything that came through it.
+
+She set the pace, pushing back to meet him, hardly moving.
+
+"That's it. Keep on."
+
+It came up in her from a long way off. She pulled his hand back over her mouth. The door was right there in front of her, and then she couldn't watch anything. She bit down on the heel of his hand and shook, and shook, and didn't make a sound. Then he was coming too, and his lips made her name against her back with no voice in it, his eyes still shut.
+
+He let out his breath, and the bed gave one long creak.
+
+From the floor underneath a broom handle knocked, twice. She started to shake again, and it was laughing, and he had to put his hand back.
+
+"That's the first thing she's said to me since breakfast."
+
+He held the hand up to the lamp. Her teeth were still printed in it.
+
+"I'm owed a noise," she said.
+
+"You are." He leaned over her, lifted the gun off the chair, and closed her hand on it. "Your watch. Point it at the door. Nine years, and I've never slept on purpose with somebody to guard. Wake me at three."
+
+"Fine."
+
+He turned over with his back to the door, and in a minute he was asleep. Beth sat up against the wall with the gun on her knee, and listened to him breathe, and counted.
+
+* * *
+
+Three o'clock had come and gone, and Beth hadn't woken him. She lifted the blanket off the cold window. The black was going gray.
+
+Smoke stood at her own chimney. Ten minutes ago she'd looked, and there was none, and the snow had been too thick to see the water.
+
+Now there was a skiff with a lantern in it, and an orange coat in the light, and a second man. Mercer was most of the way across to her shore, and nobody made that crossing in ten minutes. He'd set out before there was any smoke. Somebody had told him which house.
+
+So that was what Ned had under the weather. He'd only guessed where a cold boy would go, and he'd given Mercer the guess.
+
+She put her hand on Dane's shoulder, and he was awake at once.
+
+"Ned's sold somebody."
+
+"Who?"
+
+"The boy," she said.
+
+
+# Chapter Ten: Her Father's Kitchen
+
+**Dane**
 
 Dane Reyes lay in the snow under Beth's kitchen window at first light and watched the kid wash her dishes.
 
-The kid stood at her sink with his left arm bound to his body in one of her dish towels. He washed a mug one-handed and set it upside down. His pistol lay on the drainboard. He stood on his right leg and let the left one hang.
+The kid stood at her sink with his left arm bound to his chest in one of her dish towels. He washed a mug one-handed and set it upside down to drain, and his pistol lay on the drainboard. He'd sat here all Tuesday without a fire, and before light he'd given up and lit her stove.
 
-The cold came up through Dane's coat into his chest and his bad right knee. Orange stove light lay across the glass. The boy had lit that stove at dusk for the whole village to see. The cold had beaten him.
+Ned Haskell had told Hal Mercer the boy was hiding here. Mercer had waited for light to land on those rocks, and now his skiff was feeling its way in below the hill with two men in it. Ten minutes, maybe.
 
-Dane wanted to put him through the glass, and he lay still.
+This boy could say who'd hired him. He could only do it alive. Dane had already shot him once and would have liked to let him finish the mug.
 
-One line of tracks came up through the new snow from the shore, a clean print and a long smear. None went out. Dane's board still crossed the back door. Beth had told him which board talked and which window a Calloway went out of.
+Beth was in Tess's delivery truck behind the rise with the ferry's first-aid box on her knees, because she was supposed to be dead.
 
-Russ had watched with him all night. A quarter mile down the lane, Beth sat in Russ's truck behind the rise.
-
-"You wait in the truck behind the rise," he'd told her at four, "because dirt stops a bullet, and if this goes wrong I'd like to know where you are."
-
-"I'll go. Don't flatter yourself." She had her arms folded. "If anybody bleeds, I'm coming up."
+"If anybody bleeds, I'm coming up," she'd told him.
 
 "Yes."
 
 "You said yes fast."
 
-"I've lost to you every day since the oar. I'm getting quick at it. Give me till Monday and I'll lose before you open your mouth."
+"I've lost to you every day since the oar. I'm getting quick at it."
 
-"Except about Portland. Marshal—" She stopped on the word. Then she took the first-aid box out of his hands without touching his fingers.
+He'd carried the look she gave him for that up the hill, along with his own gun and the boy's rifle.
 
-The hold he'd asked for yesterday still stood.
+The window was shut, and the pistol was nearer the boy's hand than Dane was. So Russ would knock, and when the boy turned to the door, Dane would come in behind him. He'd told Russ twice to stand to the side, behind the stone of the chimney.
 
-The kid lifted his head. His eyes came to the window and rested on the snow outside it. If he came to the glass, there was nowhere to be. A gull went over. The kid went back to the mug.
-
-Then Russ's fist hit the front door from beside it, behind the stone chimney. Dane had told him twice to stand there. Inside, the kid's wet hand closed on the pistol.
+Then Russ's fist hit the front door, and the kid's wet hand closed on the pistol.
 
 * * *
 
-The kid was gone from the sink, and the pistol with him.
+Dane came up beside the window and got his fingers under the frozen sash. Through the glass he saw the boy limp to the front door and point the pistol at it.
 
-Dane came up off the snow, his back to the wall under the sill, his cold right knee a second slow.
-
-Inside, the board by the front door talked. The kid was at the door.
-
-Russ's voice came from beside the door, where it belonged.
-
-"Hey in there! Russ Whitcomb, the constable, you know me off the harbor. You're hurt, son, and it's cold, and we'll get you warm. Come on out."
+"Hey in there!" Russ called from beside the door. "Russ Whitcomb, the constable. Are you hurt, son? You are. And there's two men coming up that path who want you worse than we do."
 
 Then the voice moved, square in front of the door.
 
 "I've got nothing in my hands, look at them. Come on out."
 
-That boy was a stranger to Russ, and Russ had twenty years of talking drunk men out of houses.
+Dane understood it a second before it happened. Twice now this boy had had a face in front of his gun, and he couldn't do it. But Russ was showing his face to a shut door, and all the boy could see was a shape in the crack of light.
 
-Dane couldn't leave the window. *Anybody in that kitchen who has to run goes out over the sink. I did, at sixteen.* His first thought was Beth, behind the rise, out of any line from this house.
-
-The shot cracked through the door. Russ yelled and went down hard on the step.
+The shot cracked through the door. Russ yelled and went down hard on the step, and the shotgun he'd propped by the door slid away into the snow.
 
 "My leg! Damn it, he got my leg!"
 
-A review board would call it Dane's plan and Dane's constable. He held the window.
+Dane held the window, hating it.
 
-The sash went up, shoved from inside by a shoulder, and the pistol came over the sill in the kid's good hand. Dane took the gun wrist in his left hand. The kid twisted, and the pistol went off beside Dane's head.
-
-Snow and grit hit his face, and a high whine filled his left ear. He bent the wrist back hard against the frame.
+The sash went up, and the pistol came out first, in the good hand. Dane took the wrist and bent it back on the frame.
 
 "Let go of it."
 
-The pistol dropped into the snow. Dane hauled the kid out and put him face down with a knee across his back.
+The pistol dropped in the snow. Dane pocketed it, hauled the boy out, put him face down, and tied his wrists.
 
-The kid spoke into the snow. "My arm."
+"My arm. Mister, please, my arm."
 
-"I know which one. I'm the one who shot it."
+"I know which one. I'm the one who shot it." Dane got him on his feet. "Why here?"
 
-Dane picked the pistol out of the snow and put it in his belt before he holstered his own. He had no cuffs; Russ's pair was on Ned. Two of Tess's long black cable ties went round the kid's wrists, good one to bound one, one tie over the other.
+"Everybody thinks she's dead. Who checks a dead lady's house?"
 
-A boy with Cole's lawyer's number on his phone could sit in a room in Portland and say who sent him. He could only do it alive.
+They were halfway round to the front when Dane heard boots on the shore path, close. Then the boots stopped, listening.
 
-Dane dragged him round the corner, the kid's heel cutting a line. Russ lay on his back on the step, both hands clamped on his thigh, blood on the snow. Her front door had a splintered hole at chest height.
-
-Dane laid the kid on her kitchen floor and tied him to the iron leg of the sink with a third tie.
-
-From the bottom of the lane came Russ's pickup in low gear, sliding on the turn.
+"That's him," the kid said. "Don't let him."
 
 * * *
 
-Beth came out of the cab with the first-aid box, gloves already gone, and went down on her knees on the step.
+Dane tied the kid to the iron boot scraper by the front step and put his whole weight on Russ's leg, and the blood kept coming. He could hold the leg or he could hold the gun, and there were two men round the side of the house.
 
-The wound was halfway up the thigh and bleeding hard, bright on the snow and steaming in the cold.
+Tess's truck came up the lane in plain sight of the harbor road and the shore. Beth was out, the first-aid box in one hand and the wheel wrench in the other, gloves already off, and she went down on her bad knee as if it were the good one.
+
+"They're on the path, Beth. They'll see you."
+
+"I know who'll see me. Move your hand."
+
+She opened the box. The scissors were rusted shut. She worked them once, twice, and threw them in the snow.
 
 "Knife."
 
-Dane put Ned's rope knife in her hand. She slit the trouser leg and packed the hole with the box's last dressing, two fingers, deep. Russ made a sound Dane had never heard from him.
+He put Ned's rope knife in her hand. Yesterday he'd asked Ned why he went for a knife with scissors in the box beside him. That wanted thinking about, and then Russ yelled.
 
-"Shit," Beth told the wound. "Dane. Press. Harder."
+She slit his jeans and packed the hole, two fingers deep.
 
-She pulled the box's cloth strap round the thigh above the hole, put the ferry's wrench from her pocket through the knot and twisted, one turn, two, until the bleeding under Dane's hands stopped. She tied the wrench off.
+"Shit," she told the wound. "Press, Dane. Harder."
 
-Dane read his watch out loud. "Twenty to seven."
+She tied the strap from the box round the thigh above it, stuck the wrench through the knot, twisted until the blood stopped, and tied the handle down.
 
-"Remember it." The box lay empty on the step. "Don't move," she told Russ.
+Dane read his watch. "Twenty to seven."
 
-"I'm not dying, so quit the face. Did I stand in the door? I stood in the door like a summer kid. You said the side."
+"Remember it."
+
+"Did I stand in the door?" Russ asked the sky. "I stood in the door like a summer kid. You said the side."
 
 "I did," Dane said.
 
-The fire truck came up the lane. Tess got down with the stretcher and her handheld, went straight to Russ, checked the wrench and bandaged over the packing. She didn't look at Beth.
+He got behind the chimney stone with the kid's rifle. The boots had waited for the yelling to stop. Now they came round the corner of the house, fast. Mercer had been told the marshal was drowned. As far as he knew, the only law on this island was lying on that step.
 
-She keyed the radio. "Coast Guard, this is Cutter Island fire. We've got a man shot in the thigh. Strap's on, bleeding's stopped. He's talking."
+Mercer came first, in his stiff new orange coat, and a man with a rifle behind him. He stopped and looked at Beth, who had been dead on a table at noon yesterday.
 
-"Is the shooter secured?" the radio said.
+"Captain," he said. "I stood right over you."
 
-"A boy. Cable ties. He's going down to the town office with the marshal."
+He looked more annoyed than anything, like a man sold a bad engine.
 
-"Nobody's flying a stable patient in this ceiling. Cape Cod comes if he gets worse. If he's not going into shock, in an hour ease the strap slow. Keep the packing in and a tight bandage on. If it bleeds, tighten it again."
+Dane had the rifle on him. The other man had his own half up, and one rifle couldn't cover two men.
 
-Every boat in the bay had just heard there was a boy in ties at the town office. Dane would have kept that off the air, and Tess wasn't asking him anything today.
+"If he gets back to a phone, Danny's finished," Dane told Beth, low.
 
-He texted his boss with Russ's blood on his thumb. *Have him. Alive. My constable shot in the leg, bleeding stopped.*
+"So he doesn't get back," said Beth.
 
-"Those ties are a dollar apiece," Tess told him. "Haskell's cuffed to the pipe in back. On that hip he's going noplace."
+"On your knees, Mr. Mercer," Dane called, very politely. "You're under arrest."
 
-"Tess," Russ said. "I stood in the door."
+"Haskell said you drowned."
 
-"I can see that, Whitcomb, you old fool. Lift."
+"I'd heard that. Knees, please."
 
-They loaded Russ on the stretcher into the bed of his own pickup. Tess laid his shotgun on the seat, tossed Dane the fire-truck keys without a word and drove off.
+People were coming up the lane with coats over their nightclothes.
 
-Beth was still on her knees, bloody to the wrists. Dane held a hand down to her.
+"That's Beth," somebody said.
 
-She went past it to his coat, two fistfuls, and came up off the step on them. Her face was a foot from his.
+"That's the marshal."
 
-"I want you, Marshal. I haven't stopped."
+Then the kid started to shout, on his knees in the snow, at all of them.
 
-Dane put his hand over one of her fists and kept it there for one breath. The hold stood. He kept his face empty.
+"That's him! The drugs come in on his boat! The lawyer paid me, two thousand dollars, behind the bus station! They had me take her picture so I'd know her!" His voice cracked. "Now you all heard it! Please! He can't shut up all of you!"
 
-She let go and went into the kitchen. The prints of her hands stayed on his coat, red on the wool.
+The drugs that had killed two of this island's kids came in on that man's boat, and now everyone knew it. Beth's face had gone still. They'd taken her picture in September, two months before she saw a thing.
 
-* * *
+Mercer counted the faces, and slowly his hands began to come up, empty, big hands in new gloves, past his belt, past his ribs. Dane watched only the hands. For about three seconds they had won everything.
 
-The kid's stove was still going. Under the woodsmoke her kitchen smelled of somebody else's night in it, wet wool and canned stew.
-
-Beth wiped Russ's blood off her hands on a dish towel. The mugs the kid had washed hung on her hooks with their handles out.
-
-"You put the mugs away wrong," Beth told the kid.
-
-She took one down, turned it, and hung it back with the handle in. She stood with her hand on it.
-
-Dane laughed once through his nose and stopped it.
-
-His hand came up toward hers on the mug. He put it in his coat pocket and checked the kid's ties at the sink leg.
-
-Another dish towel was stuffed in the broken pane. She folded a third and hung it on the stove rail.
-
-The pantry door stood open where the kid had eaten off her shelves. On the inside of it, in old soft pencil, someone had drawn the ledges at the harbor mouth as small careful shapes, and one line ran inside them that wasn't on any chart.
-
-"What am I looking at?"
-
-"My father's way home. Nobody's taken it since him."
-
-The kid laughed once from the floor, and it hurt him.
-
-Dane turned. "Who's coming for her?"
-
-The kid turned his face up off the boards. "You think I was what's coming? They've got a boat."
+So he saw the red fire truck late. It slid into the yard, and Tess was out of it before it stopped. She'd heard the shot from the store. She saw Russ on the step, and the blood, and nothing else, and she ran for him, straight past Mercer.
 
 * * *
 
-Dane saw the stiff new orange float coat when it was still a mile off, coming round the head of the harbor in the snow.
+Mercer had her by the wrist, and a pistol in her ribs, before she'd stopped moving.
 
-In the lee of the point, where nothing lay in November, a big fishing boat lay quiet. The icing was up in the cloud. A skiff could get into the lee under it, and a helicopter couldn't get down through it.
+"Mind the ice," he told her. "Now you'll put that down, Marshal. I'm cold."
 
-Beth sat on the town office step with the bent steering rod across her knees, brushing it clean for the co-op's vise. The steel was cold enough to burn.
+His man swung the rifle up at the people on the lane. Russ roared her name and tried to stand, and Beth lay down across him and held him there, because if he got up he'd bleed to death.
 
-"Inside, please," Dane said, "where the walls are."
+Dane kept his rifle up. If he put it down, Mercer had Beth and the boy as well.
 
-"No." She kept brushing.
+"Marshal," said Tess, "if you put that down I'll never forgive you."
 
-He stood in the doorway with the kid's rifle. With the back-room door open he could see the road, the step, Ned asleep against the pipe and the kid tied on the floor. He thought about shutting it and left it.
+Mercer went backward down the shore path with Tess held tight against his chest, and he never once let go of her. Dane walked after him at ten steps. Behind Dane came twenty people from the harbor road, some with guns, nobody saying a word, and Mercer's man walked sideways with his rifle on them. Dane only needed one clean inch of Mercer to shoot at, and he never got it.
 
-The new coat belonged to a big, slow man in his sixties, gray-bearded and bare-headed. He stopped at the foot of the step.
+So he talked, the whole way down.
 
-"Heard on the radio you've got a man shot. Terrible thing. I've got gauze aboard, if you're short."
+"Left foot back, Tess. Now the right. I've been meaning to say, what you charge for coffee is robbery."
 
-They were short. "We're fine," Beth said.
+"Then don't drink it," said Tess.
 
-Dane came down the step and stood in front of her. Beth got up beside him and put her hand on his arm.
+One big gray-faced man in the crowd had stopped watching Mercer. He was looking back up the hill, at the boy.
 
-"Don't stand in front of me," she said, low.
+At the edge of the bank Mercer took her over and down, under the overhang, where the skiff was.
 
-Her hand stayed, and Dane kept very still so she'd leave it there.
+They heard the bone break, and they heard her scream.
 
-"And you are?"
+"That's the hand you work the radio with," said Mercer's voice. "Stay off it till Monday."
 
-"Hal Mercer. Out of Gloucester. Laying in out of the weather."
+Then the engine. Dane went over the edge. Tess was on the stones with her right hand held against her, and the hand was the wrong shape. The skiff was already thirty yards out.
 
-Dane held up his phone. "Smile for my boss."
+Dane was bringing his sights onto the orange coat when Mercer's man stood up in front of it, pointed his rifle at the people along the bank, and fired. Snow jumped at somebody's feet, and they all threw themselves down.
 
-Mercer smiled for it, gold tooth and all, and turned the smile on Beth. "Captain. Come June, anyway."
+Dane fired at him, three times. Mercer's man sat down in the bottom of the boat, and he didn't get up. Mercer was flat behind the motor, and the snow shut over him before Dane could find him again.
 
-He looked at the rod in her hands. "That's no good for a crossing, Captain. Weather's no good either. I'd wait for Tuesday."
+There wasn't a boat on the island that could chase it.
 
-"That coat's never been wet," Beth said.
+"Is Whitcomb alive?" Tess said through her teeth.
 
-Mercer looked past Dane, through the open back-room door, and smiled at what he saw on the floor. Dane turned. The kid looked at Mercer, then turned his face to the wall.
+"He's alive. Beth stopped it."
 
-Mercer set a sealed packet of gauze on the bottom step and went back down the road. Dane watched the coat until the snow took it.
+Tess said nothing to that.
 
-Inside, he crouched by the kid. "Is that him?"
+Before nine Mercer would call Portland, and everyone who wanted Beth dead would know she was alive, and Danny had only stayed alive because they thought she wasn't.
 
-The kid kept his face to the wall. Dane waited long enough for it to count, then stood.
+* * *
 
-He'd said June. That came from Cole, through Ned. And the open door would go in a review board's report under Dane's name, and he had been very pleased with that door.
+Neighbors took Russ and Tess down in the fire truck, and Beth was still on her knees on the step, with nobody left to hold down.
 
-He sent the photo and the name on one bar. His boss answered: *Nothing to hold him on. I'll run the name.*
+Dane held a hand down to her. She went past it to his coat, two fistfuls, and came up off the step on them. Her face was a foot from his. Half the harbor road was still out of doors, and everybody who had cried for her yesterday could see her standing there.
 
-They wouldn't come for the town office. A marshal, a rifle and a shotgun behind a lit window in a village of two hundred and forty, and a shot-up town office looked like murder.
+"That's Tess's hand, and it could be Danny," she said. "I'd still come up that lane. I'm not sorry."
 
-The hold was right. It would be right on Monday at two.
+"I'd have been ashamed of you if you were."
 
-At dusk Tess came back with the wood and the shotgun and went in past Beth without a word. The gauze lay on the bottom step under new snow. Beth hadn't touched it.
+He wanted to kiss her in front of that whole road, with blood on both of them and Mercer gone and no plan left, and he had never wanted anything so much at such a bad time. She wanted it too, and she let him see that she did. Then she pulled him down by the coat and kissed him, hard, and she was shaking, and so was he. When she let go, the prints of her hands stayed on his coat, red on the wool.
 
-"Cancel it, Dane."
+In the kitchen she washed Russ's blood off to the elbows, and the water ran pink. She saw the handprints. "That won't come out."
 
-"No. He walked a mile in the snow to look at you."
+"I wasn't going to try."
 
-"He told me to wait for Tuesday. You want me in a room in Portland till spring. Which one of you is going to ask me?"
+She looked at him a second longer than she needed to.
 
-He didn't answer. She went down the step toward the co-op and its vise, and he took the rifle and followed, a step wide on the water side.
+"You put the mugs away wrong," she told the kid.
 
-Off the point, through the snow, a single light came on.
+"Sorry," said the boy who had just shot a constable, and he meant it.
 
-# Chapter Fourteen: The Wheel
+She took one down off its hook, turned it, and hung it back with the handle in. Dane laughed once through his nose and was ashamed of himself.
 
-By Friday night Beth Calloway could hear her own boat breaking itself against the pier through the town office wall.
+"What's your name?" she said.
+
+"Kyle," he said, as if nobody had asked him in years.
+
+The pantry door stood open. On the inside of it was her father's pencil line through the rocks. She stood in front of it, and Dane knew she was thinking about her boat.
+
+"Could a ferry take that?" he said.
+
+"He never told anybody," she said.
+
+* * *
+
+The kid sat on the floor of the town office, by the stove, with six faces on Dane's phone in front of him. He put his finger on the one in the good coat.
+
+"Him. He counted it out himself. Do I have to see him again?"
+
+Martin Sloan. So now somebody could swear he'd paid to have Beth killed.
+
+Dane had fetched Ned from Tess's stockroom to see to the leg, and the strap was off by half past eight, and the bleeding held. Then, without being asked, Ned had dressed the arm of the boy he'd sold. Russ lay on a couch in the back room with Tess beside him, her right hand in a splint and a sling. She had walked past Beth without a word.
+
+Six men filled the doorway. The one in front was the gray-faced man from the path. He had buried a son, the boy Beth taught to row.
+
+"I want five minutes with that boy," he said.
+
+Dane got up and stood in the door. He didn't want to hurt this man.
+
+Beth walked round him and up to the man.
+
+"I heard you all yesterday," she said. "I'm sorry for it. He's nineteen or so. So was yours."
+
+He looked past her at the boy for a long time. Then he turned round and went, and the others followed.
+
+"That man in the boat," Dane said to her. "He didn't get up."
+
+"He shot at my neighbors."
+
+"I know. I'll still be writing it down for a year."
+
+She put her hand flat on the red prints on his coat and left it there a second.
+
+He told her the kid and Ned would sleep on the ferry with him from tonight. "There's one door, and nobody's father on the other side of it."
+
+The door opened again, and it was the man, with a shotgun pointed at the floor.
+
+"Where do you want us to stand?"
+
+* * *
+
+By a few minutes to nine there were men with shotguns on the pier and the road, and Ned sat on the office floor in Russ's handcuffs.
+
+"You told Mercer where that boy was," Beth said.
+
+"I told him where I'd go, if I was a boy. He said they'd have him and leave mine be."
+
+"Six years of Thursdays on that deck, and I saw one crate. How did the rest get across?"
+
+"I ran Cole's trucks over at night, when you'd gone home. I never looked in one. He paid me. I took it. It went on Danny."
+
+"You're kind to whoever's in front of you, Ned. It's the ones you can't see."
+
+"My boy's the one I can't see."
+
+"Danny's minder had a phone on yesterday, out by the Route 1 motels," Dane told him. "Off since. He'll have given the man a new one. Six of ours are going desk to desk."
+
+At nine Ned's phone rattled on the desk. Dane put it on speaker.
+
+"Would you pass me to the young lady, Captain?" said the soft voice. "I hear she's so much better."
+
+Beth picked it up and said nothing.
+
+"I do hope you'll stay home on Monday," he said. "Travel is so hard on families. The Captain's especially. I'll ring at three tomorrow. I always ring when I say."
+
+He was gone.
+
+"That's a trade," Dane said. "You stay home Monday, Cole Varney walks out at two, and Danny lives."
+
+"Why would Cole walk?" said Beth. "That boy's told the whole road. He's picked out Sloan's face. What do they still need me for?"
+
+"I asked the prosecutor that an hour ago," said Dane. "She told me to keep you alive. That's all I got out of her."
+
+Ned looked up at her. "What'll you tell him, Bethie?"
+
+If she stayed home, Cole Varney went free, and he knew where she lived. If she went to Portland, Ned's son would die for it. She didn't answer him. She was white to the lips, and her chin had come up, and Dane had seen that face once before, through the window of Russ's truck, with a pistol against the glass. That time she'd waited till the boy looked down, and thrown it into reverse.
+
+
+# Chapter Eleven: What He Packed
+
+**Beth**
+
+Beth Calloway lay flat on her back in the dark under the ferry's deck, with the marshal flat on his back beside her, and they had one light between them.
+
+"Which hand do you want the light in?" Dane said.
+
+"The one that isn't on me."
+
+"That narrows it down to none of them." He put it in his teeth.
+
+The steel rod that turned the boat was bent, and Walt couldn't do anything with it till it was out. Through a hole in the side no bigger than a saucer she could see Mercer's big boat off the point, with a man on its deck looking this way. Ned was cuffed to the rail up top, and the hatch was shut to a crack, with the wind howling over it, so he couldn't hear them.
+
+She'd nearly had the rod's one stuck bolt turning, and then he'd breathed on her. Now his cold nose found the side of her neck. "Dane," she said, to make him quit it, and it came out as something else. They'd had two nights in a bed, and last night he'd slept here. She wanted him right now, on a steel floor, with grease to her elbows.
+
+"Why's Sloan still walking about?" she said.
+
+"They've watched him make two of those calls," Dane said round the light. "He looks at his watch and steps round a corner. But the minute the prosecutor takes him, whoever's sitting with Danny doesn't get his phone call. So if we arrest Sloan today, Danny's dead."
+
+She took the light out of his teeth and kissed him, and he tasted of cold metal, and his hand came up under her braid and held her head off the steel, and it was slow, and it got away from her, and the wrench slid out of her fingers and rang on the floor.
+
+"That was your wrench," he said.
+
+"I know what it was." Her mouth was still an inch from his. "Send that boy to Portland, then. Or Ned. One of them can say it, and I can sleep."
+
+"The prosecutor won't go in with just those two. Everybody who saw what was in that truck got paid for it, Beth. You're the only one who just saw it."
+
+She'd been hoping somebody else could go. She hadn't known it till now. She put everything into the wrench, and the bolt gave.
+
+Ned's phone lay on her chest, showing one bar.
+
+"Ned's six feet over your head," Dane said in her ear. "Tell him you're going to lie to Sloan, before we open that hatch."
+
+"No. Sloan might ask for him next. I want one person on this boat who isn't lying."
+
+"I think that's wrong, Beth."
+
+"I know you do."
+
+"Then it's your call," he said, "and I'm right here."
+
+It rang. Three o'clock exactly.
+
+Dane shoved the hatch up for the signal, and there were Ned's boots. "You could set a clock by that man," he said, and laid his head against hers so he could hear.
+
+"Good afternoon," said the soft voice. "And how is the weather?"
+
+She watched the big boat. "I'll stay home," she said, out loud. "The steering's gone anyway."
+
+A pause. "I'm so glad. Our friend will keep you company till two on Monday."
+
+The line went dead. If Sloan found out she'd lied, he'd have Danny killed.
+
+Ned's face came over the edge above her, upside down against the gray, with snow in his beard. His eyes were wet.
+
+"Thank you, Bethie," he said.
+
+She couldn't find one word. The face went away.
+
+"He didn't believe me," she whispered.
+
+"No," Dane whispered, into her hair. "Ned did."
+
+* * *
+
+Quick boots came over the deck.
+
+"Marshal," said Tess down the hatch, without looking to see who else was there. "Russ Whitcomb tried to stand up. His leg's opened."
+
+"How bad?" Beth called.
+
+"It's bad, Marshal. I've got one hand, and Haskell's patched up every man on that pier for thirty years. I want him."
+
+Dane stood up in the opening and held out the key to the cuffs. He couldn't go himself, with the kid locked in the cabin and that boat looking for Beth.
+
+"Ned and the boy both saw a judge over my phone this morning," he said. "They've each got a lawyer in Portland now. Ned belongs to the court, so don't lose him. Take two men off the pier, one for each elbow."
+
+"One of them's Walt," said Tess. "Walt can't look at a cut finger."
+
+"He can look at Ned. Stay on him, Walt."
+
+It was most of an hour before the rod came free and slid out across their knees.
+
+"I can't feel the wrench," she said.
+
+Dane breathed on her fingers and held them, and then he went quiet.
+
+"There's dry gloves in your bag. I brought it down from your house yesterday." He set it on her lap. "Look under them as well. I want to be here when you do."
+
+Gloves. Dry jeans. Under those, her summer clothes, folded, in November. Her birth certificate in its envelope. The school picture off the stair, herself at seven. Her captain's license. It had a nail hole in the top. He'd had to reach up for it. When he went quiet over her fingers, she'd thought he was only warming them.
+
+"This is a bag for somebody who isn't coming home," she said.
+
+"Yes," said Dane.
+
+"Marshal!" Tess was shouting, from the road. "Haskell's gone!"
+
+* * *
+
+Ned stood in the sea up to his waist, with one hand on the side of Mercer's skiff, talking up at the orange coat.
+
+Mercer had come in to look at the ferry last night at dusk, too, and kept well out. Tonight Ned had waded in to meet him.
+
+"Walt fainted," Tess told Dane. "So Haskell put the other man's hands on Russ's leg, and told him if he let go Russ would die, and walked out."
+
+The wind took every word Ned said. Mercer put his head back and looked up at the sky, where there was nothing but snow. Then he looked at Ned, and nodded.
+
+The last time those two had talked alone, a boy was sold. Beth didn't know who it was this time.
+
+"Ned!"
+
+She was in the water to her knees before she'd thought, and the cold was like being hit. Mercer turned his head and lifted his rifle, and she saw the hole in the end of it. The top of the rock beside her hand jumped to pieces, and something stung her cheek.
+
+"Shit," said Dane, behind her. She and Ned were both in his way, and he ran along the stones for a clear line.
+
+"You said you'd leave her be!" Ned shouted.
+
+"That's the lawyer's bargain," Mercer called. "He'll take her at home. I want her dead."
+
+Ned let go of the boat.
+
+He waded back toward her with both arms out wide, and the bottom dropped, and he kept coming, up to his chest. He couldn't swim. He got in front of her, turned round to face the gun, and stood there.
+
+The rifle moved left, looking for her. Ned moved left. It came back, and so did he, feeling for the bottom with his feet, his coat floating up round him. All Beth could see was his back.
+
+"Move, Ned," said Mercer. "You're the only one out here the lawyer believes, with your boy where he is. I'm not to touch you."
+
+"I know it," said Ned.
+
+A wave went over his shoulders. He choked, and his arms stayed out.
+
+Dane fired from the side, and Mercer's windscreen went. He fired again, and the motor coughed and quit.
+
+So Mercer had to row. He sat down with the rifle across his knees and took up the oars, and a man rowing faces the way he came, so he looked at Beth the whole way out, while she hauled Ned in by the sleeve. Dane kept his sights on the orange coat and let him go.
+
+"If he doesn't pick up when Sloan rings him," he said, "Danny's dead."
+
+Then he had her face in both his hands, turned to the last of the light. "Are you hit? Beth. Are you hit?"
+
+"It's rock," she said.
+
+Ned was blue, and his teeth were banging together, and it came out in bits.
+
+"I asked him for my boy," he said to Beth. "You'd done your part. I thought he'd do his. I said you'd told them you'd stay. That the wheel's past mending. He's to leave you be, and I'd keep you quiet."
+
+"What did he nod at?" said Dane.
+
+"That she's staying," said Ned.
+
+"There's more," Dane said, low, over his head.
+
+"I know there is," said Beth.
+
+"Is it true?" said Ned. "That you'll stay?"
+
+She didn't answer. He looked at her a long time. Now he knew she'd lied, with his son's life.
+
+"I rang Cole from Pruett, that first night," he said. "I told him you'd call. I told him where you'd be sitting. He said nobody'd be touched, and I didn't ask him twice."
+
+In her own kitchen, where he'd told her to go.
+
+"And September?" she said.
+
+"Cole asked who'd have the boat after me. I told him you." He didn't take his eyes off her. "I was proud when I said your name to him."
+
+* * *
+
+Beth came out of the cabin, where Ned lay cuffed in blankets beside the kid, and found Dane at the rail in the near dark. He held the rod out over the water. The bag was by his boots. There were dry jeans in it, and hers were freezing stiff from the knees down, and she'd sooner freeze.
+
+"I need that for Walt's vise," she said.
+
+"I stood here ten minutes before you came. I thought about dropping this in the harbor. You'd miss Monday. I'd lose my badge. You'd be alive."
+
+She held out her hand. He looked at it, and he gave her the rod. He could have won just by opening his hands.
+
+"You testify," he said, very politely. "I'll take you across myself. And then you get in a car with that bag, and you stay gone till it's safe."
+
+"How long?"
+
+"I'd like to tell you a year."
+
+"I'd do a year," she said. "I'd hate it, and I'd do it, if you swore I'd come home at the end."
+
+She watched him want to.
+
+"I can't swear it," he said. "They burned that woman out in New Bedford after she testified. Everybody was locked up. That's when they came. I'd get to the end of your year and ask you for another."
+
+"Then get me through Monday. Ask me Tuesday."
+
+"Somebody has to find you a house and a name by then, and I have to ask for them tomorrow. So the bag goes on this boat Sunday, or it doesn't."
+
+"I can only take this boat out if I'm bringing it home. I can't do it with a man next to me hoping it's one way."
+
+He touched the cut on her cheek. She let him.
+
+"You told them you'd stay home, and Mercer shot at you anyway, half an hour ago. I won't bring you home to be killed."
+
+"Would you be there? In this house?"
+
+"They'd never tell me where it was, unless I quit and went in with you. I'd do it. I thought about it while I folded your shirts. Would you go?"
+
+It was a real offer. "You'd be shut in there with somebody who used to be me," she said. "By spring she'd hate you for it. You could quit and stay here."
+
+"I'd follow you up that road in a minute," he said. "I'd sit up at your door every night till I fell asleep, and that's the night I'd be the one who finds you."
+
+"There'd be the nights before it," she said.
+
+"I know. I'd want every one."
+
+"If I go for good, then shooting at me worked. I'd be breathing in some kitchen in Ohio, and I'd be nobody."
+
+"Yes," he said. "And you'd be breathing."
+
+She put her hand in the bag and took out the license. "You packed my life and didn't ask me what went in it."
+
+"I knew what you'd say."
+
+"Then you knew."
+
+She laid the license back on the shirts.
+
+"If you're gone, they stop," he said. "There's nobody here to shoot at."
+
+"You could be right," she said. "I'm still coming home."
+
+She loved him. He was going to ask her on Saturday, and the answer was yes, and his collar was turned up wrong on one side, and she wanted to put it straight, and if she once got her hands on him she'd be in that car on Monday with somebody else's name. She kept both hands on the rod.
+
+"I'd lose you to keep you alive," Dane said.
+
+He didn't make a joke after it.
+
+"You will," she said. "They stop. And so do we."
+
+He nodded, once. He picked up the bag, because it was in her way.
+
+"I'm still your guard till Monday."
+
+"Then stand there."
+
+She sat on the edge of the hatch with the rod across her knees and started on the rust, and he stood there. On Sunday she'd need somebody beside her at that wheel. She went through the people she'd have picked, one at a time, and she'd run out of them before the first patch of clean steel came up.
+
+
+# Chapter Twelve: The Wheel
+
+**Beth**
+
+By Friday night Beth Calloway could hear her own boat breaking itself against the pier, right through the town office wall.
 
 Steel on stone: a long shriek, then a thud, each time the sea lifted the ferry and dropped it. She had her coat half on before she'd decided anything.
 
-"I'm taking it off."
+The sea had driven off the guards. The ferry hung by one rope at its nose, its back end swinging in on the stone. Dane was on the car deck with a flashlight, his prisoners locked in the cabin. When the boat came close she jumped, and landed on him with her whole weight. His arms went round her. He was warm, and for about a second neither of them remembered they weren't speaking. Then his arms came away.
 
-In the back room Dane ran a thumb under the kid's cable ties and added a fresh one. The kid kept his face to the wall.
+He put the light on the back post. The ropes had been cut most of the way through, low down where the ice hid it, and the sea had done the rest.
 
-Beth watched the thumb, slow and careful, and rubbed her own wrist. Then she made herself look at the door.
+"Mercer's men," he said. "They rowed in at dusk, in snow I couldn't see my hand in, and I was forty feet away, eating beans."
 
-At the pier the ferry rolled on bare granite. Past the harbor mouth the snow opened on one light, low under the point, and shut again.
+"Mercer thinks the wheel's past mending," she said.
 
-"By daylight it's holed," Beth said. "I'll hold it off in the harbor till the wind goes round."
+"He'd still sooner you had no boat."
 
-"The steering's never had the sea on it," Dane shouted. "Out there it's the rocks in the dark. Here it only grinds."
+Mercer's one light was gone from behind the point. Nobody was watching her tonight.
 
-"Here it's holed for certain," Beth said. "Out there it might hold."
+"I'm taking it off," she said.
 
-"What do you need?" he said.
+"You and Walt only got that patch on the steering this afternoon," said Dane.
 
-"Two hands on the ropes that know what they're doing."
+"Here it's holed by morning for certain. Out in the harbor it might hold."
 
-"I worked the back of a lobster boat two summers," Dane said. "I'm good at exactly this."
+"What do you need?" Dane said.
 
-She put the flashlight in his hand, and Ned's knife after it. "Tonight you hold the light."
+"That rope gone when I say."
 
-The rod from the wheel down to the rudder, the steering blade under the boat, was back in, straight as the co-op vise could get it. She told him, "It might stick with the sea on it."
+In eleven years she had never stood at this wheel with nobody beside her. She started the engine and felt it come up through her boots. Below, Dane had Ned's knife out, standing well clear.
 
-In eleven years she had never stood at this wheel with nobody beside her. Her father had stood at a wheel every working day of his life, and her hands went to this one as if they knew it.
+"It won't come off the post," he shouted up. "Cut it?"
 
-She called the ropes off from the cabin window, and Dane threw each clear. The last held the whole boat, so tight it hummed. In the first storm a rope like that had parted like a gunshot.
+"Now," she shouted. "Cut it."
 
-"It won't come off the post," Dane shouted up. "Cut it?"
+The end whipped back across the empty pier, and the ferry swung free into the snow. She brought the nose round, and it came. It was hers. She was terrified, and she was grinning.
 
-One second.
+She had one job till daylight, which was to stay inside the harbor and touch nothing. The point kept the worst of the sea out. So she went round in one big slow circle: the pier lamps, then the dark, then the noise of the rocks on the far side, where the lobster boats lay wrecked, then the lamps again. She could see snow, and her own face in the glass.
 
-"Cut it."
+Each time she turned across the wind the whole boat leaned, and the wheel dragged at her like a dog that had seen something. When she slowed the engine, the wind took the boat. When she sped up, the rocks came round sooner. She counted the seconds from lamps to lamps. On the fourth time round she got to the end of her count, and there were no lamps.
 
-He stood clear of the rope's line and cut it, and the end whipped back across the empty pier.
+Two radios hung over the wheel. On the Coast Guard's a man was reading out where he was, over and over. The other one, the one only the island used, hadn't said a word.
 
-The boat swung free into the snow. Dane stood on the car deck with the knife in one hand and her flashlight in the other, looking up at her window.
-
-* * *
-
-An hour in, the wheel went heavy under Beth's hands at one point in its turn.
-
-Her palms knew it before she did. The nose began to swing off the wind, and she turned to bring it back.
+Then the wheel went heavy at one point in its turn. Her palms knew it before she did.
 
 The wheel stopped.
 
-It wouldn't come back. The rod she'd straightened had stuck, holding the rudder turned hard to one side, so the boat kept turning. Slowly at first. Then faster. Toward the rocks.
+It wouldn't come back. The patch had stuck with the steering hard over, so the boat kept turning. Slowly at first. Then faster. Toward the rocks.
 
 "Come on," she said. "Come on, damn you."
 
-She threw her whole body on the wheel, and the rod came free all at once. Nothing held the rudder then. The sea shoved it, and the wheel spun back through her hands. She held on as it spun, and it took the skin off both palms. The white rope scar across her left palm opened with the rest. She could have let go. She held on until it stopped, and then she held it there.
-
-Dane was in the doorway; he'd felt the boat turn wrong through his feet. He looked at her hands and said nothing.
+She threw her whole body on the wheel, and it came free all at once. The sea shoved the steering, and the wheel spun back through her hands. She held on as it spun, and it took the skin off both palms. The white rope scar across her left palm opened with the rest. She could have let go. She held on until it stopped, and then she held it there.
 
 A white light came on along the shore.
 
-It swung across the snow and stopped on the rocks. Behind it stood the red fire truck on the harbor road. The rocks were far closer than she had guessed.
+It swung across the snow and stopped on the rocks. They were far closer than she'd thought.
 
-If she turned all the way, the rod might stick again. She turned most of the way and held it. The rocks went by a few yards off.
+She turned the wheel most of the way, short of where it had stuck, and held it. The rocks went by a few yards off.
 
-Tess had put the light on the rocks for her and still wouldn't say a word to her on the radio. She'd save your life and charge you for the gas.
+That was Tess out there, working the fire truck's lamp with one good hand, and not one word out of her on the island's radio.
 
-"Who's on the prisoners?" Dane said.
+Below her, glass went in the passenger cabin, and water after it. She heard Dane's voice, low and steady, and then three sets of feet on the stair.
 
-"Russ. She'll have given him the shotgun."
+Blood was running along the spokes. She'd have liked to open her hands, and they wouldn't open.
 
-The first-aid box was empty since Russ's leg. Dane took off his coat, then his shirt, and put the coat back on over his bare chest. He held the shirt up to her without a word.
+* * *
 
-She took her left hand off the wheel. "Hold it here. Don't turn it."
+Dane put the kid on the wheelhouse step, green and tied, and cuffed Ned to the rail at the back wall, a yard behind Beth. Then he saw her hands and stopped talking.
 
-He took the spoke exactly where hers had been, as if it might go off. He stood on one sleeve, split the shirt down its seam and wrapped her left palm while she steered with her right. Then she took the wheel back with the wrapped hand and gave him the other.
+"First-aid box," he said, and was gone down the stair.
+
+"I told Mercer this wheel was past mending," Ned said. "I thought it was so."
+
+She looked round. He was watching the spokes turn under her hands. He knew she'd lied to that lawyer, and that the lie could get his son killed. Now he knew what she'd be leaving on.
+
+"Let me see to those, Bethie," he said. "There's scissors in the box."
+
+"There's no scissors. They're rusted shut. I threw them in my yard."
+
+"He had a knife," said the kid. "At that house. Marshal said."
+
+"It was for your sleeve, son," Ned said. "I'd been told the other thing."
+
+He'd been told to kill this boy, and he'd walked through a storm to cut a sleeve. She wanted it to make more difference than it did.
+
+"You could have said they were rusted," said Dane, from the door.
+
+"Who'd have believed me?" Ned said.
+
+The first-aid box had been empty since Russ's leg. Dane took off his coat, then his shirt, and put the coat back on over his bare chest. He ripped the shirt down its seam with his teeth. He held out his palm for hers, and waited.
+
+She steered with her right and gave him her left, then changed over.
 
 "That was my good shirt," he said.
 
 "You don't have a good shirt."
 
-"I had one. You're wearing it." He tied off the last strip. "Open and close them for me. Every few minutes, or they'll set."
+"I had one. You're wearing it." He tied it off. "Open and close them for me. Every few minutes, or they'll set."
 
-"Stop," she told him, and he stopped.
+His coat hung open over bare skin in a wheelhouse cold enough to show her breath, and she looked at the hollow of his throat and thought about her mouth there. She knew what it tasted like. She'd ended this last night, out loud, and she wanted him so badly that she was furious about it, mostly with his throat. He was bent over her hand, being careful. He looked up and caught her at it. He didn't make a joke.
 
-His coat hung open over bare skin in a cabin cold enough to show her breath. She looked at the hollow of his throat and thought about her mouth there, and she was angry enough to keep both hands on the wheel.
+"I was wrong about the bag," he said. "I was going to ask for a house and a name for you today, and I haven't. I knew what you'd say, so I didn't ask you. I was scared, and I called it the job."
 
-Later, when he turned to watch the light, she opened and closed her wrapped hands on the wheel, as he'd told her to, where he couldn't see her do it.
+"You thought I'd be safe there."
+
+"If that place had been as safe as a bank, it still wasn't mine to say. I knew that when I was folding the shirts."
+
+She thought of him in her bedroom, folding them properly, and knowing. That was worse, and she believed him all the way down.
+
+"If you ever want that year away, you tell me," he said. "You won't hear it from me."
+
+The kid laughed, and it hurt him to. "She won't want it. They found the New Bedford lady."
+
+The woman who'd talked about Cole's people had been given a new name in a new state.
+
+"Mercer showed me her new house on his phone, in September," the kid said. "You could see her in the window. She was washing up. She'd already talked, so he leaves her there, to show to people like me."
+
+"How did he find her?"
+
+"She sent her mother a Christmas card."
+
+"Why didn't you tell me this on Wednesday?" said Dane.
+
+"You didn't ask me."
+
+That was the kitchen he'd packed her for. A sink and a window in a town she'd never heard of, and Mercer with a picture of it. Her stomach dropped further than it had for the rocks.
+
+Dane stood there with the last strip of shirt in his hand. He could have told her this settled it. He asked the kid for the town, rang his boss on one bar, and read it out, on speaker.
+
+The line went quiet for too long. So it was the right town.
+
+"I'll move her tonight," his boss said.
+
+"Write something else down," Dane said. "Beth Calloway goes nowhere unless she says so. And I'm involved with her. Write that down."
+
+"Then you're off her at six on Monday, when I can get somebody to you, and you'll answer for it under oath."
+
+"Yes."
+
+On Thursday he'd offered to quit for her. Now they could take the badge, and he'd given them the reason with no shirt on.
+
+Beth kept her eyes on the light. "I'd have lasted past Christmas," she said.
+
+"You'd have called Tess by Easter."
+
+"She isn't speaking to me."
+
+"You'd have called to tell her that."
+
+It nearly got her.
+
+"Do your coat up," she said.
+
+He did, and it didn't help.
+
+"And if they come for me here?" she said.
+
+"Then I'll hate it," he said. "It's still yours to say."
+
+"I said it was over for both of us," she told him, after a while. "I didn't ask you, either. Same thing I was angry about."
+
+"Is that us square?" he said.
+
+"Hold the wheel a second," she said.
+
+He was the first person she'd ever let touch it. She showed him where it stuck. "Push it there and you'll lose it."
+
+"I noticed," he said. "I was downstairs when you found it, wearing most of the harbor."
+
+He took the spokes where her hands had been, as if they might go off. His shoulder was against hers. He didn't move it, and she didn't either.
+
+She opened and closed her hands in his shirt, the way he'd told her to, where he could see her do it.
+
+"I'll let you know," she said.
 
 * * *
 
-In the first light Beth saw the big boat before she saw anything else.
+At first light the wind dropped. Beth had the ferry lined up, and she could have laid it against that pier like a hand on a table.
 
-It lay off the point, past the white water at the harbor mouth, showing its one light, closer in than last night. On the harbor road the fire truck's light went off, and the truck drove up the hill.
+Then Mercer's one light came creeping back round the point.
 
-Her hands sat on the wheel in his shirt, gone stiff and brown.
+"He's come to see where you sank," Dane said.
 
-Dane propped his phone on the shelf under the windows and called his boss on speaker. "The big boat came in closer overnight."
+"If he sees me steer, he'll be waiting for us on Sunday," she said. "It's the only pier there is, and the nose is thick. It'll stand one hit."
 
-"Your Hal Mercer comes back to nobody," his boss said. "No license out of Gloucester in that name."
+By the time field glasses winked on the big boat's deck, she had let the ferry swing crooked. She brought it in on the engine alone, sideways as a crab, a push and then a drift, with her wheel hand in her pocket so it couldn't help.
 
-Dane's hand closed on the shelf beside the phone.
+It hit nose first, and the whole pier shook, and the men on it swore at her by name. Walt put both hands over his face. They had to drag the back end in with a truck.
 
-"That's a lie to a federal officer," his boss said.
+Dane heaved the old bent rod up onto the pier, where the glasses could find it.
 
-"Can anybody get aboard and ask him why?" Dane said.
+"That was the worst landing I ever saw," he said in her ear.
 
-"Not in this sea. Nothing flies before Tuesday, and the Coast Guard's on the storm's distress calls. If that boat comes at you, that's a distress, and they'll come from an hour off."
+"Thank you," said Beth, through her teeth.
 
-"The harbor mouth is white water till Sunday evening," Dane said, "and the next storm's in before light Monday. Sunday night or not at all."
+"It's finished," she called to the men. "It's not going anywhere."
 
-"Sunday," Beth said.
+Walt looked at the rod and kept his mouth shut. He'd told nobody about the patch, he said, but the people he worked beside.
 
-"Then the hold stands for Monday," his boss said. "If she isn't in that room, Cole goes free at two."
+The sea still broke white across the harbor mouth. Both its lights were gone, and the side of somebody's lobster boat, still painted, rolled over slowly in the only way out. Only somebody who knew those rocks could take a boat through that in the dark. That was her, on Sunday night, when the sea lay down.
 
-Beth looked at Dane over her wrapped hands. "Cancel it."
+Dane was looking up at the wheelhouse, where Ned was cuffed. "Sloan will ring again before Sunday," he said. "He'll ask Ned about the wheel."
 
-He looked at her hands. "Withdraw it. Tell the prosecutor this morning. She doesn't get held, and she doesn't go into the program unless she says so. Write that down."
+Ned stood at the rail up there, looking down at the pier. He'd felt every turn of that wheel all night, and one word about it might buy him his son.
 
-"You asked for it Wednesday," his boss said.
 
-"I was scared, and I called it the job." Dane swallowed. "And I'm involved with her. Write that down too."
+# Chapter Thirteen: Supper for Two
 
-The line went quiet. "Written," his boss said. "Then she's on her own after Monday."
+**Dane**
 
-"Not all on her own," Dane said. "I've put in for the Maine office." He took the phone off the shelf and held it out to Beth.
+Dane Reyes walked forty steps behind Beth Calloway up the harbor road, because she'd told him to stay forty steps behind, and when he'd asked if thirty-nine counted, she'd said no.
 
-"Say it to me," Beth said.
+"I want to see the house before I hear you explain it," she'd told him.
 
-"After Monday nobody from my office stands between you and those people," his boss said. "Do you understand what you're choosing?"
+The snow squeaked under his boots, and he looked at every pair of hands he passed. A neighbor sat on each porch with a shotgun across the knees, and nobody was getting up that road tonight without being shot by somebody's aunt.
 
-"I know what I'm choosing. I'm the one standing here."
+"It'll go flat tomorrow at dark," Joan called from hers, "and stay thick, and blow again before light."
 
-The call ended. Dane stayed an arm's length off.
+Beth went into her house alone and shut the door, and Dane watched through the kitchen window. She put one taped finger on her captain's license, back on its nail. She went up two stairs to look at the school picture. She turned a mug on its hook to see which way the handle went. It went in, the way she liked. He'd checked every one twice.
 
-"I still think you should go," he said. "It was never mine to say. I knew that before last night, and then you took it off the pier when I'd have left it there, and you held that wheel with the skin coming off, and you were right both times."
+Then she looked down. By the door, next to her boots, was his own bag.
 
-"Then you ask me. Every time. Even when you're sure. And you never go round me to anybody again."
+She opened the door. "What's that doing there?"
 
-"Yes," Dane said. He thought about it. "What if somebody's shooting at us?"
+"I'm sleeping on a boat with two prisoners. I wanted one thing of mine to be where you were."
 
-"Then ask fast," Beth said.
+"You didn't ask."
 
-"I get terms too," he said. "When I think you're wrong, I say so, to your face, as loud as it takes."
+"No. I put it by the door, so it'd be easy to throw."
 
-"Fine," she said. "Wednesday I said, 'And so do we.' For both of us. Same thing I hated you for."
+"You ask me. Every time. Even when you're sure."
 
-"Then we split the blame," he said. "I'll take the bigger half. I'm the one who filed it."
+"What if somebody's shooting at us?"
 
-Five days ago on the lighthouse he'd said he loved her, and she'd told him to ask again in five. He didn't ask. She looked at him in his open coat and waited.
+"Then ask fast."
 
-"What do you want, Dane?"
+He'd told his boss about her on Friday, and it was costing him this job, and he'd have said it again.
+
+"Yes," he said. "And when I think you're wrong, I say so. To your face."
+
+"You do that now."
+
+"I'd like some credit for it, because it hasn't gone well once. Can I come in?"
+
+"That's one," she said, and stood aside.
+
+* * *
+
+"Who else is coming?" said Beth.
+
+Dane was laying pork chops in her iron pan, where the onions had gone soft in the butter, and the fat spat at his wrists, which Russ's shirt didn't reach.
+
+"It's two people. I checked."
+
+"That's nine chops, Dane."
+
+"Some of them are small. That one's practically a garnish."
+
+"That one's got a handle."
+
+She couldn't hold a knife, so he pulled his chair round next to hers and cut up her supper.
+
+"You're sawing it. It's dead, Dane. You can stop."
+
+"I've been told I'm good with my hands."
+
+"Who told you that?"
+
+"You did. It was dark, but I knew the voice."
+
+Her ears went red. She ate the piece off the fork he was holding and looked straight at him, and he forgot what the knife was for.
+
+"The fourth stair creaks," she said. "Step on the left."
+
+"I've never had the same coat hook for a month," he told the potatoes.
+
+She looked across at the hook by the door, where his coat was hanging. She ate a potato.
+
+"What kind of man buys boots in a fudge shop?"
+
+"There was a boot on the roof, lit up. Twelve feet tall. I thought, these people know boots."
+
+"Did you get the fudge?"
+
+"I got the fudge."
+
+"Any good?"
+
+"Better than the boots. And more waterproof."
+
+She laughed till she had to put both taped hands flat on the table, and then she caught sight of his feet and went again.
+
+She wiped her eyes on her sleeve. "It's Saturday."
+
+"It is," said Dane, who had a fork in one hand and had stopped thinking.
+
+"I said five days. And I said I'd let you know. So hear this first. People are going to come here to kill me. Maybe this winter, maybe when I'm fifty. I'm not leaving."
+
+He put down the knife. He put down the fork.
+
+"I know," he said. "I can't fix it, and it scares me sick, and I'm not packing you another bag."
+
+"It scares me too," she said. "I hadn't told anybody that."
+
+"I'm in love with you. I was on Monday, and I've had five days to check. Do you love me?"
+
+"Yes," she said. "I love you. I have since the rock, when you opened your hand."
+
+The wave had been coming, and he'd let go so it wouldn't take her with him, and he'd gone under thinking that was the last he'd get of her, and all week she'd been walking around with this.
+
+"Can I kiss you? I'm asking."
+
+"That's two. Ask faster."
+
+She couldn't put her palms on him, so she hooked her wrists behind his neck. Her mouth tasted of onions and pepper. He'd been kissed by her in the dark, and scared, and in a hurry, and this was a kitchen with the lamp on and nothing chasing them tonight, and he wanted her so badly he had to take hold of the back of her chair. It creaked, and she laughed against his mouth, and he felt that all the way down.
+
+"What do you want, Dane?" she said, with her forehead on his.
 
 "I'll tell you on the other side. When nobody's paying me to stand here."
 
-The wind went round. She brought the boat's nose toward the pier, and he was down the stair to take the ropes before she'd said a word.
+At ten he was taking over from the five men guarding the cabin. At the door he stopped with his coat half on.
+
+"Can I leave the bag? I could throw it for you, with your hands like that."
+
+"That's three. Yes."
+
+He went down the hill with seven chops in a dish towel, feeding porches, and by the bottom of the road he was whistling.
 
 * * *
 
-Dane Reyes had the ham in the town-office oven by three, because that was the one thing on Cutter he could still fix.
+The first of the three lamps on the pier went out at nine on Sunday night, over the head of the father who'd buried a son.
 
-The kitchen smelled of cloves. Ned and the kid were behind the shut back-room door. He wore Russ's flannel shirt, short in the arms, because what was left of his own was round her hands.
+Dane had sent the other guards home at dusk, when the water went flat. "You saw her land it," he'd told them. "It's not going anywhere till Tuesday." Anything twenty people knew, Mercer would hear. This one had stayed, with his shotgun, looking at the kid's window. Dane stood in the way.
 
-Beth sat on the counter by the sink and held out her hands. He unwound the brown strips, put clean ones across her palms and wound black electrical tape over them. She opened and closed her hands for him without being asked. That morning she had called the ferry board and asked for the boat tonight.
+Joan came down from the ferry office, where the switches were, and took the man by the arm. "Come on, dear. You've not eaten." She walked him to the road.
 
-He pulled the curtain on the one light under the point.
+"Next one at half past," Dane told her, when she came back. "The last one when we go. Ten."
 
-Beth got down off the counter and stood in the doorway where Russ and Tess could see her.
+"Ten," said Joan, and went in to her switches and her radio. From the water, an island going to bed.
 
-"Russ. Tess. He's going to ask me something, and I'm going to say yes. I'm telling you myself, so nobody ever says it for me."
+"I hate this," Dane said to Beth. "I'd tell nobody. We told three people a house, and it burned."
 
-Tess's eyes came up off the desk to Beth's face and stayed there.
+"I told them," she said. "I won't lie to their faces now, either. The ropes won't throw themselves. If I'm wrong, it's my doing."
 
-"You just told them the answer," Dane said. "I had a whole speech."
+Walt was on his knees at the back post with a kettle, thawing the ropes out of the ice, the co-op's radio clipped to his coat. "Ten," he said. "I'll need all of it."
 
-"Ask anyway. Even when you're sure."
+The fire truck stopped by the pier with its headlights off, its radio glowing on the dash and Tess steering with one hand. It would take her an hour to get the lamp to the point like that. "Ten, Marshal," she said through the window, and crept on.
 
-He set the roll of tape down on the counter. "Can I kiss you? I'm asking."
-
-"Yes." She stayed where she was. "And what you said to me at the lighthouse. Yes to that too. I love you. I have since the rock, when you opened your hand."
-
-Dane didn't move. On the couch Russ set his glass down.
-
-"Come here," she said.
-
-He went. She couldn't put her palms on him, so she hooked her wrists over his shoulders and held her taped hands up behind his neck. He kept his own hands at her waist, clear of her palms. She kissed him slowly, after four days of not, and Russ was watching, and some part of him went on working out how this would sound in a courtroom, and then it quit. There was her mouth and her name, and nothing else.
-
-Tess stood with the shotgun. "Whitcomb. I'll be on the steps. Somebody ought to watch the harbor." She went out past Beth without a look, and the door shut hard.
-
-Beth watched it shut over his shoulder. She didn't let go of him.
-
-From the couch Russ said, "Well."
+Russ lay on his couch with the big radio at his elbow and the telephone on his chest, writing a list. At ten he had to ring every porch, before somebody's aunt heard an engine in the dark and shot at it. "Ten," he said, and gave Dane his old handheld radio.
 
 * * *
 
-By eight it was full dark, and Dane Reyes lay under the bait truck with her flashlight in the cold smell of old herring, looking for a man or anything left behind.
+In the cabin Dane was tying a life jacket on the kid.
 
-Up behind the back wheel, taped to the frame, he found a cheap phone in a plastic bag, switched on.
+"Why've I got to go?"
 
-The bag was dry and the battery near full. Friday night's spray had iced everything else on this deck. Tess had watched the harbor from the store steps all Saturday, and nothing came in by water. The ferry sat empty all that day while he held the light for her at the co-op vise.
+Dane nodded at the dark end of the pier. "You saw him looking at you. You want to be here in the morning when I'm not?"
 
-He had missed that one. So it was somebody on Cutter.
+The kid held out his hands for the rope.
 
-He took it up to Beth. "It shows the boat off the point where we are. Can I switch it off?"
+"Ten, then," said Ned. "High water's at nine. It's when I'd go."
 
-"When the last line comes off," Beth said.
+Nobody had told him. Dane's hands stopped on the knot.
 
-"When it goes dead, they'll know we're moving."
+"I want you by the wheel," Beth told Ned. "You hear breaking water before anybody sees it."
 
-"Then we go dark. Let them find us by ear."
+"There's something you need first, Bethie. That lawyer always asks me the weather. It's a sign. I gave it to Mercer, in the water. Foul means you're staying. Clearing means you're going."
 
-Tess couldn't nurse Russ and guard two men, so both crossed. Ned looked down at his life jacket as if it were somebody else's. The kid went into fresh ties over his life jacket, and one more to a bench leg. Dane clipped Russ's handheld radio to his coat.
+Beth had missed the noon call. She looked at Dane, who'd sat through it.
 
-At the hatch Beth ran her thumb along the rod to its second bright mark. "If it sticks, I'll feel it first."
+"What did he ask?"
 
-At the wheel she asked for Ned beside her, because he heard breaking water before anybody saw it.
+"The weather," said Dane. "Ned said it'd blow till Tuesday. I kept waiting for Sloan to ask about the wheel, and he never did."
 
-"He's the man who sold you to them," Dane said.
+"So you told him I'm staying," she said to Ned.
 
-"If he stays below, he's an arm's length from the kid."
+"I did."
 
-"Your call." He moved one of Ned's cuffs to the rail by her left hand and dropped the key in her coat pocket.
+"Or foul means she's going," said Dane, "and you've told him that."
 
-"We go at ten," she said. "An hour after high water, while there's still water over the rocks."
+"It might," said Ned. "You've only got me."
 
-"Do we go?" he said.
+"Then we go now," Dane told Beth.
 
-"Go. If it comes at us, I run inside the ledges, close in to the point."
+"Before ten we'd hit the wreckage the tide's still dragging out. By half past there's too little water on the rocks."
 
-Every light aboard went off at her word.
+"He'll be eight inches from the wheel," said Dane.
 
-His hand went to the cabin light switch out of habit.
+"I know where he'll be."
 
-"Touch that and you swim."
+"Then it's your call."
 
-At ten Tess threw off the lines, and as the last one came free Dane switched the phone off. Beth took the ferry out by feel.
+She faced Ned. "If they see us go, your boy pays for it."
 
-At the mouth she slowed. White water broke loud on both sides, and Ned turned his head toward it, listening.
+"He pays at two o'clock Monday anyhow. Nobody'll need him after that. I can count."
 
-Then, under their own engine, Dane heard a bigger engine come up out of the dark off the point.
+Beth kept her eyes on the old man, to see if he'd look away. Dane looked at his watch. Twenty past nine. Ned didn't look away.
 
-Her taped hands stayed where they were on the wheel. "Tell me where it is."
+Up in the dark wheelhouse Dane stood the kid's rifle in the far corner, out of both prisoners' reach. He cuffed Ned to the rail and put Ned's phone on the shelf by the wheel, switched on. The second lamp went out on the pier. He held the cuff key up to Beth on a loop of twine.
 
-Dane took the rifle to the back window.
+"You can't work a pocket with those hands. Can I?"
 
-# Chapter Fifteen: Inside the Ledges
+She bent her head. He tied it at the back of her neck, and took longer over the knot than it needed.
 
-The boat showing one light came up on them fast, and Beth Calloway knew in the first minute that she couldn't outrun it.
+"That's a good knot," she said, not moving.
 
-Half past ten, and the harbor mouth was half a mile behind them. Pruett lay ahead across the bay, five hours off at this crawl, maybe six. On her left the island's point ran out into the bay, a long black arm of land with the ledges along it. At ten tomorrow morning she went in to the grand jury in Portland.
+"I'm being thorough."
 
-The light swung out from behind and came up on her right, close, its engine bigger than her own. A fishing boat twice as fast as the ferry, with men on its deck in its own light.
+"Put the boy where Ned can see him," said Beth.
 
-It had found them by ear. She put every light aboard back on.
+* * *
+
+At ten the last lamp went out, and Walt threw off the ropes, and all up the harbor road, one after another, telephones began to ring.
+
+Beth switched on the two radios, the Coast Guard's and the island's, and took the ferry out with no lights on. There was a moon up there somewhere, and none of it was getting through. Mercer's one light shone behind the point. Past the harbor mouth sat one white light, the Coast Guard, under orders not to touch Mercer till she was across, or Danny was dead.
+
+"Left a touch," said Ned, listening.
+
+She went left, and then they were through, and Dane, with his hand flat on her back, felt her breathe out.
+
+The Coast Guard's radio screamed. A man was yelling: a fishing boat going down off the north end, six men aboard. The Coast Guard cut in, plain. "Ferry, we've got to take that. Hold where you are."
+
+The white light swung north and went. Dane would have gone too.
+
+Then the other radio clicked, the one only the island used. It was the voice that had been drowning a minute ago, and it wasn't hurrying.
+
+"Ten o'clock, Captain. Right on time."
+
+It was Mercer, talking to Beth. Nobody was drowning. He'd sent the Coast Guard away, and he knew the hour. Somebody had told him. Dane's hand closed on the back of her coat.
+
+He looked back. Mercer's one light was out, and a big dark shape was sliding across the harbor mouth. They couldn't go back.
+
+Beth turned her head and looked at Ned. His free hand lay on the rail, eight inches from her wheel.
+
+"That wasn't me, Bethie," he said.
+
+
+# Chapter Fourteen: Inside the Ledges
+
+**Beth**
+
+The big boat put its one light back on and came after them, and Beth Calloway knew in the first minute that she couldn't outrun it.
+
+It was a quarter past ten. The big boat was between her and the harbor. Any other night Pruett was an hour off. On a patched wheel, creeping the long way round the point, it was five, maybe six. On her left the island's point ran out into the bay, a long black arm of land with the ledges along it, the rocks just under the water.
+
+There was nothing left to hide, so she put on every light but the one over the upper deck, where Dane was going.
 
 The side window on her right broke.
 
-Glass came in over her shoulder and down her collar, and the cold poured in after it. Below and behind her, the passenger cabin windows went too. At the rail by her left hand Ned went down on one knee, his cuffed arm stretched up to the steel. She had never been shot at on her own boat. Her hands wanted to let go of the wheel and cover her head. She kept them on the wheel.
+Glass came in over her shoulder and down her collar, and the cold poured in after it. Ned went down on one knee, his cuffed arm stretched up to the rail. On the step the kid had glass in his hair.
 
-Dane was already at the wheelhouse door with the rifle.
+"I'm in here too!" he yelled.
 
-"I'm going up top. Say go."
+Her hands wanted to let go of the wheel and cover her head. She kept them on the wheel.
 
-Another shot hit the wall beside her while he waited.
+Dane took the kid's rifle from the far corner. He switched on Russ's handheld radio. "Russ says this battery's older than he is." He nodded at Ned's phone, on the shelf by the wheel. "If that rings, shout for me. I'm going up top. Say go."
+
+Another shot hit the wall.
 
 "Go."
 
 He went.
 
-The ferry's radio speaker crackled over the engine, and his voice came out of it from the upper deck, the open roof behind her, thin and close.
+Two radios hung over the wheel, the Coast Guard's and the island's, and his voice came out of the island's.
 
-"I'm up. I'm at the back rail. It's behind you on your right, about as far off as the length of the pier. Coming up."
+"I'm up. I'm at the back rail. It's behind you on your right. Coming up."
 
-She found the handset with one hand. "Keep talking."
+"Keep talking," she said.
 
-"I'm still talking, so I'm still fine," Dane said. "Keep it straight."
+"I'm still talking, so I'm still fine. Keep it straight. I'm going to shoot at it. Don't look at my form."
 
-Between his words she listened for his breath on the radio, and it was there.
+The rifle cracked above her, three times. The light dropped back.
 
-"I'm going to shoot at it. Don't look at my form."
+"It's coming again," he said. "Faster."
 
-The rifle cracked behind her, three times. The one light swung away and dropped back.
+She grabbed the other radio, the Coast Guard's. "Mayday, mayday, mayday. This is the Cutter Island ferry, off the point toward Pruett. We're being fired on. Four of us aboard. That call was him. There's nobody sinking."
 
-"It's dropping back," Dane said. "It's a long way behind now."
+"Understood, ferry," a plain voice said. "We've got six men reported in the water."
 
-"Good," she said.
+"There aren't six men."
 
-"It's coming again. Faster."
+"We can't leave till we've looked. We'll come as fast as we can after. Call it an hour."
 
-If the ferry went on the rocks tonight, in this sea, everyone ashore would say the storm had done it. She couldn't turn back. The big boat sat between her and the harbor mouth.
+Mercer had made the six men up, and they had cost her the only help there was. She could have crossed on that Coast Guard boat, only Mercer never took his eyes off it, and if he'd seen her step aboard, Danny was dead.
 
-She keyed the handset again.
+The island's radio clicked. "They're very thorough," a man said.
 
-"Mayday, mayday, mayday. This is the Cutter Island ferry, off the point toward Pruett. We're being fired on. Four of us aboard."
+She knew that voice. It had stood over her in the ice room and said "Come June."
 
-A woman's voice came back from the Coast Guard, far off and plain. They were coming. About an hour.
+"You'd have done better to stay dead, Captain," said Mercer, in no hurry. "I'd got used to it. And there you are with a mended wheel. Days, it's been mended. I only heard tonight."
 
-Then a man's voice came on the same air from the big boat, calm and close.
+Tonight. So somebody on Cutter had told him tonight. She had no time to think about who.
 
-"Captain, they're an hour out. Stop your engine and we'll take you and the boy. The rest of you go home."
+"Beth, don't answer him," Dane said. "I'll do the talking."
 
-She knew the voice. Mercer: the gray beard, and the gold tooth when he smiled on the town office step.
+"You talk a lot, Marshal," said Mercer.
 
-Every boat at sea could hear the ferry's radio. On Thursday Tess's call for Russ had told them all there was a boy in ties at the town office, and now they had the hour too. Down in the passenger cabin the speaker over the kid's bench carried every word. Up at the town office Tess would be hearing it all. She didn't come on.
+"Everybody says so. Right side again. It's between you and Pruett, and it's closing."
 
-"Beth, don't answer him," Dane said, as if nobody else were listening. "I'll do the talking."
-
-Mercer said, "You talk a lot, Marshal."
-
-"Everybody says so," Dane said. "Right side again. It's between you and Pruett, and it's closing."
-
-Each time she bent left, away from it, it followed. It was pushing her toward the point. It wanted her on the rocks.
-
-She turned the wheel toward the point. The dark shape of the land came up on her left, with white water breaking between her and it.
+Each time she bent left, away from it, it followed. It was pushing her toward the point, because it wanted her on the rocks.
 
 * * *
 
-"It's behind you on your right. Close," Dane said. "It's keeping you on the rocks."
+It took Mercer the best part of an hour to push her down the point, and at the end of it the Coast Guard was still looking for six men who were never there. The sea boomed on the rocks, and every boom came up through the wheel into her hands.
 
-Beth held the ferry along the outside of the white water. The sea boomed on the rocks through the broken window, and every boom came up through the wheel into her hands.
+The island's radio clicked.
 
-The ledges ran on out along the point for a mile. Close in to the shore, inside them, there was one narrow way, and it was the pencil line her father, Alton, had drawn on her pantry door. A boat that didn't know it would be on the rocks in a boat's length.
+"Ned," said Mercer. "No need to answer. Your boy's awake. Put it on the rocks and he's home for breakfast."
 
-The tide had only just turned. There was water enough in there for the ferry, only just.
+Ned looked at the wheel, and she saw him look. He was eight inches from it with one hand free, and one pull would do it. She couldn't stop him, with these hands. The free hand opened. It came up off the rail.
 
-The big boat couldn't live in there. If it saw her go in on purpose, it would sit off the far end and wait. She needed it close behind her, following her lights, when she turned.
+"Beth," Dane said. "Do you want me down there?"
 
-She keyed the handset.
+"No."
 
-"Dane. You still owe me an answer."
+The hand went past the wheel and pointed into the dark.
 
-"On the other side," Dane said. "When nobody's paying me to stand here. Get us there."
+"White water on your left, Bethie."
 
-She needed him talking, because his talking meant he was alive. She didn't care who heard.
+Getting clear of it meant turning toward Mercer, and if Ned was lying he was putting her under that boat's nose. She turned. A second later the sea stood up white on her left, where they would have been.
 
-A burst of shots came out of the dark behind her and rang off the wall and the ladder.
+Ned had been right, and she was ashamed, and she was still frightened, because he hadn't given Mercer an answer.
 
-"Beth," Dane said. "Can I tell them about the steering?"
+Somewhere ahead there was one gap in that white water. Her father, Alton, had drawn it on her pantry door, a pencil line going in between two rocks. The ferry would fit. The big boat sat twice as deep, and it would hit. She needed it right behind her when she turned, and thinking she was helpless.
 
-The steering was fine. All the way out she had waited for the wheel to go heavy under her skinned palms, as it had on Friday night, and it had turned true every time. He knew that. He had never once lied to her, so the lie was for them.
+She picked up the island's radio. "Dane. You still owe me an answer."
 
-"Tell them."
+"On the other side. When nobody's paying me to stand here. Get us there."
+
+She wanted him talking, because his talking meant he was alive.
+
+"Beth," he said. "Can I tell them about the steering?"
+
+The steering was fine. But Mercer was listening, and he knew that wheel was only mended, and a mended thing breaks. Dane had never once lied to her, so this lie was for Mercer.
+
+She pressed the button again. "Tell them."
 
 "The steering's gone," Dane said.
 
-She let the wheel go loose in her hands. The ferry swung side-on to the sea, and its nose came round to the left, toward the white water.
+She let the wheel go loose in her hands. The ferry swung, and its nose came round toward the white water.
 
 "It's coming in fast," Dane said. "Behind you. Close. Closer."
 
-Mercer came over the speaker. "Captain, shut your engine off. We'll come alongside and take you off before you hit. I want you where I can count you."
+"Captain, shut your engine off," said Mercer. "We'll come alongside and take you off before you hit. I want you where I can count you."
 
-At the rail, Ned said, "Kind of them."
+"Kind of them," Ned said.
 
-The white water was right off her left hand now, and the gap was coming. She didn't turn her head.
-
-"Ned. Is this the gap?"
+"Ned," said Beth. "Is this the gap?"
 
 "Alton's way. You've seen it on the door."
 
@@ -3258,15 +3374,15 @@ The white water was right off her left hand now, and the gap was coming. She did
 
 She put the wheel over hard toward the shore.
 
-The radio clicked, and Tess's voice came out of the speaker. "Marshal. Truck's on the point. Light's on you."
+The island's radio clicked. "I see you, Marshal."
 
-A white light came on along the shore of the point and lay across the rocks ahead of her. Tess must have started the fire truck out the point road at the first shot. Half an hour by truck.
+It was Tess, speaking to Dane and still not to Beth, and saying no more than that, because Mercer could hear. The fire truck's white light came on along the shore and lay across the rocks ahead.
 
 In the light Beth saw the gap: two rocks standing up like the posts of a doorway, white water breaking on both sides of them, and black water between, hardly wider than her boat.
 
-The ferry went in between them on her father's line, and the white water broke on both sides of its nose.
+The ferry went in between them on her father's line. Then the light lifted over her roof and went straight into the big boat's windows.
 
-Dane's voice came out of the speaker. "It's turning in after you. It's right behind you." A pause. "It's very big."
+"It's turning in after you," Dane said. "It's right behind you." A pause. "It's very big."
 
 Then shots, a long burst, at the upper deck behind her. "It's—" Dane's voice said, and stopped in the middle of the word.
 
@@ -3274,31 +3390,19 @@ The radio hissed and said nothing.
 
 Behind her, steel hit rock.
 
-She felt it through the deck before she heard it: a long grinding crash, and the big engine screaming. The one light swung up and away.
-
-For one second, through the broken side window, she saw Mercer in his own deck light behind his own glass: the gray beard, the open mouth.
+She felt it through the deck before she heard it: a long grinding crash, and the big engine screaming. The big boat's one light swung up and away. For one second, through the broken window, she saw Mercer in the white light behind his own glass: the gray beard, the open mouth, one arm up across his eyes.
 
 "It's on the rock beside the gap," Ned said.
 
-It had come in blind on her lights, onto water deep enough for the ferry. The big boat drew twice as much.
+Mercer had come in blinded, too close to stop, in a boat that sat too deep. It backed off and limped away into the dark, low in the water, with a hole in its side.
 
-The engine screamed again, and the light backed off the rock. It turned and limped off into the dark, holed and low in the water. It didn't sink.
+The island's radio hissed. It could easily be Russ's old battery.
 
-"Nobody's in the water," Ned said. "I'd hear them."
+Then the last turn, past one rock standing alone, and if she let go now everyone aboard went on the rocks, and Dane with them, and she brought the wheel back in hard on her torn palms, and the ferry's side slid past the stones so close she could hear the sea sucking at them.
 
-Inside, the shore ran close on her left, black rock wet in Tess's light. She brought the ferry in along it until she could see the weed on the rocks, and held it there, with the rocks breaking white on her other side.
+They came out past the end of the point into open water.
 
-Ahead a ledge reached out from the shore, long and black, the sea pouring off it, where the pencil bent away from the land. She turned out round it.
-
-"Both sides now," Ned said. "Hold it."
-
-Then the last turn, the tightest, where the pencil nearly touched the shore: one rock standing alone in Tess's light, and a slot of black water between it and the land. If she let go now, everyone aboard went on the rocks, and Dane with them.
-
-She brought the wheel back in hard, and the ferry's side slid past the shore rocks so close she could hear the sea sucking at them.
-
-The white water fell behind on both sides. The ferry came out past the end of the point into open water.
-
-Beth keyed the handset.
+Beth picked up the island's radio.
 
 "Dane."
 
@@ -3306,29 +3410,45 @@ The speaker hissed. Nothing.
 
 * * *
 
-Beth took the cuff key out of her coat pocket.
+Beth hooked the cuff key, on its twine, off over her head with her wrist.
 
-They were clear of the rocks. Ned was the only other hand aboard who could hold the boat.
+"You're leaving him with it?" the kid said.
 
-She unlocked the cuff from the rail, left it hanging open from his wrist, and left him free at her wheel.
+"Can you steer?"
+
+"No."
+
+She got the key into the cuff with two fingers and bent to turn it with her teeth. It was slow enough that she could have changed her mind.
+
+"That knife was to cut the kid's sleeve," Ned said. "The scissors were rusted shut. Do you believe me?"
+
+If she was wrong about him, he could have them all on the rocks before she was off the ladder.
+
+"Yes," she said round the key, and turned it.
+
+She left the cuff hanging open from his wrist and put the twine back over her head.
+
+"You heard what he offered me," Ned said.
+
+"I heard."
 
 "I've got it, Bethie. Go."
 
 He took the wheel where he had stood for thirty years. She went.
 
-The ladder was iced, and her taped palms burned on every rung. The wind on the upper deck hit her full in the face. Empty brass rolled by the rail. Dane lay on his back beside it with the rifle at his side and Russ's radio still in his hand. A bullet had opened a line along his ribs, and Russ's flannel shirt was soaked dark down one side. His eyes were open.
+Halfway up the iced ladder she remembered the phone. It was on the shelf by his hand, showing one bar. Dane had been quiet for four minutes. She went on up.
+
+The wind up top hit her full in the face. Empty bullet cases rolled by the rail. Dane lay on his back beside it with Russ's radio still in his hand. A bullet had opened a line along his left ribs, and Russ's flannel shirt was soaked dark. His eyes were open.
 
 "You left the wheel," he said.
 
 "You stopped talking."
 
-"I got shot. I'll start again in a minute."
-
-"Who's got the boat?"
+"I got shot. I'll start again in a minute." He looked past her at the ladder. "Who's got the boat?"
 
 "Ned."
 
-The first-aid box by the ladder was empty. She pulled off her black knit hat, folded it and pressed it into his side with both taped palms. They hurt. She pressed harder.
+She pulled off her black knit hat, folded it and pressed it into his side with both taped palms. They hurt.
 
 The hat went dark under her hands. They would not come off him.
 
@@ -3340,351 +3460,463 @@ The hat went dark under her hands. They would not come off him.
 
 "Yes."
 
-Blue and white lights came across the water from the mainland, an hour after her call. A Coast Guard boat swung wide of them and went on after the one light, far off now, low in the water and crawling in along the rocks.
+She bent down, with her hands where they were, and kissed him. He tasted of salt and gunsmoke. She'd meant it to be quick, and his cold mouth was getting warm under hers, and she wanted Pruett, and the other side of it, and him with nobody paying him, and she wanted it so much that she forgot to listen.
 
-Then its one light went out, and the snow came down between them. No cutter would follow it in among those rocks in the dark.
+Below her, the phone rang.
 
-Dane got an elbow under himself. "Can I lean on you?"
+It stopped. It rang again. The engine slowed, and the ferry began to turn back toward the rocks. That was all Mercer had asked him for.
 
-"Yes."
+"Go," Dane said.
 
-She sat him up against the rail at the head of the ladder, where he could see down through the door to her wheel.
+"I can't."
 
-"I want them where I can see them."
+If she lifted her hands, he bled. She shut her eyes and pressed.
 
-"Stay here. I'll bring them up."
-
-She took Ned's knife off Dane's belt, left him the rifle across his knees and went down the iced ladder alone to where Ned had her boat.
+Then the wind dropped off her back. Ned had slowed the boat and turned it until the wheelhouse stood between her and the weather, so that she could work.
 
 * * *
 
-Beth cut the kid's tie off the bench leg with Ned's knife and brought him up the steel stair a little after midnight, his wrists still tied in front of him over his life jacket. There was glass in his hair. She sat him in the wheelhouse doorway under the ladder, where Dane could see him.
+"Give me that," Dane said, when the blood had slowed. "I can hold a hat."
 
-She took the wheel back from Ned. It was warm from his hands.
+Beth went down the ladder. Ned had both hands on the wheel, and the phone was ringing, buzzing itself along the shelf.
 
-"Your marshal?" Ned said.
+"That's six times," the kid said. "The lawyer's not even waiting for the hour. And the old man won't pick it up."
 
-"Talking."
+"If I pick it up, I'll do it," Ned said. "I can't see you up there. So I haven't picked it up."
 
-Ned stepped back from the wheel to the rail. He took the open cuff hanging from his wrist and closed it round the rail. Nobody had asked him. The click was the only sound he made.
+He thought every ring was killing his son, and he had stood here and let it ring.
 
-The kid talked up the ladder to Dane, fast.
+She went and stood between him and the glass.
 
-"That man on the radio would've put me over the side with her. It was Cole. Through Cole's lawyer. The lawyer paid me. He met me himself, in Portland, in his car, behind the bus station. He gave me the phone and two thousand cash. Cole had me take her picture off the store board in September, so I'd know the girl on the boat." He took a breath. "The man on the radio. Mercer. That's his boat. It brings the stuff in from offshore. I want that written down."
+"Now you can see me," she said. "Pick it up."
 
-Dane typed it into his phone one-handed, in full sentences, with periods.
+He picked it up, and he watched her the whole time.
 
-"Her word puts Cole in that room," he said from the top of the ladder. "Yours puts his lawyer in it with him."
+"There you are, Captain." It was Sloan, soft and kind, and she was close enough to hear every word. "I've been worried. Our friend on the boat doesn't answer me."
 
-Beth watched the dark ahead. At the rail, Ned shut his eyes.
+"We're on the rocks," Ned whispered. "Steering went. She'll not see Portland tomorrow."
 
-Once before Pruett she freed Ned onto the wheel and went up. The hat had soaked through. She pressed it back in with both palms until Dane said she was fussing. When she came down, Ned put his cuff back on the rail himself.
+"You told me it would blow till Tuesday."
 
-A little before four the lights of Pruett came up out of the dark. She brought the ferry in against the pier slowly, on the first try. She had never landed it at Pruett before.
+"At noon I thought it would. They never told me they were sailing till they had me aboard."
 
-Deputies came aboard out of the police lights, in jackets that said what they were. The first thing a deputy took was Dane's gun. Dane handed it down the ladder himself, butt first. It went into one bag with the kid's rifle, the kid's pistol from Dane's belt, Ned's knife and the planted phone. Two deputies carried Dane down the ladder on a stretcher.
+"And how do you come to be on the telephone?"
 
-A deputy took the key from Beth and freed Ned from the rail. He closed the open cuff on Ned's other wrist, so both were on, and they led him off in Russ's cuffs. At the top of the ramp he looked back once and lifted his cuffed hands. Beth didn't lift hers.
+"Marshal's shot. She's up top with him. I've got a minute, maybe."
 
-The kid went separately, between two deputies, still talking.
+Beth stood a foot from his face, on a boat that steered.
 
-Snow lay on the planks. The ambulance for Maine Medical Center stood at the head of the pier with its back doors open and light coming out of them. Beth kept her hand on the edge of the stretcher all the way up.
+"They'll come for us when it's light," Ned said, "and they'll sit me down and ask me things."
 
-At the doors he turned his head to her.
+"And what will you say?" asked Sloan.
 
-"Ten o'clock. Will you go in without me?"
+"I'd know better if I'd heard my boy. So you put him on."
 
-If she said yes, she walked into that room alone, with Cole's people knowing her face and him in a hospital bed.
+Sloan was quiet. He needed Ned grateful when the police came.
+
+"One minute, then," said Sloan. "Don't upset him."
+
+There was a click, and a different hum.
+
+"Dad? It's the middle of the night."
+
+"Are you eating, son?"
+
+"Am I eating." Danny laughed, and his voice shook. "It's all fudge, Dad. The guy runs out for it in his slippers. I'm going to lose my teeth. When can I come home?"
+
+"You mind your teeth," said Ned.
+
+"There now," said Sloan. "He's got his appetite."
+
+Sloan had heard an old man fussing over a boy's supper. Beth had heard that a man could fetch fudge in his slippers, in the snow, and she kept her face still. On the step the kid had both tied hands over his mouth. The line went dead.
+
+Then she was at the foot of the ladder, shouting. "The boot! Your fudge shop! He's over the road from it!"
+
+* * *
+
+Overhead Dane started to laugh, and it hurt him, and then Beth heard him on his own phone.
+
+"Route 1. The motel across from a twelve-foot boot." He waited. "Yes, a boot."
+
+Six police had been going desk to desk on that road since Wednesday, and somebody at a desk had lied to them. Now they could knock on every door of one motel.
+
+It took them eleven minutes. Beth had the wheel, and Ned had the rail, and he never took his eyes off the ladder. She kept off the island's radio, because somebody on Cutter had told Mercer the hour.
+
+"Ned," Dane called down. "They've got him. He's asking if he can bring the fudge."
+
+Ned's knees went. He sat on the floor, an old man holding the bottom of the rail. Beth's own eyes stung, and she was angry that they did.
+
+Blue and white lights came across the water at last. "Ferry, we can't lift a man across in this sea," the plain voice said on the Coast Guard's radio. "Is he breathing?"
+
+"He's talking," said Beth.
+
+"Then keep going. There's an ambulance on the pier."
+
+The lights went on after the big boat, and lost it among the far rocks.
+
+After a while Ned got up. He found the open cuff hanging from his wrist and closed it round the rail himself. Nobody had asked him to, and Beth didn't say anything when it clicked shut.
+
+* * *
+
+Once more on the way Ned took the wheel while Beth went up and pressed the hat back, until Dane said she was fussing.
+
+A little before four the lights of Pruett came up. She brought the ferry in against the pier slowly, on the first try.
+
+Deputies came aboard. Dane handed his gun down the ladder himself, handle first, and two of them carried him down after it on a stretcher.
+
+Another deputy took the key on its twine from Beth, freed Ned from the rail and closed the open cuff on his other wrist. At the top of the ramp Ned looked back once and lifted his cuffed hands. Beth didn't lift hers. The kid went separately, still talking.
+
+Beth kept her hand on the edge of the stretcher all the way up.
+
+At the ambulance doors Dane turned his head to her.
+
+"Sloan's still loose tonight. Ten o'clock. Will you go in without me?"
+
+If she said yes, she walked in to the grand jury alone, with Sloan somewhere near and Dane in a hospital bed. Somebody on Cutter had told Mercer the hour, and could do it again, and she didn't know who.
 
 The ambulance man closed the doors.
 
-The ambulance pulled away up the pier road. A deputy held a car door open for her. She got in. It was six hours till ten.
+It pulled away. A deputy held a car door open for her, and when she got in it was six hours till ten.
 
-# Chapter Sixteen: In the Room
 
-Beth Calloway walked into the federal courthouse in borrowed shoes, with a marshal's blood still under her fingernails.
+# Chapter Fifteen: In the Room
 
-A man stepped away from the wall by the security line and into her way.
+**Beth**
 
-"Beth," he said, as if they'd met at a funeral. "I represent Cole Varney."
+Beth Calloway sat in a parked car in borrowed shoes, with a marshal's blood still under her fingernails, and looked across Federal Street at the man who had been holding Ned's son. Martin Sloan, Cole Varney's lawyer, was small and neat, in a good coat, with a paper cup of coffee. She'd only ever heard him.
 
-The lobby was warm after the street and smelled of wet wool and floor polish. The shoes were a woman deputy's, lent in the car with an envelope of witness money, because her own boots were soaked and bloody from the ladder. They pinched her heels on the stone.
+"They've sewn Reyes up, and he's complaining about the bed," said Dane's boss, beside her. "When Sloan sees you alive, he'll ring the man who's been holding Danny. He doesn't know we've got that man, and his phone, and Danny."
 
-"I hear the marshal's been keeping you warm."
+"So I walk past him," said Beth.
 
-That was where he had it from: Mercer, at the town office, watching Dane step in front of her.
+"Don't stop for him. I want that phone in his hand."
 
-This man could find out what street Ned Haskell's son slept on and make it sound like a kindness. Her hands started to close in their tape. She let them.
+Beth crossed the street with a woman deputy at her elbow. Sloan was blowing on his coffee. He looked up, and nothing in his face worked. Last night Ned had told him she was on the rocks. The coffee ran over his thumb, and he didn't seem to feel it.
 
-"Yes," she said. "I'll say so in there."
+Then he put the face back.
 
-He smiled, polite, and opened his mouth for the next thing.
+"Ms. Calloway. You made it. I am glad."
 
-Two deputies came off the wall by the stairs, where they'd stood since before she came in. The first one said his name, his whole name, and "You're under arrest," and they took an arm each.
+It was the voice from Ned's phone, soft and kind.
 
-The woman deputy at Beth's elbow said, "They've been waiting on him since the kid's statement came up at dawn. He walked right in anyway."
+He laid two fingers on her sleeve. "You must be so tired. Nobody would blame you if you went home."
 
-The cuffs went on behind his back. He turned his head to the deputy, still polite.
+Beth looked at the fingers until he took them away.
 
-"I'll want my coat."
-
-"You've got it on."
-
-They walked him through a door behind the security desk. Beth looked at the front glass for Dane. There was only the street and her own face.
-
-She had nothing for the tray. She walked through the metal frame, and nothing rang.
-
-The deputy pointed. "Stairs. Second floor."
-
-Beth climbed with one hand on the rail, the bad knee taking every step. Somebody on the landing was already saying her name.
+"How's the weather, Mr. Sloan?" she said, and walked on past him on her sore heels until the door shut behind her.
 
 * * *
 
-The prosecutor met Beth at the door of the room. She was a small woman with a folder under her arm, and she talked plainly.
+Inside, Beth watched Sloan through the glass.
 
-"Nobody comes in with you. No lawyer for you, nobody for him, no judge. The grand jury, me, and her, writing it down."
+"He's carrying two phones," the deputy said. "That cheap one would show on the X-ray at the door."
+
+On Thursday he'd told Beth, so kindly, that if she stayed home Danny would live. Now Sloan looked past her at the stairs. Once she was up them, nobody could get a word to her. He had a minute and a half, maybe, to have Danny hurt and come back and tell her.
+
+He looked at the two guards on the front steps, set his coffee down on the pavement, and walked fast round the corner of the building, where they couldn't see him.
+
+Beth got to the side window past the guard's desk. Along the outside wall, on a bench, a man was reading a newspaper, with his free hand on the shoulder of somebody asleep beside him under a blanket, head and all.
+
+"That's Danny under there," the deputy said. "We told him no three times. He said he'd be the one to answer. The man with the newspaper is ours, and he's not letting go of him."
+
+Sloan saw the bench and stopped. Any other morning, Beth thought, he'd have gone and found another corner. Then he turned his back on them and took a cheap phone out of the good coat.
+
+Somewhere up the hill a clock began to strike nine. Sloan always rang on the stroke.
+
+The blanket rang.
+
+It came down off a thin young man with Ned Haskell's big hands and a phone in one of them. She'd been told he was alive, and she still had to lean on the sill.
+
+She couldn't hear him through the glass. She watched his mouth make the words.
+
+*She came,* Danny said into the phone. He lifted his other hand and pointed straight at her. *She's right there.*
+
+Sloan had that voice in his ear, and he had it behind him, too. His shoulders went first. He turned round slowly and looked at Danny, and then along Danny's arm to the window, and Beth put her taped hand flat on the glass where he could see it.
+
+His thumb was still hunting for the button to shut the phone off when the man with the newspaper took it away from him.
+
+They brought him in past her in handcuffs. He had his face back, nearly. One corner of the mouth wouldn't stay where he put it.
+
+"Ms. Calloway," he said gently. "I'm afraid there's been a misunderstanding."
+
+Beth laid two taped fingers on his sleeve, where he'd laid his on hers, and everybody stopped.
+
+"You told Ned you'd like to be sure about the young lady," she said. "I was a foot from the phone. Are you sure now?"
+
+He opened his mouth. All those calls, and he'd always had something kind to say, and she watched him look for it, and it wasn't there.
+
+"Thank you," Sloan told her, out of habit, and his voice broke in two, and they walked him away.
+
+* * *
+
+At ten o'clock the prosecutor, a small woman with a folder, met Beth at the jury room door.
+
+"Nobody comes in with you. No lawyer, no judge. I'd like them to hear it from somebody nobody paid."
 
 "Fine," Beth said, and went in.
 
-Tables stood in rows, with a jug of water and a window onto the street. About twenty people sat at them, every age, a man in a work jacket, a woman in a cardigan. At a little machine by the front table a woman sat with her hands ready.
+About twenty ordinary people sat in rows. If they didn't vote for a trial, Cole walked out at two. A woman at a little machine typed every word. Beth swore to tell the truth with her black-taped hand in the air.
 
-Beth put up her right hand, black tape and all, and swore to tell the truth. Then she told them.
+"Thursday the twelfth, on the last crossing, Cole Varney drove the lobster truck onto my car deck with the cooling unit off. Under the lobsters were bricks in gray tape, and one had split, and I knew the powder was fentanyl. Cole Varney sat in the cab and looked straight ahead."
 
-"Thursday the twelfth, on the last crossing, Cole Varney drove the lobster truck onto my car deck with the cooling unit off. A crate split open on the steel. Under the lobsters were bricks in gray tape, and one was split, and I knew the powder was fentanyl. A man in a black hoodie shoved the bricks back in, and then he watched me from the deck the whole way over. Cole Varney sat in the cab and looked straight ahead."
-
-Her voice sounded smaller in here than it did on her deck. The typing went along under it and stopped each time she stopped.
-
-"Cole Varney's lawyers will raise this at a trial," the prosecutor told the jurors, "so I'd like you to hear it from her first. The marshals kept Deputy Reyes on Ms. Calloway until the ferry landed. At six this morning he was taken off her protection. He'll answer for that to his office, and to Cole Varney's lawyers at trial, under oath."
-
-He had said it first, into his boss's phone on Saturday, and this was the bill.
-
-The prosecutor turned to Beth. "Are you in a relationship with the deputy marshal who protected you?"
+"You'll want this from her before Varney's lawyers tell you," the prosecutor said to the rows. "Deputy Reyes was taken off her at six this morning. He'll answer for it at the trial, under oath." She turned to Beth. "Are you in a relationship with the deputy marshal who protected you?"
 
 "Yes."
+
+She thought of him on a cold roof, talking so she'd know he was there, and didn't look down.
 
 "Does that change anything you saw?"
 
-"No. I saw it six hours before I ever met him." The typing caught up and stopped. "I've never told a room full of strangers who I sleep with. I'm telling you."
+"No. I saw it six hours before I ever met him. I've never told a room full of strangers who I sleep with. I'm telling you."
 
-The prosecutor didn't look surprised.
-
-In the second row the man in the work jacket put up his hand.
-
-"Did he ever tell you what to say?"
+A man in a work jacket raised his hand. "Did he ever tell you what to say?"
 
 "He tried telling me what to do once," Beth said. "It didn't take."
 
-A few people at the tables laughed. The woman at the machine laughed too.
-
-"I saw it," Beth said.
-
-The prosecutor closed the folder. "They'll decide after you leave. Nobody will tell you in the hall. If they vote to send him to trial, there'll be a trial in the spring, and you'll tell all of this again with Cole Varney in the room."
-
-"Then I'll tell it again."
-
-The prosecutor kept her an hour in a side room after, in case the jurors had a question. None came. Then she put her head round the door.
-
-"Ned Haskell's in the county jail. He's asked for a lawyer of his own. His son's in a clinic here in Portland, safe."
-
-Beth looked at the black tape on her hands. "Good," she said. "For the boy."
-
-She went out the way she'd come, down the stairs. At the corner door a deputy held it open for her and stood aside. She went out into the cold and the daylight.
-
-Across Federal Street, on a bench in the park, sat a man in a hospital sweatshirt. He was supposed to be in a hospital bed.
+The woman at the machine laughed, and then she had to type it.
 
 * * *
 
-Dane Reyes watched her come out of the courthouse and cross Federal Street against the light, in shoes that didn't fit.
+Beth had her hand on the stair rail, thinking it was over, when she heard handcuffs coming up.
 
-The stitches along his left ribs pulled under the dressing, and the cold of the slats came through the sweatshirt and found every one. His hip felt light without the gun.
+The cuffs were on Ned. His lawyer was walking backward in front of him.
 
-If he'd stood in that hallway, Cole's side could tell a jury in the spring that a marshal walked her to the door. From this bench anybody could see he wasn't with her. Once she'd said it under oath, it didn't matter who saw them.
+"Mr. Haskell, if you say it in there, you go to prison for it. Nobody's asked you to."
 
-His boss had texted four minutes ago.
+"No," said Ned. "I asked."
 
-*Voted to send him to trial. He stays in. Lawyer's downstairs in a cell. Tell her.*
+He'd asked twice, and the jurors had voted to hear him. Beth could swear to one truck. Ned could swear that Cole had paid him for two years to bring the trucks over at night.
 
-Under it sat the one from six that morning. *You're off her detail. Maine still wants you. Desk.*
+Danny was on the bench by the wall with the blanket round his shoulders, and Ned stopped. He looked at his son, all the way down and all the way up.
 
-Beth sat down on his right, the side away from the stitches, and put her shoulder against his.
+"You've been eating," he said.
 
-"You never answered me," he said.
+"Dad," said Danny, and couldn't do any more. Ned's hands came up as far as the cuffs let them, and then went down again.
 
-"I went in. They asked about you, and I said yes. Then a man in a work jacket asked if you ever told me what to say."
+Ned looked at Beth.
 
-"What did you tell him?"
+"Would you stand there till the door shuts?" he said. "I do better when I can see people."
 
-"That you tried once."
+He had sent a gunman to her kitchen. He had held the wheel for her twice, and turned the boat to keep the wind off her. She didn't forgive him.
 
-He shut his eyes for a second. "And?"
+"I'm standing here," she said.
 
-"They laughed."
+They took the cuffs off him at the door. He looked back once, and she was still there when the door shut.
 
-She looked at the sweatshirt. "They let you out?"
+Then she sat down by Danny.
 
-"I signed myself out. The doctor said not to."
+He held out a paper bag of fudge. Beth paid for things, always, to the penny. She took a piece without offering him a cent, and let it go soft and sweet in her cheek while she watched the door.
 
-He lifted the phone to show her. "My boss—"
+* * *
 
-She put her wrapped hand over the screen and held it there. "Not yet. I want you to answer me before that can be the reason."
+Most of an hour later, with Danny gone for water, hard shoes came down the hall with one soft pair between them.
 
-"Will you stay?" she said. "I'm asking."
+The back elevator was out, so two deputies were walking Cole Varney to meet a new lawyer. He was big and soft in a jail shirt. Six years of Thursdays, and he'd never looked her in the eye. Beth stood up.
 
-"I've looked at boats for two years because I wanted a way out of this job," he said. "I never said it straight to anybody."
+"You should have left the cooler running, Cole."
 
-His free hand started up toward her face. His side pulled when he turned, and he put the hand back on his knee and kept still.
+"Keep walking," said a deputy.
 
-"The Maine office has my papers. I want a worse boat than any I looked at, one that stays tied up where you can see it from the ferry, because I've never once known where I'd be sleeping a month from now, and I'd like to know. And I want you, every day you'll have me."
+Cole looked at the door Ned had gone through, and nearly smiled. Then he looked straight at her.
 
-She didn't move her hand.
+"You think it was just Ned?" he said.
 
-"The big boat's still out there," he said. "The Coast Guard looked all night and found nothing."
+Beth's mouth went dry. Somebody on Cutter had told Mercer the hour last night.
 
-"New Bedford," Beth said. "She testified. Then they burned her house."
+"I'm on it," said Dane's boss, from the top of the stairs. "Tell Reyes. He's outside, and he's supposed to be in bed."
 
-"They did. The lawyer's downstairs asking what he can trade, and the Coast Guard has the kid's statement. None of that makes you safe."
+Beth went down with one hand on the rail, and the borrowed shoes were slapping like flippers, and she was nearly running.
 
-She waited.
+* * *
 
-"And nobody pays me to watch your door now. Can I be the one who watches it anyway?"
+**Dane**
+
+Dane Reyes watched Beth come out of the courthouse and cross Federal Street against the light.
+
+He was so glad that he stood up without thinking, and his side sat him down.
+
+She sat on his good side and put her shoulder against his.
+
+"I asked if you'd go in there without me," he said. "You never answered."
+
+"I went in. They asked about you, and I said yes. They let you out?"
+
+"They took a picture of my lungs and said go to bed. They didn't say whose."
+
+"Cole went by me in the hall," she said. "He said, 'You think it was just Ned?'"
+
+Dane stopped being funny.
+
+"I believe him," he said. "Somebody gave Mercer ten o'clock. It's one of yours again, Beth. I'm sorry."
+
+"I know it is."
+
+He took her wrist and kept hold of it. His phone buzzed, and she covered the screen.
+
+"Not yet. I want you to answer me before that can be the reason. Will you stay?" she said. "I'm asking."
+
+"This is the other side, and nobody's paying me," he said. "My boss offered me a desk in Maine at six this morning, and I haven't told her yes. I wanted to ask you first."
+
+"So ask," said Beth.
+
+"I want a worse boat than any I looked at, one that stays tied up where you can see it from the ferry, because I've never once known where I'd be sleeping a month from now, and I'd like to know. And I want you, every day you'll have me."
+
+Her shoulder pressed into him hard enough to hurt, and he didn't move.
+
+"Now tell me," she said.
+
+He read it out. *They voted to try Cole Varney. He stays in jail.*
+
+Beth breathed out. The phone buzzed again.
+
+"They've got Mercer and his whole crew," he said, "off the roof of his boat, in handcuffs."
+
+"Was his coat wet?"
+
+"Soaked."
+
+Her laugh turned heads across the park.
+
+"You're still not safe," he said. "There's a trial in the spring, and somebody at home who talks, and I hate it. Nobody pays me to watch your door now. Can I be the one who watches it anyway?"
 
 "Yes," Beth said. "From inside."
 
-She took her hand off the phone. "Now tell me."
+He thumbed it to his boss, period and all. *Yes to the desk.*
 
-He turned the screen to her. She read it and breathed out once, long, and looked at the courthouse, and then at him.
-
-She stood and held out her hand. He took her wrist above the tape and let her do the pulling.
+She stood and held out her hand.
 
 "Where are we going?"
 
-"Somewhere you have to lie still."
-
-She was already walking him toward the corner, at his pace.
+"Somewhere you have to lie still," said Beth.
 
 * * *
 
-Dane Reyes watched Beth kick the deputy's shoes across the hotel carpet, one and then the other.
+Dane Reyes lay flat on his back on a hotel bed, in full sun, under orders, and watched Beth win a fight with the last of her buttons.
 
-The room was on the third floor, over the corner of Middle Street, and the afternoon came straight in through both windows. She groaned like a woman lowering herself into a bath.
+She'd left the curtains wide open. She stood at the foot of the bed with nothing on but the daylight and took her braid apart, in no hurry, and let him look.
 
-He laughed out loud.
+He tried to sit up, and she put one finger in the middle of his chest and pushed him down again.
 
-She had paid for the room and the drugstore bag out of the deputy's envelope, and she hadn't let him carry either one. She stood at the window in her coat and worked at the top button with her taped fingers.
+"You stay there and talk," she said. "That's your whole job."
 
-"Don't help," she said.
+"About what?"
 
-"I wasn't going to."
+"You had plans. I watched you having them in the taxi. Tell me one, and I'll say yes or no."
 
-"You were thinking about it."
+He went quiet. He always did, with her, right about here. But last night on a roof he'd stopped in the middle of a word, and she'd had to climb an iced ladder to find out why.
 
-She got the top one, and the next with her jaw set. He sat on the edge of the bed and watched her beat every button, and when the last one went she dropped the coat and turned round, pleased with herself.
+"I like to know where you are," said Beth.
 
-"Will you come to bed with me?" he said.
+"All right," he said, when he could. "In the first one I carry you in from the door."
+
+"No. You'd drop me. Next."
+
+"In the second one I kiss you till you forget what day it is."
+
+"Yes," she said, and came down along his good side and did it for him, slowly, with her hair falling round them both and the light coming through it. It was Monday. He held on to that as long as he could.
+
+"Next," she said, not very steadily.
+
+"There's a line at your collarbone where the weather stops and the rest of you starts, and it's as white as this sheet. I'd go along that with my mouth."
 
 "Yes."
 
-"Lie down," she said.
+She leaned down to where he could reach, and he went along it. Her breast was warm all over from the window. He took the tip of it in his mouth, and for a while there was no conversation, and then she remembered.
 
-He lay back on the white sheets. Across the street gulls sat on a wet roof in the sun. She knelt on the bed and drew his sweatshirt off over his head, then sat back on her heels. The dressing ran white along his left ribs. She looked at that, and then at the rest of him, in plain daylight.
+"Talk," she said.
 
-"I've had you by a stove and in the dark," she said. "I want to see you."
+"You can't have both."
 
-"Go on, then."
+She laughed out loud, with her head back, and he felt it in her stomach against his. She was blushing all the way down and letting him watch it go, and he could see that nobody ever had, this long.
 
-"I am." She put her fingertips on his chest. "And then I want your mouth on me. Here." She touched the hollow of her throat. "And then I want you slow. Slower than you'd go."
+"Next," said Beth.
 
-He did what she said, in order, and his hands shook on the third.
+He told her where he wanted his hand. He said it plainly, and his voice came out rough.
 
-She got his jeans off him. It took a while, and she made a production of it.
+"Yes," she said. "I thought you'd never get there."
 
-She stood by the bed in the window light and took off her own clothes, and he watched every second of it. A healing cut ran red across one knee. She pulled the tie off her braid and shook her hair loose.
+She was slippery and hot between her thighs, and moving against his fingers before he'd properly started. "I've been told not to lift a thing," he said, "and I'd like some credit."
 
-She came back down beside him and leaned over him, and he put his mouth where she'd told him to, at the hollow of her throat, and stayed there until she made a sound and her hair fell all round his face.
+"None," she said, and the word turned into something else halfway, and it was loud. She looked at the wall, and at him, and the next one was louder.
 
-She took the box out of the drugstore bag, laughed at how long it took her to open it, and rolled the condom onto him with her careful fingertips.
+"I was owed that," she said.
 
-Then she knelt over him and took him inside her, and he caught her hips in both hands and held her still.
+"You were, and I think next door got the interest."
 
-"Slow," he said. "You asked."
+"What's the next one?"
 
-"I didn't mean this slow."
+"It's the last. I'm flat on my back, and you do whatever you like."
 
-"You said slower than I'd go."
+"That's a yes, Marshal."
 
-She laughed down at him, and he made her wait, and then he let her move an inch at a time, his hands setting the pace on her hips, the sun on her shoulders and her loose hair. He watched her face change. In daylight he could see all of it, every time.
+She'd torn the foil with her teeth in the elevator and been smug about it for three floors. She put the condom on him with her fingertips while he complained to the ceiling.
 
-She leaned down to kiss him, and the stitches pulled, and he breathed in hard. She stopped.
+She knelt over him and let herself down onto him a little at a time, watching his face, until there was nowhere further to go. He'd been in the middle of a sentence.
+
+"Where are you?" said Beth.
+
+"Here," he said. "I'm right here. Don't move. No. Move."
+
+She took it slowly, because he couldn't do a thing about it, and that pleased her very much, and the sun was on her shoulders and in her loose hair, and everything she felt went across her face in broad daylight, and he lay there with his hands on her hips and kept his eyes open and kept on talking, and after a while most of it was her name.
+
+She bent to kiss him, and the stitches pulled, and she went still.
 
 "Stop?"
 
 "No. Please."
 
-She watched him a moment longer. Then she kissed him, more carefully, and kept moving.
+She went on, and his hand found where she'd liked it, and she told the whole third floor.
 
-"Tell me what you want," he said.
-
-"That. Your hand. Lower." He did exactly that, slowly, and she laughed against his mouth because he wouldn't hurry for her.
-
-He said it quietly. "I love you."
+"I left one out," he said. "I love you."
 
 She lifted her head. "Again."
 
 "I love you."
 
-She came laughing, her forehead on his, and he went after her a moment later, with the sun hot on his face and his hands still on her hips.
+She came laughing, her forehead on his, and the laugh opened into a shout they must have heard down in the street, and he followed her over with half her name still in his mouth.
 
-Afterward she lay along his right side with her bandaged hands up on his chest. The gulls went off the roof all at once.
+Afterward she lay along his good side in the sun, and she was the one who talked. She told him about the cheap flights to Florida she looked up every winter and never bought, and how warm she thought the water would be.
 
-"You did all the work," he said.
+"You've gone quiet," she said.
 
-She pulled the blanket over them both and started telling him about the steering rod, how far the vise had brought it back and how far it hadn't, and he lay in the light and listened to every word.
+"It's your turn."
+
+He'd lived out of a bag for nine years. It sat in her hall now, and he couldn't think of one thing in it he'd need anywhere else. The sun had moved off the bed and partway up the wall, and she was still talking.
 
 * * *
 
-The phone lit on the nightstand a little after four, and Dane watched its light go up white across the ceiling. Outside the window the roofs were going dark, and the streetlights were coming on below.
-
-It was Russ.
+A little after four the phone lit on the nightstand, and Dane watched it go white across the ceiling. It was Russ.
 
 *They're flying me out in the morning if the icing lifts. Am I glad. I am. Tess says Thanksgiving is at Beth's this year. Does Beth know. She does now. Tess says to tell her it isn't forgiveness.*
 
-Beth read it over his shoulder with her chin on it. Her shoulder stayed against his after she'd finished.
+Beth read it with her chin on his shoulder. "She's coming to my house to not talk to me," she said, and she was smiling. Then she stopped. "Somebody I'm going home to told Mercer ten o'clock."
 
-"She's coming to my house to not talk to me," she said.
-
-Thursday, then. Tess at her table, not saying one word to Beth, and him at the end of it, a man with no reason to be there except her.
-
-"Will they let me stay on the island?" Dane asked.
+"I know," said Dane. "I still want to live there. Will they let me stay on the island?"
 
 "Ask them," Beth said.
 
-# Chapter Seventeen: Full Price
 
-On the last Thursday of November Beth bailed out Dane's new old boat, laughing too hard to do it well.
+# Chapter Sixteen: Full Price
 
-He sat on the engine box with his coffee mug. He dipped it into the water around his boots, lifted it over the side, and poured it out, one cup at a time. The doctor had said he could lift a mug.
+**Beth**
+
+On the last Thursday of November Beth Calloway bailed out Dane's new old boat, laughing too hard to do it well.
+
+He sat on the engine box, emptying the sea one coffee mug at a time.
 
 "I can't lift anything," he said. "Doctor's orders."
 
 "I know. I'm bailing."
 
-She scraped the bucket along the bottom planks and threw the water over the rail. Cold water came over her ankles again before the bucket was back.
+This was the one he'd been due to see that first Saturday, a wooden lobster boat older than both of them, and she had brought it over on her car deck.
 
-It was a wooden lobster boat, older than both of them, its cedar planks gone gray. It was the boat he'd been due to see in Pruett that first Saturday, before her call sent him to Cutter. He had bought it by phone on Tuesday, the day after Portland.
-
-"You bought a boat you never saw. And I carried it over on my car deck."
+"You bought a boat you never saw."
 
 "I'd seen eleven. How different could the twelfth be?"
 
-"Wetter."
+"Wetter." She ran her thumb along a seam. "It'll swell shut in a week. Till then you bail."
 
-"I knew it would leak. Why do you think I was out here with the mug at midnight?"
-
-She ran her thumb along a seam. The light wrap on her palms was damp, and the cold made them ache.
-
-"It'll take up in a week. Till then you bail."
-
-She looked at his feet. Brown leather, high laced, oiled, with good soles. Water ran over the toes and stayed out.
+Then she got a look at his feet.
 
 "Those are the right boots."
 
@@ -3694,69 +3926,83 @@ She looked at his feet. Brown leather, high laced, oiled, with good soles. Water
 
 "Full."
 
-Beth laughed again and lost half a bucket into her lap.
+Beth lost half a bucket into her lap.
 
-Across the harbor the ferry lay at the stone pier, white in the sun. The board had her running it until June, when they decided. From its cabin she would see this boat every time she came in.
-
-Dane watched the seams with her. "Dollar says it's dry by noon."
+"Dollar says it's dry by noon," he said.
 
 "Done. It won't be."
 
-He stopped with the mug in the air. "Did you just—"
+He started on the engine. She leaned on the bucket and looked him up and down in those boots, slowly, and let him see her do it, and he lost the end of his sentence.
 
-"Bail," she said.
+"The engine, Marshal," she said.
 
-He bailed and told her about the engine. She leaned on the bucket and looked him up and down in those boots, slowly, and he forgot what he'd been saying. She went back to bailing.
+"What engine?"
 
-The church bell rang noon across the water.
+She wanted to take him home, and she was going to, and for once nothing was coming after either of them.
 
-Her bucket scraped bare wood. A cupful lay in the bottom by the engine box, and it wasn't coming back.
+The church bell rang noon, and her bucket scraped bare wood. A cupful lay by the engine box.
 
-She dug in her coat pocket and came up with a wet dollar. "It's a cup, Marshal. Take your dollar."
+She dug out a wet dollar. "It's only a cup, Marshal. I'm calling that dry. Take your dollar."
 
-She put it in his hand. His hand was warm.
+He folded it into his shirt pocket, over the stitches. "I'm keeping this one. And you still owe me the other one, because you bet me nobody'd come, and I was there, with one boot on."
 
-He folded it once and put it in his shirt pocket, over the stitches.
+She hadn't forgotten saying it, in the snow with a house on fire: I owe you a dollar. Another one sat in her pocket now, under her fingers. She had never in her life let a debt stand overnight, and this one had stood eleven days.
 
-"I'm keeping this one."
+She took her hand out of the pocket, empty.
 
-He reached for the last cup with his mug. She got there first.
+"I know I do," she said. "I'll owe it to you."
+
+He stopped with the mug in the air. "For how long?"
+
+"I haven't decided," said Beth, and threw the last cup over the side.
 
 * * *
 
-Beth stood in the kitchen doorway and watched Dane at the oven.
-
-He had his sleeves pushed up past the elbow, and the steam off the pan rose around his forearms when he bent to spoon the fat over. The whole house smelled of it already, and nothing was close to ready. She leaned on the doorframe and didn't go in.
+Beth stood in her kitchen doorway, enjoying Dane's forearms at the oven.
 
 "It's Thanksgiving," she said. "That's a ham."
 
 "I've ruined every turkey I ever met, because a turkey wants you to pay attention. A ham forgives you."
 
-The letter had come on Wednesday's ferry, and she'd left it in her coat a day. She took it to the kitchen table and opened it.
+"It feeds nine. We're four."
 
-Pencil. Ned's hand, big and slanted, pressed hard enough to dent the paper.
+"One of them's Russ."
+
+Two pies sat on the counter, Walt's and Joan's, each left on the step without a knock.
+
+Ned's letter had been in her coat since Wednesday. She opened it. The top page was in pencil, pressed hard enough to dent the paper.
 
 *Beth,*
 
-It began with her name, only that.
-
 *Cold here. You can't see the water from anywhere in this place.*
 
-*My boy's at the clinic in Portland. First week. He says it's the worst place he's ever been. I told him that's how you know.*
+*Danny's at a clinic in Portland. First week. He says it's the worst place he's ever been. I told him that's how you know.*
 
-*I wrote the board Monday and took my name off your letter. A letter from me would cost you that job. Get somebody from the island to speak for you.*
+*I wrote the ferry board Tuesday and took my name off my letter saying you should be captain. My name would cost you the job now. Get somebody from the island to speak for you.*
+
+*The other page is my copy. I've carried it since the day I wrote it. You may as well see what it said.*
 
 *Ned.*
 
-That was all. No sorry. Nothing asked, and nothing about the beach or the road.
+Not once before had he called her plain Beth. There was no sorry in the letter, either.
 
-She read it once and turned it face down on the table. Ned Haskell had sold her the first night, from the ferry at Pruett, and a page in pencil didn't change what that added up to.
+The other page was dated three years ago, the day she got her license. *Give the boat to Beth Calloway. I taught her, and she's past me.*
 
-She got up. The drawer under the counter had stuck for years. She worked it out with both wrapped hands, found the candle stub on the windowsill, and rubbed it along the wooden runners until they shone. She slid the drawer back in. It ran the whole way. She stood with her hand on it.
+Eleven years she'd waited for that man to say so. Now he had, and it was no use to anyone, because of what he'd done. He had sold her, and he had meant this, and it hurt more than the pencil did.
 
-"He took his name off my letter to the board," she said.
+Dane put the spoon down. "Do you want me to say anything?"
 
-Dane set the spoon down. "Who'll you ask?"
+"No."
+
+"Do you want me to come and stand there?"
+
+"Yes."
+
+She sat and read it, and he stood behind her chair with his warm hand on the back of her neck and said nothing.
+
+She got up and rubbed a candle stub along the runners of the drawer that had stuck for years, until it slid all the way in, and laid both pages in it and shut it.
+
+"Who'll you ask?" he said.
 
 "Tess."
 
@@ -3764,150 +4010,184 @@ Dane set the spoon down. "Who'll you ask?"
 
 "Then she can write."
 
-She put Ned's letter in the drawer. Behind her the fat spat in the pan, and Dane went back to the stove.
+A cane knocked on the front step, and then came a second pair of feet that didn't wait for it.
 
 * * *
 
-Beth heard the cane on the front step before she heard the knock.
+Russ leaned on his cane and rubbed his thumb over the pale new plug of wood in Beth's front door.
 
-Russ stood on the step in his brown jacket and his Red Sox cap, leaning on the cane with both hands. He ran his thumb over the pale new plug of wood in her front door, at chest height, where the bullet had come through.
+"You fixed that. I can only tell because I know where to look. They let me out yesterday. Did they want to? They didn't."
 
-"You fixed that. I can only see it because I know where to look."
+Tess came behind him with her right hand in white plaster and a pie balanced on her left. Beth put out both hands for it.
 
-"Tuesday," Dane said behind her.
+"Calloway," said Tess, and walked past her and set it down herself.
 
-"They put me in a helicopter at the landing Tuesday," Russ said, "and I'll tell you, I don't recommend it. They let me out yesterday. They didn't want to."
+On the hand that had carried the pie was a gray wool glove with a thumb darned in red. It was Beth's. She'd lost it on the rocks the night of the fire, and Russ had found it when he was looking for her body. Tess saw her see it. She sat down and kept it on.
 
-She had brought him across on the last run, his leg up on the bench in her cabin.
+Russ carved, and without being asked he cut Tess's up small, and she let him, with people watching.
 
-Tess came up the step after Russ with a pie in both hands, apple, the crust crimped all the way round. She had her red work vest on under her coat. She held the pie out to Beth.
+Dane put down his fork. Beth's knee was against his under the table, and she could feel his going.
 
-"Calloway."
+"I'm on leave till January," he said. "Then the Maine office gets me. It's a desk, and I asked Beth before I took it, and there's a letter in my file about her that goes wherever I go. She says I can live in this house, and she told me to ask the two of you, because it's your island. Can I stay? I've had worse juries."
 
-That was all. She didn't hug her. She walked past into the kitchen and sat down in the chair by the stove and kept her gloves on.
+"Can he stay? He can stay," said Russ. "I'll say it first, because I've got the badge."
 
-Beth set the pie on the counter and stood a moment with her hands on either side of it.
+Tess looked at Dane's hands, and then at his face, and she went on looking while nobody ate and Beth got frightened.
 
-She lifted the roasting pan out of the oven herself and set it in front of Russ, and Russ carved the ham thick from his chair while the light went yellow in the windows.
-
-Russ held his plate out for thirds. "Is there more? There's more. Only a marshal cooks a ham that size for four people."
-
-"Thirty-eight dollars at my register," Tess told the table. "Marshal price. The next pair's double."
-
-Russ laughed until he had to hold his leg. Tess passed Beth the potatoes without looking at her.
-
-When the plates were pushed back, Dane put his forearms on the table and didn't reach for his coffee.
-
-"I'm on leave till January, and then the Maine office gets me," he said. "Nobody flies me anywhere from there. It's a desk and a door, and a letter in my file about you goes with me. I'm good at doors. Beth has said I can live in this house, and she told me to ask the two of you, because it's your island. Can I stay? I've had worse juries."
-
-Under the table Beth's knee was against his. She watched his mouth while he said it, and she didn't care who saw.
-
-Russ looked at Tess, and then at Dane. "Can he stay? He can stay. I'll say it first, because I've got the badge. I don't mind, Dane."
-
-Tess looked at Dane's hands first. Then she looked at his face, for a long time. Then she pushed his coffee across the table to him.
+Tess put one gray finger on his cup and pushed it across the table to him.
 
 "Coffee's a dollar, Marshal. Same as everybody."
 
-Dane reached for his back pocket.
+That was a yes. It was the only kind Tess gave.
+
+Dane reached for his shirt pocket and then took his hand away.
+
+"I can't spend that one," he said.
+
+Tess waited.
+
+"Beth owes me one."
+
+Everybody looked at Beth, who had been planning to let that dollar ride for years. She got it out of her coat and held it across the table to Tess, and she was laughing, and her eyes stung.
+
+Tess reached over in the gray glove and took it. "Then he's paid up," she said, to Russ, and it was the first thing she'd taken from Beth all day.
 
 * * *
 
-Beth dried while Tess washed, and Tess ran the water too hot.
+Tess pulled the glove off with her teeth and laid it on the windowsill over Beth's sink, red thumb up.
 
-Steam came up off the sink into the cold kitchen and fogged the bottom of the window. Tess set her fingerless gloves on the windowsill, one on top of the other, beside Beth's own pair, stacked the same way.
+She had a bread bag over her plaster and her good hand in water that was too hot, and she was trying to scrub the roasting pan, and it went round and round.
 
-"You'll open those hands up again," Tess said to the dishwater.
+"Hold that still," she said, as if words were a dollar apiece.
 
-"Then I'll tape them."
+Beth held the pan, though her own palms stung in their light wrap, and it took the two of them to wash it.
 
-Tess handed her a plate. The towel rasped on Beth's healing palms through the wrap. She set the plate on the stack, and then she said it, before she could find something else to fix.
+Beth had the ferry till June, with Cole's trial in the spring, and then the board would decide. She asked before she could find something to fix.
 
-"I need somebody from here to speak for me in June. Will you?"
+"I need somebody from here to speak for me. Will you?"
 
-Tess rinsed a glass and held it up to the window. "I wrote them Tuesday. Cost me a stamp."
+"I wrote them Tuesday," said Tess. She held up the wet hand. "With this one. It took me two hours, and it looks like a child did it."
 
-Beth stopped drying.
+Mercer had broken her writing hand, and she'd sat down with the other one before anybody asked her.
 
 "You wrote to the board, and you won't talk to me."
 
-"Yes."
+"Yes," said Tess. "And it isn't forgiveness."
 
-Beth put the towel over her shoulder. The water ran.
+The water ran.
 
-"I put you on the list," she said. "I'd put you on it again."
+"You watched me sit in that sand with your glove," she told the pan.
 
-"I know you would." Tess went at the roasting pan with steel wool. "I'd have put me on it." She set the pan in the rack hard. "You never once asked me to my face. You've known me your whole life."
+"I did."
 
-"Would you have told me about Russ?"
+"I'd picked two hymns."
 
-"No."
+"You'd have shouted."
 
-Tess kept her hands in the water. "He got shot on your step."
+"I would. And you'd be dead." Tess scrubbed. "I've been round it and round it. It doesn't help."
+
+Beth had nothing to say to that, and she didn't try.
+
+"He got shot on your step," said Tess.
 
 "He did," Beth said. "I can't pay that back."
 
 "No," Tess said. "You can't."
 
-Beth took the towel off her shoulder and picked up the next plate.
+She washed a plate, and Beth dried it.
 
-Through the doorway Dane laughed at something Russ said and pressed a hand to his ribs where the stitches were, and went on laughing. Beth watched that hand until the plate in her own was dry twice over.
+"Which two?" said Beth.
 
-Tess turned off the water.
+"Which two what?"
 
-"Beth."
+"Hymns."
 
-Tess dried her hands on her vest and turned to face her.
+Tess thought about it. "You'll have to wait and hear them."
+
+Something happened at the corner of her mouth, and she put a stop to it. Beth wanted her friend back so badly that she nearly said so.
+
+"Beth," said Tess.
+
+She only ever said it when it was serious. Beth put the towel down.
 
 "Best hand on that water. I won't have a stranger at our wheel. That's what the letter says. The rest isn't in it."
 
-She handed Beth the next plate.
+She held out a plate, dripping.
 
-"Dry, Calloway."
+"Dry, Calloway," said Tess, and turned back to the water.
 
 * * *
 
-Beth found Russ at the front window with one arm in his coat, leaning on his cane and looking out at the dark. The harbor was black from the pier to the mouth.
+Three pie tins stood on Beth's counter, two of them empty, and Russ had one arm in his coat.
 
-Tess came to Russ's other shoulder. She looked out, and then she looked at Russ, and he looked at her.
+"The woman they found in New Bedford," Beth said to Dane. "Does a cell stop people like that?"
 
-Beth took Tess's coat off the hook and held it ready.
+"Not always. So I watch the door." He was by the black window. "The kid finally gave them his last name. It's Pelletier. Kyle Pelletier, and he's nineteen."
 
-"That woman in New Bedford," Russ said to Dane. "Beth told me about her on the ferry." He worked his other arm into the coat. "Does a cell stop people like that?"
+Beth said the name over once, to keep it, and put down the cloth.
 
-Dane was still at the table, with Tess's pie plate in front of him.
+"There's something else," she said. "You're two of the four it could be, so I want it said to your faces."
 
-"Not always," he said. "Cole's trial is in the spring, and Beth tells it all again with him sitting there. So I watch the door."
+"On Monday Cole Varney said to her, 'You think it was just Ned?'" said Dane. "The police have Mercer's crew, and one of them is talking. He says a voice from Cutter came on the radio on Sunday night, at twenty past nine, and told Mercer we were leaving at ten."
 
-He had no gun. It was in an evidence locker in Portland.
+"I was looking at Ned at twenty past nine," said Beth. "He talked to nobody but us."
 
-Beth thought of a gold tooth in a gray beard, out past the harbor mouth.
+"Ned never told Mercer when we were leaving," Dane said. "Somebody else on this island did."
 
-"There's one more thing," Dane said. "The kid's name is Kyle Pelletier. He's nineteen."
+Russ counted it out on his fingers. "Who knew ten o'clock? Tess knew. I knew. Walt and Joan knew."
 
-She had put him at twenty-five that first night, in his hoodie on her car deck. Beth said the name over once, to keep it.
+"That's all of you," said Dane. "The man says it came in on a channel nobody here uses. So hearing it or missing it proves nothing, for any of the four."
 
-"He swears he never put that phone on the ferry," Dane said. "The bag was dry under Friday night's spray, so it went in after Friday night, and the ferry sat at the pier all Saturday. He and Ned were tied up at the town office the whole time. Tess watched the harbor from the store steps all day, and nobody came in by water. Somebody on Cutter walked down and taped it there."
+"Mercer said it to me himself, out there," said Beth. "'Days, it's been mended. I only heard tonight.'"
 
-"Two hundred and forty of us live on Cutter," Russ said. "Any one of them could walk down to that pier."
+"He was cursing them for it, the man says," said Dane. "Whoever it was had known for days that the wheel was mended."
 
-"That counts me, Whitcomb," Tess said. "I walked past that pier twice Saturday with wood for your stove."
+"All four of you knew that," said Beth. "Walt cut the patch, and he'd told the pair of you and Joan by Saturday breakfast."
 
-Russ leaned his weight onto the cane. "I'll find out."
+"They'd known other things, too, and kept quiet all week," Dane said. "They held out till Sunday night, and then they didn't."
 
-Tess took her coat from Beth and buttoned it to the chin. "We'll find out."
+"So it's somebody who didn't want to," said Beth.
 
-Dane gave Tess her pie plate. Beth gave Russ a foil package of leftovers the size of a toolbox. Russ held it against his chest with his free arm.
+"It's somebody who owed Cole something," said Tess. "That's all of us."
 
-They went out onto the step, the cane first, and Tess went down the path after Russ. Beth listened to the cane on the frozen road until she couldn't hear it.
+Beth had known all four of them her whole life. Wanting to watch their hands, she made herself look at the pie tins. Two of the four were standing in her kitchen with their coats on, and the other two had sent pies.
 
-Dane shut the door. He slid the new bolt and tried it, and then he stood with his hand on it longer than any bolt needed. Beth crossed the room to him.
+Russ looked where she was looking.
+
+"I had seconds of both," he said. Tess snorted, and Russ laughed until he had to grab the cane, and then everybody in the kitchen was laughing.
+
+"I'll find out," said Russ.
+
+Tess had pulled the gray glove back on with her teeth. "We'll find out."
+
+"That's mine," said Beth.
+
+"I know whose it is. I'm not done with it."
+
+She went down the path after Russ, and at the bottom she gave him her arm where the whole road could see.
+
+Dane listened to the cane on the frozen road with his hand on the new bolt.
+
+"Can I lock your door?" he said.
+
+"It's your door too."
+
+He slid it home. Then he turned round for his coat, and the chair where he'd left it was bare. The coat was by the door, next to hers, on a brass hook that was new, and a little crooked. She had put the hook up while he was asleep.
+
+"How long has that been there?"
+
+"Since before breakfast. You've walked past it all day."
+
+He pressed one finger down on the hook, and it held. He'd told her once that he'd never had the same one for a month. Now the man who couldn't stop talking had stopped, and she watched him, and she loved him, and she let it go on for as long as he needed.
+
+He put both arms round her, stitches and all, and kissed her up against the coats, with the cold still in the wool and his mouth warm, and there was no hurry in it anywhere.
 
 "Your ten days were up on Monday, Marshal."
 
 "I know."
 
-She put her wrapped hand over his on the bolt. "So. Are you any good at your job?"
-
-He turned his hand over under hers and held on.
+"So," said Beth. "Are you any good at your job?"
 
 "Ask me every night."
+
+
