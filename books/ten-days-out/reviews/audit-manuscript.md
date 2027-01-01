@@ -1,4 +1,4 @@
-# Audit — ten-days-out (chapters 01–05, 11,865 words)
+# Audit — . (chapters 01–05, 11,865 words)
 
 Source: `docs/ai-fiction-tells.md` Parts 2, 3, 5 and `docs/postmortem-boring.md` C. Counts are regex and approximate; judge flagged items by function. FLAG means over cap.
 
