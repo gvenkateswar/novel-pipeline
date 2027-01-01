@@ -2,37 +2,39 @@
 
 **Dane**
 
-The kid wrote the way kids wrote, all small letters, and by midnight Dane could write it too. No names, a period after most of it. The phone was a cheap one with no lock, and Beth was reading it aloud by its own light, her breath showing.
+The kid wrote the way kids wrote, all small letters, and by midnight Dane could write it too. No names. The phone was a cheap one with no lock, and Beth was reading it aloud by its own light, her breath showing.
 
-She sat on the daybed in the Pruett dentist's kitchen, up the path from the cove, in the house she shut up for him every October. Dane knelt on the floor with gauze and tape from the man's bathroom cabinet, closing her knee.
+She sat on the daybed in the kitchen of an island summer house, up the path from the cove. It belonged to a dentist from Pruett, and she shut it up for him every October. Dane knelt on the floor with gauze and tape from the man's bathroom cabinet, closing her knee.
 
-"This is Friday," she said. "To the boy."
+"This is Friday," she said. "The number with no name wrote to the boy."
 
-*constables. ill get him off the porch.*
+*constable's house. i'll get him off the porch.*
 
-"Saturday," she said.
+"Saturday," she said. "The same number."
 
 *north side house. lamp in the front room.*
 
-She stopped. "Ned lit that lamp," she said. "He lit it so I'd have a light."
+She stopped. "Ned lit that lamp," she said. "He lit it so I'd have a light." She went on. "Then the number again."
 
-*look at this on the hour. leave it off the rest.*
+*check this phone on the hour. keep it off in between.*
 
-"And this is the boy, on Sunday."
+"This is the boy answering, on Sunday."
 
-*its done. both in the water.*
+*it's done. both in the water.*
 
-An hour after that, the number had written back.
+An hour after that, the number with no name had written back.
 
 *was it quick.*
 
-The kid had never answered. Beth read it again, to herself. Whoever typed that believed she was dead, and had sold her, and loved her, and the one man Dane could fit all three inside had a white beard.
+The kid had never answered. Whoever typed that believed she was dead, and had sold her, and loved her, and the one man Dane could fit all three inside had a white beard.
 
 "Tell me I'm wrong," Beth said.
 
 "I'd give a month's pay to." He pressed the tape down. "It's a phone in nobody's name. If I knock, it's in the stove before he's got his boots on."
 
 "And that boy's out there bleeding, and he knows we're alive. He could knock on any door on this island."
+
+He hadn't tried this one. The snow at both doors had been unbroken when they came, and Dane had strung the dentist's saucepans across the cove path.
 
 So it was tonight.
 
@@ -42,13 +44,17 @@ So it was tonight.
 
 Dane reached for the quilt, to roll it up long.
 
-"A quilt doesn't breathe," she said. "It's my face he finds."
+"A quilt doesn't breathe," she said. "He'll look at that bed from the doorway before he sets foot in here. If he doesn't see a hurt boy he's gone, and the phone with him."
+
+"So I'll lie on it."
+
+"Then who's holding the gun? It's my face he finds."
 
 "I hate that. You're right, which I'm going to hold against you."
 
 "Hold it against me later," Beth said.
 
-He put the quilt down. "If the kid walks in, you stay flat, and I shoot. And if it's Tess?"
+"If the kid walks in, you stay flat, and I shoot. And if it's Tess?"
 
 "Then I'm going out the back. I've been dead since yesterday. She'll kill me."
 
@@ -58,57 +64,49 @@ At the kitchen window, where there was one bar, he texted his boss with the scre
 
 *The lawyer is Martin Sloan. I think Ned Haskell is the leak. I want to bring him here with a text from the kid's phone. Beth plays the boy. I take the door.*
 
-His boss wrote back.
+His boss took four minutes to answer.
 
-*I've got the prosecutor on the other line. Go.*
+*I've got the prosecutor on the other line. We both hate it. I can't get anybody to you before that boy finds a door. Go.*
 
-As far as Ned knew, the marshal had drowned, so the boy would have to have shot himself. At ten to one Dane typed it the kid's way, on the kid's phone, and sent it.
+As far as Ned knew, the marshal had drowned, so the boy would have to have shot himself. At ten to one Dane typed it the kid's way, reading it to her under his breath, and sent it from the kid's phone.
 
-*gun went off. my arm. bleeding bad. cant walk. east cove the house up the hill. back door open. come alone.*
+*gun went off. my arm. bleeding bad. can't walk. east cove, the house up the hill. back door open. come alone.*
 
-At one exactly the phone rang in his hand. Beth looked at it. One touch and she'd hear the voice. He shook his head, let it ring out, and typed.
+At one exactly the phone rang in his hand. Beth looked at it. One touch and she'd hear the voice. He shook his head, let it ring out, and typed as the kid.
 
-*cant talk. somebody on the road.*
+*can't talk. somebody on the road.*
 
-A minute went by. The phone lit up.
+A minute went by, and the number with no name answered.
 
 *coming.*
 
 * * *
 
-Dane stood behind the back door, on the hinge side, so it would swing in and hide him. He had picked the spot because one step out from it gave him the whole kitchen, and a shot that missed the bed. Beth lay on the daybed with her back to the room, in the dentist's black sweatshirt with the hood up, one arm outside the quilt the way a hurt boy would leave it, and the front door unbolted in case she had to run.
+Dane stood behind the back door, on the hinge side, so it would swing in and hide him. One step out gave him the whole kitchen, and a shot that missed the bed. Beth lay on the daybed with her back to the room, in the dentist's black sweatshirt with the hood up, one arm outside the quilt the way a hurt boy would leave it, and the front door unbolted in case she had to run.
 
 No truck could get down that lane in the drifts. It was a long road for a man with a bad hip, and two hours went by with nothing in them but the cold coming up through his boots.
 
-Something knocked on the stones below the house. Then a long scrape, wood over rock.
-
-He was at the cove-side shutter with his gun up before the scrape stopped. Across the kitchen Beth had quit breathing. He could hear that she had. The kid still had a pistol, and this was his cove, and she was lying there with her back to the door because Dane had let her.
-
-It came again.
+Something knocked on the stones below the house, and Dane was at the cove-side shutter with his gun up before it knocked again.
 
 "The skiff," Beth said from the dark.
 
-He had sunk it himself that afternoon, and now it lay half full of water, lifting on the tide and dropping back onto the stones. He listened until he was sure, and went back to his corner.
+He had put a rock through it himself that afternoon. Now the tide was lifting it and dropping it, and he was holding a gun on it. He went back to his corner.
 
-"Talk to me," Beth said into the dark.
+"Talk to me," Beth said.
 
-"There's a boat I want to buy," he whispered. "An old wooden lobster boat, about the size of the one I worked on at sixteen. They always want thirty-some thousand dollars for one, and they always tell you it only needs a little work."
+"There's a boat I want to buy," he whispered. "An old wooden lobster boat, like the one I worked on at sixteen. They want thirty-some thousand dollars, and they swear it only needs a little work."
 
 "Does it?"
 
-"It needs everything."
-
-"Is that what you came up the coast for?"
-
-"I had an appointment. Saturday. Then somebody swung an oar at me."
+"It needs everything. I had an appointment to see one Saturday, and somebody swung an oar at me."
 
 "It'll leak."
 
 "They all leak. That's the little work."
 
-"It'll creak."
+"It'll creak." There was almost a smile in her whisper.
 
-"So I've been told." There was almost a smile in her whisper.
+"So I've been told."
 
 "Who's going to show you how to fix it?"
 
@@ -118,9 +116,9 @@ He heard her take a breath.
 
 "I'd do that," Beth said.
 
-She had told him to wait five days, and she had just given him a piece of next summer. He loved her so much he could hardly stand in his corner. He kept on in a whisper about the soft boards, and under every word he knew that whoever walked down that road tonight would be somebody she loved too, and that nothing he knew how to do would make it anybody else.
+She had told him to wait five days, and she had just given him a piece of next summer. He loved her so much he could hardly stand in his corner. He kept on about the soft boards, and under every word he knew that whoever walked down that road tonight would be somebody she loved too.
 
-Through the gap at the road-side shutter, where one hook didn't seat, a light showed.
+Through a gap in the road-side shutter, a light showed.
 
 Dane stopped talking and crossed to the gap.
 
@@ -148,7 +146,7 @@ The kitchen smelled of kerosene and wet wool. The box sat on the floor by his kn
 
 The blade came out over Beth.
 
-Dane's gun came up. He had taken his one step, and he had a clean shot over the bed. He couldn't shout, with the steel that close to her arm, and she had her face to the wall and couldn't see it, and he had never been so frightened in his life.
+Dane's gun came up. He had taken his one step, and he had a clean shot over the bed. He couldn't shout, with the steel that close to her arm, and she couldn't see it, and he had never been so frightened in his life.
 
 Beth turned over and sat up, and the hood fell back.
 
@@ -176,7 +174,7 @@ Ned took his hand away from her face.
 
 "He told me you were both in the water," he said, when he could.
 
-Dane understood it then. For two nights and a day Ned had believed that she was dead, and that he had done it. Now she was alive in front of him, and he was caught, and he was so glad that his shoulders shook. In nine years of this job Dane had never seen anything worse.
+For two nights and a day Ned had believed that she was dead, and that he had done it. Now she was alive in front of him, and he was caught, and he was so glad that his shoulders shook. Dane had never seen anything worse.
 
 Dane, who talked through everything, stood by the door of a stranger's kitchen with his mouth shut. This was hers. He wanted to take every word of it off her.
 
@@ -188,7 +186,7 @@ She waited.
 
 "That was me."
 
-Dane came and put out his hand. Ned dug the phone from his coat and gave it up, still lit. Dane ended the call and put it in his left coat pocket. On his way back to the door he picked up the knife and put it in the right.
+Dane came and put out his hand. Ned dug the phone from his coat and gave it up, still lit. Dane ended the call and put it in his left coat pocket. He picked up the knife on his way back. Ned had carried a first-aid box all that way and gone for this, with the box still shut. Dane put it in his right pocket and meant to ask him why.
 
 "The north-side house," Beth said.
 
@@ -230,7 +228,7 @@ Her hands were steady. Dane watched them because he couldn't watch her face. She
 
 Dane got Ned up and into a chair, because of the hip. Ned looked past the lantern at the dark window.
 
-"There's more snow behind this," he said. Nobody answered him. "What time is it?"
+"There's more snow behind this," he said. "What time is it?"
 
 Dane looked at his watch. "Ten to four."
 
@@ -248,9 +246,9 @@ Dane had the name already. Martin Sloan, Cole's lawyer, who was paying to have h
 
 "Danny?" She had hold of the end of the rope, and it went still in her hand.
 
-Sloan had Ned's son. Dane's stomach turned over. Six was two hours and ten minutes off.
+Sloan had Ned's son. Dane's stomach turned over.
 
-Ned was looking at Beth, alive, a foot away from him. He had cried for joy over that a quarter of an hour ago. He was still glad, and now it frightened him.
+Ned was looking at Beth, alive, a foot away from him. He had cried for joy over that a quarter of an hour ago.
 
 Dane saw what catching him had done. Ned knew she was alive, and at six he would have to talk to that man.
 

@@ -6,15 +6,15 @@ Dane Reyes walked forty steps behind Beth Calloway up the harbor road, because s
 
 "I want to see it before I hear you explain it," she'd told him.
 
-The snow squeaked under his boots, and every chimney was smoking. He had on Russ's flannel shirt, which gave up well short of his wrists, and he looked at every pair of hands he passed. There was a neighbor on each porch with a shotgun across the knees, and nobody was getting up that road tonight without being shot by somebody's aunt.
+The snow squeaked under his boots, and he looked at every pair of hands he passed. There was a neighbor on each porch with a shotgun across the knees, and nobody was getting up that road tonight without being shot by somebody's aunt.
 
-"It'll go flat tomorrow at dark," Joan called from hers, as if Beth had asked about washing, "and stay thick, and blow again before light."
+"It'll go flat tomorrow at dark," Joan called from hers, "and stay thick, and blow again before light."
 
 Beth went into her house alone and shut the door. Dane stood in the snow and watched through the kitchen window. She put one finger on her captain's license, back on its nail. She went up two stairs to look at the school picture. She turned a mug on its hook to see which way the handle went. It went in, the way she liked. He'd checked them twice.
 
 Then she looked down. By the door, next to her boots, was his own bag.
 
-He had an explanation for the bag, and it was a good one, with parts. He kept his mouth shut, and it was the hardest thing he'd done all week, and he'd been shot at.
+He had an explanation, with parts. He kept his mouth shut, and it was the hardest thing he'd done all week, and he'd been shot at.
 
 She opened the door. "What's that doing there?"
 
@@ -36,7 +36,7 @@ On Friday night he'd told his boss, on the record, that he was involved with her
 
 "You do that now."
 
-"I'd like some credit for it." He looked past her at the stove. "Can I come in?"
+"I'd like some credit for it. Can I come in?"
 
 "That's one," she said.
 
@@ -44,7 +44,7 @@ On Friday night he'd told his boss, on the record, that he was involved with her
 
 "Who else is coming?" said Beth.
 
-Dane was laying pork chops in her iron pan, where the onions had gone soft in the butter, and the fat spat at his bare wrists.
+Dane was laying pork chops in her iron pan, where the onions had gone soft in the butter, and the fat spat at his wrists, which Russ's shirt didn't reach.
 
 "It's two people. I checked."
 
@@ -128,15 +128,15 @@ He went down the hill in the dark with seven chops in a dish towel, feeding porc
 
 * * *
 
-At dusk on Sunday Dane thanked the men on the pier and told them to go home and get dry. The wind had gone, and he could hear the lamp over the pier hum.
+At dusk on Sunday Dane thanked the men on the pier and told them to go home and get dry. The wind had gone, and the water lay flat.
 
 "You saw her land it," he said. "It's not going anywhere till Tuesday."
 
 They believed him. He didn't enjoy it, but twenty people couldn't keep a thing off the radio, and Mercer had a radio.
 
-The last to go was the father who'd buried a son. He stood under the lamp with a shotgun on his arm, looking at the cabin window, where the kid was. Dane went and stood in the way. Then Joan came down the pier and took the man by the arm. "Come on, dear. You've not eaten." By six the pier was empty.
+The last to go was the father who'd buried a son. He stood under the pier lamp with a shotgun on his arm, looking at the cabin window, where the kid was. Dane went and stood in the way. Then Joan came and took the man by the arm. "Come on, dear. You've not eaten." By six the pier was empty.
 
-At nine Dane told four people, each to their face, and each of them said it back: "Ten." Tess had the fire truck running and its radio lit on the dash, and she'd put her light on the point. Russ, on his couch by the big radio, would listen for trouble, and he handed over his handheld. "Keep it off till you need it. That battery's older than me." Walt, with the co-op's radio clipped to his coat, would throw the ropes. Joan, with a radio on her desk in the ferry office, would put out the lamps.
+At nine Dane told four people, each to their face, and each said it back: "Ten." Tess, in the fire truck with its radio lit on the dash, would put her light on the point. Russ, on his couch by the big radio, would listen for trouble, and he handed over his handheld. "Keep it off till you need it. That battery's older than me." Walt, with the co-op's radio on his coat, would throw the ropes. Joan, with a radio on her desk in the ferry office, would put out the lamps.
 
 "I'd tell nobody," he said to Beth, at the ramp. "But the ropes won't throw themselves."
 
@@ -144,13 +144,11 @@ At nine Dane told four people, each to their face, and each of them said it back
 
 * * *
 
-The cabin had one lantern, boards on its broken window, and a smell of wet wool. Both radios over the wheel were switched off till they went.
-
-Dane cut the kid off the bench and started tying a life jacket on him.
+Both radios over the ferry's wheel stayed switched off till they went. Down in the cabin, by one lantern, Dane was tying a life jacket on the kid.
 
 "Why've I got to go?"
 
-Dane nodded through the gap in the boards, at the empty place under the lamp. "You saw him looking at you. You want to be here in the morning when I'm not?"
+Dane nodded through the window boards, at the empty place under the lamp. "You saw him looking at you. You want to be here in the morning when I'm not?"
 
 The kid held out his hands for the rope.
 
@@ -170,7 +168,7 @@ Nobody had told him. Dane's hands stopped on the knot.
 
 "I did."
 
-Dane had sat beside him for that call and thought it was about the weather. "Or it's the other way about," he said.
+"Or it's the other way about," said Dane, who'd sat through that call and thought it was about the weather.
 
 "Or it's the other way about," said Ned. "You've only got me."
 
@@ -186,7 +184,7 @@ She stood square in front of Ned. "If they see us go, your boy pays for it."
 
 Once the hearing was over, nobody had a reason to keep Danny alive. Beth kept her eyes on the old man, to see if he'd look away. Dane looked at his watch. Twenty past nine. Ned didn't look away.
 
-Up in the dark wheelhouse Dane cuffed him to the rail beside the wheel and put his phone on the shelf, switched on, in case it rang. He held up the key on a loop of twine.
+Up in the dark wheelhouse Dane cuffed him to the rail and put his phone on the shelf by the wheel, switched on. He held up the key on a loop of twine.
 
 "You can't work a pocket with those hands. Can I?"
 
@@ -206,9 +204,9 @@ There was a moon up there somewhere, nearly full, and none of it was getting thr
 
 "If they can sit there," said Beth, "they can go and take him."
 
-"One boat, four men. He's got rifles," Dane said. "And the minute he stops answering, Sloan knows why. Then Danny's dead. They'll have Mercer the second you're across. Tonight he gets to think he's fine."
+"One boat, four men. He's got rifles," Dane said. "And the minute he stops answering, Sloan knows why, and Danny's dead. They'll have Mercer the second you're across."
 
-The pier went dark, lamp by lamp, and Walt threw the last rope. Beth switched on the two radios over the wheel, the Coast Guard's and the island's, turned low, and took the ferry out with no lights on. Broken planks knocked along its side.
+The pier went dark, lamp by lamp, and Walt threw the last rope. Beth switched on the two radios, the Coast Guard's and the island's, and took the ferry out with no lights on. Broken planks knocked along its side.
 
 "Left a touch," said Ned, listening.
 
@@ -216,7 +214,7 @@ She went left. Then they were through, and Dane, with his hand flat on her back,
 
 The Coast Guard's radio screamed. It was a man: a fishing boat, six men, going down, off the north end. A plain voice talked over the end of it, to them. "Ferry, we've got to take that. Hold where you are."
 
-The white light swung north and went. Dane would have gone too. There were six men in the water.
+The white light swung north and went. Dane would have gone too.
 
 Then the other radio clicked, the one only the island used. It was the voice that had been drowning a minute ago, and it wasn't hurrying at all.
 
@@ -224,7 +222,7 @@ Then the other radio clicked, the one only the island used. It was the voice tha
 
 It was Mercer. Nobody was drowning. He'd sent the Coast Guard away, and he knew the hour. Somebody had told him. Dane went cold to his feet.
 
-He looked back. Mercer's one light was out, and a big dark shape was sliding across the harbor mouth behind them. They couldn't go back.
+He looked back. Mercer's one light was out, and a big dark shape was sliding across the harbor mouth. They couldn't go back.
 
 Beth turned her head and looked at Ned. His free hand lay on the rail, eight inches from her wheel.
 
