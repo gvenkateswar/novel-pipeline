@@ -90,7 +90,7 @@ Dane read his watch. "Twenty to seven."
 
 "I did," Dane said.
 
-He got behind the chimney stone with the kid's rifle. The boots had waited for the yelling to stop. Now they came round the corner of the house, fast. Mercer had been told the marshal was drowned. As far as he knew, the only law on this island was lying on that step.
+He got behind the chimney stone with the kid's rifle. The boots had waited for the yelling to stop. Now they came round the corner of the house, fast. As far as Mercer knew, the only law on this island was lying on that step.
 
 Mercer came first, in his stiff new orange coat, and a man with a rifle behind him. He stopped and looked at Beth, who had been dead on a table at noon yesterday.
 
@@ -118,9 +118,9 @@ People were coming up the lane with coats over their nightclothes.
 
 Then the kid started to shout, on his knees in the snow, at all of them.
 
-"That's him! The drugs come in on his boat! The lawyer paid me, two thousand dollars, behind the bus station! They had me take her picture so I'd know her!" His voice cracked. "Now you all heard it! Please! He can't shut up all of you!"
+"That's him! The drugs come in on his boat! The lawyer paid me, two thousand dollars, behind the bus station! They had me steal her picture so I'd know her!" His voice cracked. "Now you all heard it! Please! He can't shut up all of you!"
 
-The drugs that had killed two of this island's kids came in on that man's boat, and now everyone knew it. Beth's face had gone still. They'd taken her picture in September, two months before she saw a thing.
+Beth's face had gone still. Her picture had gone in September, two months before she saw a thing.
 
 Mercer counted the faces, and slowly his hands began to come up, empty, big hands in new gloves, past his belt, past his ribs. Dane watched only the hands. For about three seconds they had won everything.
 
@@ -168,7 +168,7 @@ There wasn't a boat on the island that could chase it.
 
 Tess said nothing to that.
 
-Before nine Mercer would call Portland, and everyone who wanted Beth dead would know she was alive, and Danny had only stayed alive because they thought she wasn't.
+Before nine Mercer would call Portland, and everyone who wanted Beth dead would know she was alive.
 
 * * *
 
@@ -180,7 +180,7 @@ Dane held a hand down to her. She went past it to his coat, two fistfuls, and ca
 
 "I'd have been ashamed of you if you were."
 
-He wanted to kiss her in front of that whole road, with blood on both of them and Mercer gone and no plan left, and he had never wanted anything so much at such a bad time. She wanted it too, and she let him see that she did. Then she pulled him down by the coat and kissed him, hard, and she was shaking, and so was he. When she let go, the prints of her hands stayed on his coat, red on the wool.
+He wanted to kiss her in front of that whole road, with blood on both of them and Mercer gone and no plan left, and he had never wanted anything so much at such a bad time. Then she pulled him down by the coat and kissed him, hard, and she was shaking, and so was he. When she let go, the prints of her hands stayed on his coat, red on the wool.
 
 In the kitchen she washed Russ's blood off to the elbows, and the water ran pink. She saw the handprints. "That won't come out."
 
@@ -250,13 +250,13 @@ By a few minutes to nine there were men with shotguns on the pier and the road, 
 
 "Six years of Thursdays on that deck, and I saw one crate. How did the rest get across?"
 
-"I ran Cole's trucks over at night, when you'd gone home. I never looked in one. He paid me. I took it. It went on Danny."
+"I ran Cole's trucks over at night, when you'd gone home. I never looked in one. He paid me. I took it. It went on getting Danny clean. Two clinics, and he walked out of both."
 
 "You're kind to whoever's in front of you, Ned. It's the ones you can't see."
 
 "My boy's the one I can't see."
 
-"Danny's minder had a phone on yesterday, out by the Route 1 motels," Dane told him. "Off since. He'll have given the man a new one. Six of ours are going desk to desk."
+"We think he's in a motel on Route 1," Dane told him. "Six of ours are going desk to desk."
 
 At nine Ned's phone rattled on the desk. Dane put it on speaker.
 
@@ -268,12 +268,6 @@ Beth picked it up and said nothing.
 
 He was gone.
 
-"That's a trade," Dane said. "You stay home Monday, Cole Varney walks out at two, and Danny lives."
-
-"Why would Cole walk?" said Beth. "That boy's told the whole road. He's picked out Sloan's face. What do they still need me for?"
-
-"I asked the prosecutor that an hour ago," said Dane. "She told me to keep you alive. That's all I got out of her."
-
 Ned looked up at her. "What'll you tell him, Bethie?"
 
-If she stayed home, Cole Varney went free, and he knew where she lived. If she went to Portland, Ned's son would die for it. She didn't answer him. She was white to the lips, and her chin had come up, and Dane had seen that face once before, through the window of Russ's truck, with a pistol against the glass. That time she'd waited till the boy looked down, and thrown it into reverse.
+If she stayed home, Cole Varney went free, and he knew where she lived. If she went to Portland, Ned's son would die for it. She gave him no answer. She was white to the lips, and her chin had come up, and Dane had seen that face once before, through the window of Russ's truck, with a pistol against the glass. That time she'd waited till the boy looked down, and thrown it into reverse.

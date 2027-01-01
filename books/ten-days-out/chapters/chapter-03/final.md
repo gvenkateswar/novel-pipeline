@@ -18,7 +18,7 @@ He got in ahead of her by one step, which was the most he was going to get.
 
 Snow had sifted in under the sash over the sink and lay in a thin line on the floor. The house was empty. He had been sure it wouldn't be.
 
-She packed fast, clothes into a canvas bag. She opened the pantry for matches. Inside the door was a pencil drawing of the rocks at the harbor mouth, with one line running through them.
+She packed fast, clothes into a canvas bag. She opened the pantry for matches. Inside the door was a pencil drawing of the rocks, from the harbor mouth out along the point, with one line running through them.
 
 "What's that?" Dane said.
 
@@ -29,8 +29,6 @@ She sealed her phone in its zip bag and pulled a thick wool sweater on over her 
 He wanted her. He'd wanted her since she swung an oar at his head, and it was the least useful thing he could think in a house a man had broken into. He looked out the window instead.
 
 Everything Cole's lawyer needed to make go away was standing in this kitchen, putting socks in a bag.
-
-Below, the lobster boats lay on the rocks. No way off.
 
 At the door she shouldered the bag. "I'll sleep on the ferry. My old bunk in the crew room."
 

@@ -44,7 +44,7 @@ She grabbed the other radio, the Coast Guard's. "Mayday, mayday, mayday. This is
 
 "We can't leave till we've looked. We'll come as fast as we can after. Call it an hour."
 
-Mercer had made the six men up, and they had cost her the only help there was. She could have crossed on that Coast Guard boat, only Mercer never took his eyes off it, and if he'd seen her step aboard, Danny was dead.
+Mercer had made the six men up, and they had cost her the only help there was. She could have crossed on that Coast Guard boat, only Mercer never took his eyes off it, and he'd have rung Sloan.
 
 The island's radio clicked. "They're very thorough," a man said.
 
@@ -206,7 +206,7 @@ The hat went dark under her hands. They would not come off him.
 
 "Yes."
 
-She bent down, with her hands where they were, and kissed him. He tasted of salt and gunsmoke. She'd meant it to be quick, and his cold mouth was getting warm under hers, and she wanted Pruett, and the other side of it, and him with nobody paying him, and she wanted it so much that she forgot to listen.
+She bent down, with her hands where they were, and kissed him. He tasted of salt and gunsmoke. She'd meant it to be quick, and his cold mouth was getting warm under hers, and she wanted him so much that she forgot to listen.
 
 Below her, the phone rang.
 
@@ -286,7 +286,7 @@ Overhead Dane started to laugh, and it hurt him, and then Beth heard him on his 
 
 Six police had been going desk to desk on that road since Wednesday, and somebody at a desk had lied to them. Now they could knock on every door of one motel.
 
-It took them eleven minutes. Beth had the wheel, and Ned had the rail, and he never took his eyes off the ladder. She kept off the island's radio, because somebody on Cutter had told Mercer the hour.
+It took them eleven minutes. Beth had the wheel, and Ned had the rail, and he never took his eyes off the ladder. She kept off the island's radio, where anybody could be listening.
 
 "Ned," Dane called down. "They've got him. He's asking if he can bring the fudge."
 
@@ -304,7 +304,7 @@ After a while Ned got up. He found the open cuff hanging from his wrist and clos
 
 * * *
 
-Once more on the way Ned took the wheel while Beth went up and pressed the hat back, until Dane said she was fussing.
+Once more on the way Beth unlocked Ned, and he took the wheel while she went up and pressed the hat back, until Dane said she was fussing. Then Ned shut the cuff on the rail again himself.
 
 A little before four the lights of Pruett came up. She brought the ferry in against the pier slowly, on the first try.
 
@@ -318,7 +318,7 @@ At the ambulance doors Dane turned his head to her.
 
 "Sloan's still loose tonight. Ten o'clock. Will you go in without me?"
 
-If she said yes, she walked in to the grand jury alone, with Sloan somewhere near and Dane in a hospital bed. Somebody on Cutter had told Mercer the hour, and could do it again, and she didn't know who.
+If she said yes, she walked in to the grand jury alone, with Sloan somewhere near and Dane in a hospital bed.
 
 The ambulance man closed the doors.
 

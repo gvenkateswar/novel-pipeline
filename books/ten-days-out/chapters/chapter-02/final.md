@@ -40,9 +40,9 @@ His phone buzzed on the table. He read it.
 
 The police boat's engine ran the whole time they argued. It was tied at the float, the floating dock below the stone pier where every boat but the ferry tied up. Snow blew flat across the harbor in the gray first light. The officer at the wheel checked his watch. Dane stood with his back to the boat, watching the only way down the pier.
 
-"Ten minutes," the officer said. "After that the sea closes the bay, and I can't come back for you. Not tomorrow. Maybe not for days."
+"Ten minutes," the officer said. "After that the sea closes the bay, and I can't come back for you. Maybe not for days."
 
-Beth had the boat's bow rope in her hands. The officer was waiting on her.
+Beth had the boat's bow rope in her hands.
 
 She put one foot on the boat's edge.
 
@@ -50,7 +50,7 @@ Her whole body leaned toward that boat. Nothing had pulled at her like it since 
 
 Then she looked up at the pier.
 
-Ned was up there alone with the ferry's ropes, going from post to post on his bad hip, one hand on his side. The wind was coming round.
+Ned was up there alone with the ferry's ropes, going from post to post on his bad hip, one hand on his side.
 
 She took her foot back. "No."
 
@@ -60,11 +60,11 @@ Dane put his boss on speaker.
 
 "She won't get on the boat. Tell her what you told me."
 
-"The truck was clean when the troopers stopped it, so her eyes are the whole case."
+"The truck was clean when the troopers stopped it. They'd had hours to unload it, so her eyes are the whole case."
 
-"The grand jury sits Monday the twenty-third," Dane said to Beth. "That's a room of ordinary people who decide if there's a trial. The prosecutor wants you in the room, and if they don't indict him that morning, Cole walks at two."
+"The grand jury sits Monday the twenty-third," Dane said to Beth. "That's a room of ordinary people who decide if there's a trial. They arrested Cole Varney last night on your word. They can hold him till that Monday, and if you're not in the room to say it again, he walks out at two."
 
-"Six hours," Beth said, "and I'm already 'the witness.'"
+"I called it in six hours ago," Beth said, "and I'm already 'the witness.'"
 
 The truck was clean. Cole Varney had paid for the flowers at the funeral of the boy she taught to row, and his truck was clean. Her hands tightened on the rope until they hurt.
 
@@ -86,7 +86,7 @@ Dane looked at Beth. "Half past ten. You called at midnight. He was on his way b
 
 "So that's three," Dane said.
 
-Half past ten at night to three in the morning. The man had crossed the bay in the sleet and sat out there in the dark, waiting for her lights to go out.
+The man had crossed the bay in the sleet and sat out there in the dark, waiting for her lights to go out.
 
 "I'm the only one who saw that kid with the drugs," Beth said. "If I run, Cole's people learn that kicking in a witness's door works. And look at Ned. He can't tie that boat up for a storm by himself."
 
@@ -116,7 +116,7 @@ For one second she was glad. She kept her eyes on the water. Beside her, Dane ha
 
 By seven the wind had gone round, and it was pushing the ferry onto the pier.
 
-The ferry's steel side ground against the stone with every wave, a long low groan that came up through the pier into her boots. There was ice on the posts already. Snow came sideways through the pier lights.
+The ferry's steel side ground against the stone with every wave, a long low groan that came up through the pier into her boots. Snow came sideways through the pier lights.
 
 She and Ned were doubling the ropes. Every rope that held the ferry to the pier got a second one beside it. Ned, whose own boy had lasted one winter on deck and gone to the mainland, worked the posts up on the pier. Beth worked below him on the float, between the ferry and the stone, where the back ropes came down. She pulled her gloves off with her teeth to tie the knots that mattered. Her fingers went white in a minute. She tied them anyway.
 
@@ -184,7 +184,7 @@ Ned came down off the ferry and sat on a post with his hand on his hip.
 
 "Your hip."
 
-"It's sixty-four, Bethie. It does what it likes."
+"It's sixty-four. It does what it likes."
 
 "You can't swim," Beth said.
 

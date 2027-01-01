@@ -36,7 +36,7 @@ A click, and a different hum behind it.
 
 "Dad? It's all right here. I've got a TV. I'm eating and everything."
 
-He sounded happy. Danny thought somebody was being good to him, and he didn't know he was a prisoner.
+Danny thought somebody was being good to him, and he didn't know he was a prisoner.
 
 The click again, and the soft voice. "And the young man?"
 
@@ -132,7 +132,7 @@ Dane had rubbed a little dry flour into her cheeks. He had both her hands shut i
 
 "Then I'd better be good."
 
-"Tess is out on the road with her eye to a crack in the door. If his glove comes off, she's bringing the whole store in."
+"Tess is out on the road with her eye to a crack in the door. If his glove comes off, she's bringing the whole store in. I can't put Russ on the harbor steps. Mercer would see him and ask what he's guarding."
 
 He couldn't touch Mercer, who had to walk out of here and tell Sloan what he saw. Ned's phone would be on in his coat, with the call open, so Dane could listen.
 
@@ -210,13 +210,11 @@ Ned came in from the harbor steps, alone, and held out his wrists. "Mercer put o
 
 "No," said Ned, looking right at her, and that was true. Then he looked at the ice. "He says it'll clear by Sunday."
 
-Last night she'd asked him about Russ's porch, and got the wind.
-
 "That's weather, Ned," she said. Her teeth had started to knock. "You give me weather when you're hiding something. What did you tell him?"
 
-"Be cold behind it," said Ned.
+"It'll turn cold after," said Ned.
 
-At one, on the stroke, in Tess's stockroom, Ned's phone lit.
+At one, in Tess's stockroom, Ned's phone lit.
 
 *My condolences. Your son is comfortable.*
 

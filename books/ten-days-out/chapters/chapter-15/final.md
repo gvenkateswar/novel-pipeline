@@ -4,7 +4,7 @@
 
 Beth Calloway sat in a parked car in borrowed shoes, with a marshal's blood still under her fingernails, and looked across Federal Street at the man who had been holding Ned's son. Martin Sloan, Cole Varney's lawyer, was small and neat, in a good coat, with a paper cup of coffee. She'd only ever heard him.
 
-"They've sewn Reyes up, and he's complaining about the bed," said Dane's boss, beside her. "When Sloan sees you alive, he'll ring the man who's been holding Danny. He doesn't know we've got that man, and his phone, and Danny."
+"They've sewn Reyes up, and he's complaining about the bed," said Dane's boss, beside her. "When Sloan sees you alive, he'll ring the man who's been holding Danny. He always steps round a corner to do it. He doesn't know we've got that man, and his phone, and Danny."
 
 "So I walk past him," said Beth.
 
@@ -30,7 +30,7 @@ Inside, Beth watched Sloan through the glass.
 
 "He's carrying two phones," the deputy said. "That cheap one would show on the X-ray at the door."
 
-On Thursday he'd told Beth, so kindly, that if she stayed home Danny would live. Now Sloan looked past her at the stairs. Once she was up them, nobody could get a word to her. He had a minute and a half, maybe, to have Danny hurt and come back and tell her.
+On Wednesday he'd told Beth, so kindly, that if she stayed home Danny would live. Now Sloan looked past her at the stairs. Once she was up them, nobody could get a word to her. He had a minute and a half, maybe, to have Danny hurt and come back and tell her.
 
 He looked at the two guards on the front steps, set his coffee down on the pavement, and walked fast round the corner of the building, where they couldn't see him.
 
@@ -140,7 +140,7 @@ Cole looked at the door Ned had gone through, and nearly smiled. Then he looked 
 
 "You think it was just Ned?" he said.
 
-Beth's mouth went dry. Somebody on Cutter had told Mercer the hour last night.
+Beth's mouth went dry.
 
 "I'm on it," said Dane's boss, from the top of the stairs. "Tell Reyes. He's outside, and he's supposed to be in bed."
 

@@ -4,7 +4,7 @@
 
 The kid wrote the way kids wrote, all small letters, and by midnight Dane could write it too. No names. The phone was a cheap one with no lock, and Beth was reading it aloud by its own light, her breath showing.
 
-She sat on the daybed in the kitchen of an island summer house, up the path from the cove. It belonged to a dentist from Pruett, and she shut it up for him every October. Dane knelt on the floor with gauze and tape from the man's bathroom cabinet, closing her knee.
+She sat on the daybed in the kitchen of an island summer house, up the path from the cove. It belonged to a dentist from Pruett, and she shut it up for him every October. Dane knelt on the floor with gauze and tape from the man's bathroom cabinet, closing her knee, his own scalp stiff with dried blood.
 
 "This is Friday," she said. "The number with no name wrote to the boy."
 
@@ -232,13 +232,13 @@ Dane got Ned up and into a chair, because of the hip. Ned looked past the lanter
 
 Dane looked at his watch. "Ten to four."
 
-"There's a man rings me at six. On the stroke."
+"There's a man rings me at six. Never late."
 
 "What man?"
 
 "He's never said. He's very polite."
 
-Dane had the name already. Martin Sloan, Cole's lawyer, who was paying to have her killed.
+Dane had the name already: Martin Sloan, Cole's lawyer.
 
 "Let him ring," Beth said.
 

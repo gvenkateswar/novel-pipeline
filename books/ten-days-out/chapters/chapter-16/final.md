@@ -190,7 +190,7 @@ The water ran.
 
 Beth had nothing to say to that, and she didn't try.
 
-"He got shot on your step," said Tess.
+"Russ got shot on your step," said Tess.
 
 "He did," Beth said. "I can't pay that back."
 
@@ -222,7 +222,7 @@ She held out a plate, dripping.
 
 Three pie tins stood on Beth's counter, two of them empty, and Russ had one arm in his coat.
 
-"The woman they found in New Bedford," Beth said to Dane. "Does a cell stop people like that?"
+"The New Bedford woman they found again," Beth said to Dane. "Does a cell stop people like that?"
 
 "Not always. So I watch the door." He was by the black window. "The kid finally gave them his last name. It's Pelletier. Kyle Pelletier, and he's nineteen."
 
@@ -230,23 +230,13 @@ Beth said the name over once, to keep it, and put down the cloth.
 
 "There's something else," she said. "You're two of the four it could be, so I want it said to your faces."
 
-"On Monday Cole Varney said to her, 'You think it was just Ned?'" said Dane. "The police have Mercer's crew, and one of them is talking. He says a voice from Cutter came on the radio on Sunday night, at twenty past nine, and told Mercer we were leaving at ten."
+"On Monday Cole Varney said to her, 'You think it was just Ned?'" said Dane. "The police have Mercer's crew, and one of them is talking. He says somebody on Cutter got Mercer on the radio on Sunday night, at twenty past nine, on a channel nobody here uses. Mercer held it to his ear, and nodded, and told his crew ten o'clock. The man never heard the voice, so he can't say if it was a man or a woman. Mercer won't say."
 
 "I was looking at Ned at twenty past nine," said Beth. "He talked to nobody but us."
 
-"Ned never told Mercer when we were leaving," Dane said. "Somebody else on this island did."
-
 Russ counted it out on his fingers. "Who knew ten o'clock? Tess knew. I knew. Walt and Joan knew."
 
-"That's all of you," said Dane. "The man says it came in on a channel nobody here uses. So hearing it or missing it proves nothing, for any of the four."
-
-"Mercer said it to me himself, out there," said Beth. "'Days, it's been mended. I only heard tonight.'"
-
-"He was cursing them for it, the man says," said Dane. "Whoever it was had known for days that the wheel was mended."
-
-"All four of you knew that," said Beth. "Walt cut the patch, and he'd told the pair of you and Joan by Saturday breakfast."
-
-"They'd known other things, too, and kept quiet all week," Dane said. "They held out till Sunday night, and then they didn't."
+"All four knew by Saturday that the wheel was mended, too," said Dane. "Whoever it was kept that from Mercer till Sunday night."
 
 "So it's somebody who didn't want to," said Beth.
 

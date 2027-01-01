@@ -20,11 +20,11 @@ Beth counted out four dollars and change and came up a penny short.
 
 "No." Beth dug one out of her coat pocket and set it on the counter. Then she zipped the box into the pocket inside her coat.
 
-The whole road had heard Russ's windows go last night, and nobody needed telling who the witness was.
+The whole road had heard Russ's windows go last night, and nobody needed telling who the witness was. So Dane had picked daylight and a full store, where nobody could come at her without being seen.
 
-"That's the most anybody's spent in here since they locked up Cole Varney," Walt said.
+"That's the most anybody's spent in here since they locked up Cole Varney," Walt said. "I'm still paying him for my truck."
 
-"Hush, Walt," Joan said. "Everybody in here has owed Cole Varney something, you and me both."
+"Hush, Walt," Joan said. "Everybody in here has owed Cole Varney something."
 
 She steered him out by the elbow. Tess came around the counter and hugged Beth hard, eyes shut, cheek on her shoulder.
 
@@ -60,7 +60,7 @@ Dane took the front, Russ the back with the shotgun. Nobody was in the house. Th
 
 "He washed up," Russ said. "I don't wash up."
 
-On the wet floor there was one clean boot print, and beside it a long smear where the other foot had dragged. This was the man who had come into Beth's kitchen and called her name.
+On the wet floor there was one clean boot print, and beside it a long smear where the other foot had dragged.
 
 Russ saw it too. "That's the kid off Cole's boat. He worked the back of it two summers. Bad leg, the man in Pruett said. I should've had him then." He shook his head. "Everybody called him kid. I don't think anybody ever asked his name."
 
@@ -70,7 +70,7 @@ Dane went cold down to his boots. The man who was trying to kill her had sat her
 
 The kid was at her truck door.
 
-He had his back to the house and a pistol against the glass, and he was talking. He had watched them come from that chair, gone round through the trees, and crossed the open snow on that foot, all in the minute Dane's back was to the window. He was good at this too.
+He had his back to the house and a pistol against the glass, and he was talking. He had watched them come from that chair, gone round through the trees, and crossed the open snow on that foot, all in the minute Dane's back was to the window.
 
 Dane had the gun up, and he couldn't fire.
 
@@ -122,7 +122,7 @@ A coffee mug had left a brown ring across one corner, and there were four old pi
 
 * * *
 
-Dane dripped melted snow on Tess's floor and watched Beth hold the picture up to a pale square on the cork board. It fit.
+Dane watched Beth hold the picture up to a pale square on the cork board. It fit.
 
 "First week of September," Tess said. "I figured some summer kid wanted it. I'm filling you a box, Beth." She went into the back.
 
@@ -164,9 +164,9 @@ He saw that land. She stood there with it for a moment, and then she turned roun
 
 "Russ, I need the key to the north-side house," she said, out loud, to all three. "Tess, I need that box. Ned, I need a ride up there."
 
-Nobody made her ask twice. Russ laid the key in her palm. "Four miles," he said. "It's the last one on my list with wood in it." Tess put the box in Dane's arms, and Ned went to hold the door.
+Russ laid the key in her palm. "Four miles," he said. "It's the last one on my list with wood in it." Tess put the box in Dane's arms, and Ned went to hold the door.
 
-"Then it's three," Dane said, for Beth alone. "If he finds us there, it's one of them, and you'll have to say so."
+"Then it's three," Dane said, for Beth alone. "If he comes, I mean to be outside that house waiting for him. And then it's one of them, and you'll have to say so."
 
 She looked at Russ, and at Tess, and at Ned holding the door for her. Her fingers had closed over the key until the knuckles went white.
 
@@ -194,7 +194,7 @@ He sat. She got down on the floor between his boots, leaned back against him, an
 
 "I hear better than you do," she said. "You watch. I'll listen."
 
-In nine years he had never kept watch with anybody. Her heart went slow and even under his palm, and he wanted her, and he could feel her listening.
+He had never kept watch with anybody. Her heart went slow and even under his palm, and he wanted her, and he could feel her listening.
 
 After a while she held the picture up over her shoulder, into the lamplight, where they could both see it.
 

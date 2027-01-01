@@ -144,7 +144,7 @@ Beth lay flat on the iced rock above the east cove and watched a strange skiff g
 
 Dane had asked her which way along the shore was quietest, and he'd never once told her to stay behind. It had taken them until the light was going.
 
-They were pressed together from shoulder to boot, his chest across her back, so anybody looking up would see one shape. His breath was in her ear. She was cold, and she was frightened, and she wanted him.
+They were pressed together from shoulder to boot, his chest across her back, so anybody looking up would see one shape. His breath was in her ear. She was cold, and she was frightened.
 
 In the shelter of the point sat the big fishing boat the strange skiff had come from, showing one light. Nothing could cross from the mainland, and it hadn't tried. It was white with old ice, so it must have sat out the storm behind the next island and crept round in the lull. One man stayed at the skiff's engine with a rifle across his knees. The other came ashore and stood over the kid. He was big and slow, in his sixties, with a gray beard and no hat, in a stiff new orange coat.
 

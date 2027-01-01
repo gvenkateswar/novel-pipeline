@@ -6,11 +6,11 @@ Dane Reyes walked forty steps behind Beth Calloway up the harbor road, because s
 
 "I want to see the house before I hear you explain it," she'd told him.
 
-The snow squeaked under his boots, and he looked at every pair of hands he passed. A neighbor sat on each porch with a shotgun across the knees, and nobody was getting up that road tonight without being shot by somebody's aunt.
+He looked at every pair of hands he passed. A neighbor sat on each porch with a shotgun across the knees, and nobody was getting up that road tonight without being shot by somebody's aunt.
 
 "It'll go flat tomorrow at dark," Joan called from hers, "and stay thick, and blow again before light."
 
-Beth went into her house alone and shut the door, and Dane watched through the kitchen window. She put one taped finger on her captain's license, back on its nail. She went up two stairs to look at the school picture. She turned a mug on its hook to see which way the handle went. It went in, the way she liked. He'd checked every one twice.
+Beth went into her house alone and shut the door, and Dane watched through the kitchen window. She put one taped finger on her captain's license, back on its nail. She went up two stairs to look at the school picture. She turned a mug on its hook to see which way the handle went. It went in, the way she liked.
 
 Then she looked down. By the door, next to her boots, was his own bag.
 
@@ -126,21 +126,21 @@ The first of the three lamps on the pier went out at nine on Sunday night, over 
 
 Dane had sent the other guards home at dusk, when the water went flat. "You saw her land it," he'd told them. "It's not going anywhere till Tuesday." Anything twenty people knew, Mercer would hear. This one had stayed, with his shotgun, looking at the kid's window. Dane stood in the way.
 
-Joan came down from the ferry office, where the switches were, and took the man by the arm. "Come on, dear. You've not eaten." She walked him to the road.
+Walt left the ropes and took the man by the arm. "Come on. You've not eaten." He walked him to the road.
 
-"Next one at half past," Dane told her, when she came back. "The last one when we go. Ten."
+"Next one at half past," Dane told Joan, in the door of the ferry office. "The last one when we go. Ten."
 
-"Ten," said Joan, and went in to her switches and her radio. From the water, an island going to bed.
+"Ten," said Joan, and went in to the light switches and her radio. If Mercer was watching, it would look like an island going to bed.
 
 "I hate this," Dane said to Beth. "I'd tell nobody. We told three people a house, and it burned."
 
 "I told them," she said. "I won't lie to their faces now, either. The ropes won't throw themselves. If I'm wrong, it's my doing."
 
-Walt was on his knees at the back post with a kettle, thawing the ropes out of the ice, the co-op's radio clipped to his coat. "Ten," he said. "I'll need all of it."
+Walt was on his knees again at the back post with a kettle, thawing the ropes out of the ice, the co-op's radio clipped to his coat. "Ten," he said. "I'll need all of it."
 
-The fire truck stopped by the pier with its headlights off, its radio glowing on the dash and Tess steering with one hand. It would take her an hour to get the lamp to the point like that. "Ten, Marshal," she said through the window, and crept on.
+The fire truck stopped by the pier with its headlights off. Tess worked the dash radio and the wheel with the same left hand. It would take her an hour to get the lamp to the point like that. "Ten, Marshal," she said through the window, and crept on.
 
-Russ lay on his couch with the big radio at his elbow and the telephone on his chest, writing a list. At ten he had to ring every porch, before somebody's aunt heard an engine in the dark and shot at it. "Ten," he said, and gave Dane his old handheld radio.
+Russ lay on his couch with the big radio at his elbow and the telephone on his chest, writing a list. At ten he had to ring every porch, before somebody's aunt heard an engine in the dark and shot at it. "Am I scared for Tess? I am. I can't even stand up," he said. "Ten." He gave Dane his old handheld radio.
 
 * * *
 
@@ -158,7 +158,7 @@ Nobody had told him. Dane's hands stopped on the knot.
 
 "I want you by the wheel," Beth told Ned. "You hear breaking water before anybody sees it."
 
-"There's something you need first, Bethie. That lawyer always asks me the weather. It's a sign. I gave it to Mercer, in the water. Foul means you're staying. Clearing means you're going."
+"There's something you need first. That lawyer always asks me the weather. It's a sign. I gave it to Mercer, in the water. One kind of weather means you're staying. The other kind means you're going."
 
 Beth had missed the noon call. She looked at Dane, who'd sat through it.
 
@@ -166,13 +166,13 @@ Beth had missed the noon call. She looked at Dane, who'd sat through it.
 
 "The weather," said Dane. "Ned said it'd blow till Tuesday. I kept waiting for Sloan to ask about the wheel, and he never did."
 
-"So you told him I'm staying," she said to Ned.
+"Which kind did you give him?" she asked Ned.
 
-"I did."
+"Staying."
 
-"Or foul means she's going," said Dane, "and you've told him that."
+"Or you told him she's going," said Dane, "and they're out there waiting, and nobody but you knows which."
 
-"It might," said Ned. "You've only got me."
+"That's so," said Ned. "You've only got me."
 
 "Then we go now," Dane told Beth.
 
@@ -206,7 +206,7 @@ She bent her head. He tied it at the back of her neck, and took longer over the 
 
 At ten the last lamp went out, and Walt threw off the ropes, and all up the harbor road, one after another, telephones began to ring.
 
-Beth switched on the two radios, the Coast Guard's and the island's, and took the ferry out with no lights on. There was a moon up there somewhere, and none of it was getting through. Mercer's one light shone behind the point. Past the harbor mouth sat one white light, the Coast Guard, under orders not to touch Mercer till she was across, or Danny was dead.
+Beth switched on the two radios, the Coast Guard's and the island's, and took the ferry out with no lights on. Mercer's one light shone behind the point. Past the harbor mouth sat one white light, the Coast Guard, under orders not to touch Mercer till she was across.
 
 "Left a touch," said Ned, listening.
 

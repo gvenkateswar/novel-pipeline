@@ -74,21 +74,15 @@ Dane put the kid on the wheelhouse step, green and tied, and cuffed Ned to the r
 
 She looked round. He was watching the spokes turn under her hands. He knew she'd lied to that lawyer, and that the lie could get his son killed. Now he knew what she'd be leaving on.
 
-"Let me see to those, Bethie," he said. "There's scissors in the box."
+"Let me see to those, Bethie," he said. "It'll want cutting away, that skin."
 
-"There's no scissors. They're rusted shut. I threw them in my yard."
+"With what? The scissors are rusted shut. I threw them in my yard."
 
-"He had a knife," said the kid. "At that house. Marshal said."
+"He had a knife," said the kid. "At that house. Ask him what for."
 
-"It was for your sleeve, son," Ned said. "I'd been told the other thing."
+Ned looked at her, and then at the spokes. He'd been told to kill this boy, and he'd gone for a knife. She wanted to ask him again, and she was afraid to.
 
-He'd been told to kill this boy, and he'd walked through a storm to cut a sleeve. She wanted it to make more difference than it did.
-
-"You could have said they were rusted," said Dane, from the door.
-
-"Who'd have believed me?" Ned said.
-
-The first-aid box had been empty since Russ's leg. Dane took off his coat, then his shirt, and put the coat back on over his bare chest. He ripped the shirt down its seam with his teeth. He held out his palm for hers, and waited.
+Dane came back with the first-aid box, which had been empty since Russ's leg. He took off his coat, then his shirt, and put the coat back on over his bare chest. He ripped the shirt down its seam with his teeth. He held out his palm for hers, and waited.
 
 She steered with her right and gave him her left, then changed over.
 
@@ -188,7 +182,7 @@ By the time field glasses winked on the big boat's deck, she had let the ferry s
 
 It hit nose first, and the whole pier shook, and the men on it swore at her by name. Walt put both hands over his face. They had to drag the back end in with a truck.
 
-Dane heaved the old bent rod up onto the pier, where the glasses could find it.
+Dane heaved a bent length of scrap pipe up onto the pier, where the glasses could take it for the rod.
 
 "That was the worst landing I ever saw," he said in her ear.
 
@@ -196,7 +190,7 @@ Dane heaved the old bent rod up onto the pier, where the glasses could find it.
 
 "It's finished," she called to the men. "It's not going anywhere."
 
-Walt looked at the rod and kept his mouth shut. He'd told nobody about the patch, he said, but the people he worked beside.
+Walt looked at the pipe and kept his mouth shut. He'd told nobody about the patch, he said, but the people he worked beside.
 
 The sea still broke white across the harbor mouth. Both its lights were gone, and the side of somebody's lobster boat, still painted, rolled over slowly in the only way out. Only somebody who knew those rocks could take a boat through that in the dark. That was her, on Sunday night, when the sea lay down.
 

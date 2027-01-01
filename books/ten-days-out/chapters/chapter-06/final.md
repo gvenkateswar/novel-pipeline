@@ -76,9 +76,9 @@ It came out flat, she was that angry. Tess, Russ or Ned had told that boy where 
 
 "Then we're a minute behind him all the way to the water, and he gets in his skiff and he's gone. He has to go round by the bank. We go straight across the low rocks, and we're standing in front of him."
 
-"The sea's on those rocks."
+"The sea's on those rocks, and you're the whole case."
 
-"He knows who told him. I want to hear it."
+"He's the other half of it. He knows who told him."
 
 Dane looked at the ice and the black water.
 
@@ -128,7 +128,7 @@ Beth went quiet when she was scared. Now she screamed his name, and it was the l
 
 Then the cold.
 
-For the first second it was only his chest, locking shut. Then he gasped, and got one mouthful of sea, and shut his teeth against the rest. He had talked his way through every bad night of nine years, and now he had no voice at all.
+For the first second it was only his chest, locking shut. Then he gasped, and got one mouthful of sea, and shut his teeth against the rest. He had talked his way through every bad night he'd had, and now he had no voice at all.
 
 His handcuffs tore off his belt. A rock came out of nowhere, caught his hip, and he lost which way was up. He was going to drown here, and she was going to have to watch.
 
@@ -182,7 +182,7 @@ She got the wet clothes off them both and dragged every blanket in the house ont
 
 "You warm the middle first," she said.
 
-He thought about the cold and nothing else. The shaking came in long rounds, and then in shorter ones, and then his fingers started to burn.
+The shaking came in long rounds, and then in shorter ones, and then his fingers started to burn.
 
 "You let go of my hand," Beth said.
 

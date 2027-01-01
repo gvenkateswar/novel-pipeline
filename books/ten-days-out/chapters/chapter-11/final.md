@@ -16,7 +16,7 @@ She'd nearly had the rod's one stuck bolt turning, and then he'd breathed on her
 
 "Why's Sloan still walking about?" she said.
 
-"They've watched him make two of those calls," Dane said round the light. "He looks at his watch and steps round a corner. But the minute the prosecutor takes him, whoever's sitting with Danny doesn't get his phone call. So if we arrest Sloan today, Danny's dead."
+"If he's arrested," Dane said round the light, "whoever's sitting with Danny doesn't get his phone call, and kills him."
 
 She took the light out of his teeth and kissed him, and he tasted of cold metal, and his hand came up under her braid and held her head off the steel, and it was slow, and it got away from her, and the wrench slid out of her fingers and rang on the floor.
 
@@ -24,9 +24,9 @@ She took the light out of his teeth and kissed him, and he tasted of cold metal,
 
 "I know what it was." Her mouth was still an inch from his. "Send that boy to Portland, then. Or Ned. One of them can say it, and I can sleep."
 
-"The prosecutor won't go in with just those two. Everybody who saw what was in that truck got paid for it, Beth. You're the only one who just saw it."
+"Everybody else who saw what was in that truck got paid for it, Beth. You're the only one who just saw it."
 
-She'd been hoping somebody else could go. She hadn't known it till now. She put everything into the wrench, and the bolt gave.
+She'd been hoping somebody else could go. She put everything into the wrench, and the bolt gave.
 
 Ned's phone lay on her chest, showing one bar.
 
@@ -34,15 +34,11 @@ Ned's phone lay on her chest, showing one bar.
 
 "No. Sloan might ask for him next. I want one person on this boat who isn't lying."
 
-"I think that's wrong, Beth."
-
-"I know you do."
-
-"Then it's your call," he said, "and I'm right here."
+"I think that's wrong, Beth. It's your call, and I'm right here."
 
 It rang. Three o'clock exactly.
 
-Dane shoved the hatch up for the signal, and there were Ned's boots. "You could set a clock by that man," he said, and laid his head against hers so he could hear.
+Dane shoved the hatch up for the signal, and there were Ned's boots. He laid his head against hers so he could hear.
 
 "Good afternoon," said the soft voice. "And how is the weather?"
 
@@ -50,7 +46,7 @@ She watched the big boat. "I'll stay home," she said, out loud. "The steering's 
 
 A pause. "I'm so glad. Our friend will keep you company till two on Monday."
 
-The line went dead. If Sloan found out she'd lied, he'd have Danny killed.
+The line went dead.
 
 Ned's face came over the edge above her, upside down against the gray, with snow in his beard. His eyes were wet.
 
@@ -74,7 +70,7 @@ Quick boots came over the deck.
 
 Dane stood up in the opening and held out the key to the cuffs. He couldn't go himself, with the kid locked in the cabin and that boat looking for Beth.
 
-"Ned and the boy both saw a judge over my phone this morning," he said. "They've each got a lawyer in Portland now. Ned belongs to the court, so don't lose him. Take two men off the pier, one for each elbow."
+"Ned belongs to a judge now," he said, "so don't lose him. Take two men off the pier, one for each elbow."
 
 "One of them's Walt," said Tess. "Walt can't look at a cut finger."
 

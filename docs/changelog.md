@@ -133,3 +133,11 @@ Ten agents (market-analyst, niche-spotter, comp-reader, story-architect, bible-b
 
 
 - Audit tool: a book can override a bible motif cap in `motif-caps.txt` (name | cap) when an approved outline changes how often a motif must appear and the bible has not been re-approved.
+
+## Jan 1, 2027 — First full rebuild through the story editor (Ten Days Out v5)
+- A 12-chapter rebuild ran in one session by planning every chapter first, then drafting in order while earlier chapters moved through continuity, dialogue, voice and the two readers. What made it work: a standing brief for all chapter agents (`chapter-agent-brief-v5.md` in the book folder) and a running notes file that carries each planner's and each fix round's new facts forward (`planner-notes-v5.md`). Both should become templates under `books/_template/`.
+- Parallel lanes drift. Fix rounds on early chapters changed facts that later chapters had already used (the knife answered twice, the pencil line in two places, who offered what in the break). A whole-book continuity pass in manuscript mode with commitments is required before any whole-book read; it found 3 MUST and 6 SHOULD.
+- Agents in this environment often have no shell: every length they report is a hand count and runs 40 to 140 words low. The orchestrator must run `wc -w` after every step.
+- Writers ran 5 to 10% over target on every chapter even when told to aim under. Set beat-sheet targets 7% under the length wanted.
+- The voice editor's audit run overwrites `reviews/audit-manuscript.md` unless told otherwise; per-chapter copies are saved as `reviews/audit-chNN-v5.md`.
+
