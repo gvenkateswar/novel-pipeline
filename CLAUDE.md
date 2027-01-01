@@ -26,7 +26,7 @@ outline.md              chapter breakdown
 continuity-log.md       chapter-by-chapter record, plant ledger, numbers ledger
 research/               market research, angles, domain check
 chapters/chapter-XX/    beats, draft, issues, draft-revised, final, reader-notes
-reviews/                audit reports, sample-reader reports, external rounds, revision briefs
+reviews/                audit reports, sample-reader reports, story edits, external rounds, revision briefs
 manuscript.md           clean assembled text (built by the orchestrator)
 ```
 
@@ -34,11 +34,13 @@ manuscript.md           clean assembled text (built by the orchestrator)
 
 ## What the system learned (read before running anything)
 
-Two novellas went through this pipeline in October 2026 (`docs/changelog.md`). Three findings shape every rule below:
+Two novellas went through this pipeline in October 2026 (`docs/changelog.md`). Four findings shape every rule below:
 
 1. **Nobody owned whether the book was any good to read.** Every agent graded accuracy and consistency. Both books scored 8/10 from outside editorial panels, and the author stopped listening to one of them at 29% because it was boring. The sample reader, the pull gate and the human gate exist for this. A boredom flag outranks any score.
 2. **Every editing stage subtracted and none added.** Prohibitions piled up round by round and drained the prose. Rules now come in pairs: any new prohibition is paired with a positive requirement, and the bible's World rules have a ceiling of 20.
 3. **The pipeline could not see what the page had revealed, promised or cost.** Agents that have read the bible read the book they expect. The sample reader and cold reader never see planning files; the plot auditor and the commitments check exist to catch what a fix promises elsewhere.
+
+4. **Nobody owned the shape of the whole book** (added Dec 31, 2026). Ten Days Out took six revision rounds and fourteen tournaments and its whole-book pull stayed at 5.2, because its faults were in the plan: one loop repeated through the middle, a traitor the reader named in Ch 01, and nothing to wait for after the reveal. Tournaments choose among versions of the same beats. The story editor and the shape gate exist to change the beats.
 
 **Reader calibration (Oct 29, 2026).** 40 published romances and 611 scored reviews are summarized in `docs/reader-calibration.md`. Its rules are in the romance genre map and the agents: the one-talk test for every conflict between the leads (logic gate), age-true leads, the courtship on the page, motif caps on pet names, and the packaging check below.
 
@@ -50,6 +52,7 @@ Also: the writer misses word targets by about 10% either way; the voice editor f
 
 - **Human gate (veto window).** The author's goal is a series factory with as few human gates as possible (`docs/factory-plan.md`). So on autopilot the gate is a **veto window**, not a stop: after Ch 01, at the sample mark, and after Ch 03, send the author the chapter(s) in the format readers use (text-to-speech counts), ask exactly "Where did you drift? Would you keep going?", record the send in the brief's human-gate log, and **keep going**. If the author says "boring" or "I'd stop" within 48 hours, the work goes back to the outline or the beats (a tournament, never line edits), and anything drafted after the sample is discarded. Silence is not approval: the brief records the verdict as open until the next real-reader signal (author, paid readers, sales). Every real verdict is added to `docs/calibration.md`. The window is retired once judge-vs-human agreement there reaches 80% on ten fresh samples.
 - **Pull gate.** From the sample reader: a stop inside the sample, "Buy: no", any scene at pull ≤ 2, a sample whose scene scores average under 3.5 of 5, or a chapter the whole-book read scores ≤ 5 of 10, is a structural failure. It triggers a **tournament** (`docs/judging.md`): three variants from revised beats, judged blind in pairs, the winner through the normal pipeline. Never line edits, no one-revision cap. The simulated readers are calibrated against the author's verdict on the first two books (both excruciating; both passed every simulated read), so treat them as a smoke test: a pass means nothing until the author has read it, and a fail is final **with one exception, added Oct 28 evening after the first tournament:** a fail does not retrigger a tournament on text that has already been through one and won the judge panel at 5 of 6 or better, or on chapters the author has already read and said "keep going" to (`docs/calibration.md`). In that case the fail is logged in the calibration table, reported to the author above every score, and sent with the chapter as a veto-window send; the author's verdict settles it. The pair for this exception: a fail that names a stop line or a scene at ≤ 2 inside the changed chapter still stops the pipeline, because those are the two signals that have matched the author so far.
+- **Shape gate (added Dec 31, 2026).** @story-editor owns the shape of the whole book and is the only reviewing agent that can order a re-outline (`reviews/story-edit.md`). Before any chapter is drafted from a new or rebuilt outline, the story editor passes the outline (`reviews/story-edit-outline.md`) and the sample reader reads the whole-book synopsis (`reviews/book-synopsis.md`) one chapter at a time. A stop, a chapter at 5 or under, a secret the reader is sure of more than two chapters before its reveal, or two "I've read this chapter already" answers sends the outline back to the architect. Two rounds, then the author decides. The pair: a pass here is a smoke test like every simulated read, so the human gate still follows Ch 01 and the sample mark.
 - **Logic gate.** The plot auditor runs on `outline.md` before the bible is built. An unanswered "why doesn't the safer option work" or "how did the information travel" blocks setup until the architect answers it.
 
 ## Pipeline: Research phase (once per book)
@@ -72,6 +75,7 @@ Research is never steered by what you know about the author. If the author wants
 2. @story-architect — builds `outline.md` against the genre map named in the brief. Show the author. Approval stop.
 3. @plot-auditor — runs the logic audit on `outline.md`, saves `reviews/outline-audit.md`. Any open item goes back to the architect. **Logic gate.**
 4. @sample-reader — reads the architect's one-page synopsis of Ch 1–3 (`reviews/sample-synopsis.md`) as a buyer. If "Buy: no", back to the architect before any bible work.
+4a. **Shape gate.** @story-editor in outline mode → `reviews/story-edit-outline.md`. Then @sample-reader on `reviews/book-synopsis.md` (whole-book synopsis read) → `reviews/sample-read-book-synopsis.md`. Failures go back to the architect; two rounds, then the author.
 5. @character-designer — designs the people first (wants apart from the plot, humor, syntax profiles, the friction that is not the story, dialogue no one else could say). Saves `characters-draft.md`. Show the author the two leads.
 6. @bible-builder — builds the world around those people and folds `characters-draft.md` in unchanged. Saves `story-bible-draft.md`. Show the author the draft and the open questions.
 7. @domain-checker — checks every law, money, sport, trade and procedure fact the bible and outline depend on, with sources. Saves `research/domain-check.md`. Corrections go into the bible draft before approval.
@@ -111,6 +115,7 @@ The author can switch this on per book in `book-brief.md`. While on:
 3. @plot-auditor in **manuscript mode**: the causal audit plus the story-level audit from `docs/ai-fiction-tells.md` Part 7. Saves `reviews/manuscript-audit.md`.
 4. @domain-checker on the manuscript. Saves `research/domain-check-manuscript.md`.
 5. @cold-reader full read → `manuscript-reader-notes.md`. @sample-reader whole-book pull curve → `reviews/pull-curve.md`.
+5a. @story-editor in manuscript mode → `reviews/story-edit.md`. **If the verdict is REBUILD PART or REBUILD WHOLE, the revision round in step 7 is replaced by a rebuild:** the rebuild order goes to the author (it changes the approved outline); on approval, @story-architect re-outlines, then the logic gate and the shape gate run on the new outline, then the rebuilt chapters go through the chapter pipeline. **A whole-book pull-gate fail whose average did not move after a revision round always goes to the story editor, never to another round of tournaments** (Ten Days Out, Nov 6: 5.2 before and after).
 6. **Packaging check.** Orchestrator compares the brief's packaging promise (title promise, heat label, content notes, holiday) against the manuscript and the audit. Every mismatch is fixed in the packaging or the text before external review; readers punished every mismatch in the calibration set, both directions. Saves `reviews/packaging-check.md`.
 7. Orchestrator writes `reviews/revision-brief.md` from all of the above: binding, with completion questions a fresh reader must be able to answer from the page. Run one internal revision round (writer → continuity in **commitments mode** → dialogue doctor → voice → audit → cold read). Then the external review.
 
@@ -133,6 +138,7 @@ Any reader-notes or review file names the exact draft it read.
 - `Run chapter 3 pipeline for <slug>` · `Run chapters 3 through 6 for <slug>`
 - `Run just the voice edit on chapter 3 for <slug>` · `Check continuity on chapter 5 for <slug>` · `Cold read chapter 4 for <slug>` · `Sample read <slug>`
 - `Run audit for <slug>` · `Run manuscript stage for <slug>` · `Run external review round for <slug>`
+- `Run story edit for <slug>` (manuscript mode) · `Run story edit on the outline for <slug>` · `Run shape gate for <slug>` (story editor on the outline, then the whole-book synopsis read)
 - `Run tournament on chapter 2 for <slug>` · `Calibrate judges` (runs the judge panel on `docs/calibration.md` anchors and logs agreement)
 - `Report only for <slug>`: audit, plot auditor (manuscript mode), sample reader. Changes nothing; saves reports under `reviews/`.
 
