@@ -20,13 +20,13 @@ Beth counted out four dollars and change and came up a penny short.
 
 "No." Beth dug one out of her coat pocket and set it on the counter. Then she zipped the box into the pocket inside her coat.
 
-Nobody on Cutter needed telling who the witness was, and the whole road had heard Russ's windows go last night.
+The whole road had heard Russ's windows go last night, and nobody needed telling who the witness was.
 
 "That's the most anybody's spent in here since they locked up Cole Varney," Walt said.
 
 "Hush, Walt," clucked Joan. "Everybody in here has owed Cole Varney something, you and me both."
 
-She steered him out by the elbow. The bell rang behind them. Tess came around the counter and hugged Beth hard, eyes shut, cheek on her shoulder.
+She steered him out by the elbow. Tess came around the counter and hugged Beth hard, eyes shut, cheek on her shoulder.
 
 On the counter Tess's phone buzzed. She had it before the second buzz.
 
@@ -40,9 +40,9 @@ Russ came in stamping snow. "I've been round the shut houses on my list," he sai
 
 "Leave Beth here with me," Tess said. "I've got coffee and a door that locks."
 
-It was a kind offer, and she had a kind face, and so had Walt and so had Joan, and Dane had stood in that store for ten minutes liking people he couldn't rule out.
+It was a kind offer, and Dane had stood in that store for ten minutes liking people he couldn't rule out.
 
-"She comes with us," he said. Beth turned round to argue, and he kept his voice down, for her. "Somebody in this village sold you on Thursday. I don't know who's buying milk."
+"She comes with us," he said, and then, low, to Beth, "Somebody in this village sold you on Thursday. I don't know who's buying milk."
 
 * * *
 
@@ -62,7 +62,7 @@ Dane took the front, Russ the back with the shotgun. Nobody was in the house. In
 
 Dane was looking at the wet floor. There was one clean boot print, and beside it a long smear where the other foot had dragged. This was the man who had come into Beth's kitchen and called her name.
 
-Russ saw it too. "That's the kid off Cole's boat. He worked the back of it two summers. Bad leg, the man in Pruett said. I should've had him then." He rubbed his beard. "Everybody called him kid. I don't think anybody ever asked his name."
+Russ saw it too. "That's the kid off Cole's boat. He worked the back of it two summers. Bad leg, the man in Pruett said. I should've had him then." He shook his head. "Everybody called him kid. I don't think anybody ever asked his name."
 
 A square cut out of the island newsletter was pinned to the wall over the table. It was Beth, at the wheel of the ferry.
 
@@ -76,9 +76,9 @@ Dane had the gun up, and he couldn't fire.
 
 She was right behind him. From this window the boy and Beth were in one line with a sheet of glass between them, and a bullet that went through the boy would go on into her. Dane jerked his head at Russ, who went out the back with the shotgun to get a shot from the side, and that was a minute in deep snow, and she didn't have a minute. Dane took a step to the left to find a better line, and there was only her braid, and the boy's shoulder, and her braid again. He couldn't shout, because the boy would jump, and the finger on that trigger would jump with the rest of him. He could run for the door, but then he wouldn't be able to see her, and if the gun went off he would hear it from a stranger's front hall, and he'd know for the rest of his life that he had picked that seat for her. So he stood there with his arms out straight, and the tape she'd put on the left one pulling, and nine years of being good at this, and he did nothing at all, and the boy went on talking.
 
-Beth had turned her face to the glass. The pistol was a few inches from it. She looked straight at the kid, and she didn't look away, and she kept on not looking away, and one of her hands slid down off the wheel.
+Beth had turned her face to the glass. She looked straight at the kid, and she didn't look away, and she kept on not looking away, and one of her hands slid down off the wheel.
 
-The kid stopped talking. His head went down, like a boy's in front of a teacher.
+The kid stopped talking. His head went down.
 
 She threw the truck into reverse.
 
@@ -86,7 +86,7 @@ It went backward down the road with the engine screaming, ran off the edge, and 
 
 Steam went up from the hood. He had shot the engine, so nobody could come after him.
 
-He looked back once, and Dane saw his face. It was thin and scared, with a split lip, and it couldn't have been twenty. Then he was round the far side and going for the trees, with the truck and Beth in it between him and Dane until the spruces closed. Her head came up behind the windshield. Russ came wading round the side of the house, too late. Dane went thirty yards into the trees, and there he stopped, because every yard was a yard away from her.
+He looked back once, and Dane saw his face. It was thin and scared, with a split lip, and he couldn't have been twenty. Then he ran for the trees, with the truck and Beth in it between him and Dane the whole way. Her head came up behind the windshield. Russ came wading round the side of the house, too late. Dane went thirty yards into the trees, and there he stopped, because every yard was a yard away from her.
 
 He went back.
 
@@ -122,7 +122,7 @@ It was the day she got her captain's license, she told him, three years ago. She
 
 Dane dripped melted snow on Tess's floor and watched Beth hold the picture up to a pale square on the cork board. It fit.
 
-"First week of September," Tess said. "I figured some summer kid wanted it." She looked at the two of them, soaked to the knee. "I'm filling you a box." She went into the back.
+"First week of September," Tess said. "I figured some summer kid wanted it." She looked at Beth's face. "I'm filling you a box." She went into the back.
 
 Anybody who had ever bought a stamp could have reached that board.
 
@@ -138,7 +138,7 @@ She turned round.
 
 "It's yours," Ned said. "I've had the letter written since the day you got your license. I was waiting on you to ask."
 
-Beth's hands came down flat on the counter and stayed there. That morning she'd had a pistol at her face, and one of those hands had gone steady to the gearshift, and now she was pressing both of them into the wood to keep them still. He wanted to kiss her in front of the register, and for once in his life he had the sense to keep his mouth shut.
+Beth's hands came down flat on the counter and stayed there. That morning she'd had a pistol at her face, and one of those hands had gone steady to the gearshift, and now she was pressing both of them into the wood to keep them still. Dane wanted to kiss her in front of the register, and for once in his life he had the sense to keep his mouth shut.
 
 "You could have offered," she said.
 
@@ -148,7 +148,7 @@ Beth's hands came down flat on the counter and stayed there. That morning she'd 
 
 "Nobody hears where you sleep tonight, Ms. Calloway," Dane said, polite and slow. "Nobody."
 
-They were toe to toe at Tess's woodstove, close enough that the steam off their coats went up together.
+They were toe to toe at Tess's woodstove, their wet coats steaming.
 
 "How, then?" Beth said. "The loft's been found. My own keys are all for houses out the east road, and that's where he lives."
 
@@ -176,7 +176,7 @@ She looked at Russ, and at Tess, and at Ned holding the door for her. Her finger
 
 On the store steps, where his phone found one bar, he texted his boss the kid, the shots and the house, in full sentences with periods, and held the screen where Beth could read it.
 
-By dark he had been through every room of the north-side house and tried every lock, and the place still smelled cold, with a new fire just starting to work on it. Ned carried in the last armful of wood on his bad hip, lit the lamp in the front room for her, and went.
+By dark he had been through every room of the north-side house and tried every lock, and the place still smelled cold under the new fire. Ned carried in the last armful of wood on his bad hip, lit the lamp in the front room for her, and went.
 
 Beth took off her boots. "There's a bed upstairs," she said, "and I bought something this morning."
 
