@@ -119,3 +119,6 @@ Each planner reports facts the next planner must honor. Read before writing any 
 
 ## From the Ch 16 revision
 - Walt cut the patch and had told Tess, Russ and Joan by Saturday breakfast, so all four knew the wheel was mended. Ned has carried his copy of the letter since he wrote it.
+
+## From the Ch 13 reader-fix round (binding on Ch 14 and Ch 16)
+- The leaving runs on three pier lamps going out (nine, half past, ten). Russ telephones every porch at ten. The rocks at the harbor mouth are too shallow by half past ten, which is why ten and no other hour. Sloan never asked Ned about the wheel. Dane hates telling the four; Beth overrules him and owns it.
