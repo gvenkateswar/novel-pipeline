@@ -32,3 +32,13 @@ Each planner reports facts the next planner must honor. Read before writing any 
 - Sloan's offer: if Beth stays home Monday, Danny lives. He rings at three on Thursday. He says "the young lady" and names nobody (her name is kept for Ch 15). Ned asks "What'll you tell him, Bethie?" and she does not answer. The call is recorded and proves nothing.
 - Ned has admitted selling the boy, the night runs and the money. He has not been asked about the first-night call to Cole or about September. Why Sloan is not arrested is not raised in Ch 10: Ch 11 must answer it.
 - The scissors are rusted and lying in Beth's yard. Dane half-noticed the knife question; nobody has said it aloud. He asked "Could a ferry take that?" about the pencil line. Mercer rings Portland "before nine".
+
+## From Ch 09 beats (state for Ch 10; overrides the Ch 10 planner's assumptions where they differ)
+- They reach Tess's at nearly nine on Tuesday night. The ice room is the old plank part of the co-op.
+- Ned's two minutes with Mercer: they leave by the water door while neighbors fill the road door, so Beth (a corpse) and Dane (supposedly drowned) cannot follow. Before light Beth sees Mercer's skiff set out before her own chimney smoked, so somebody told him.
+- Ch 10 opens minutes later: Mercer and one man are nearly at the shore below Beth's house; the smoke is ten minutes old. Ned only guessed the house. Mercer waited for first light to land on those rocks.
+- Ned is tied to Tess's stockroom shelves (not cuffed at the town office); Russ has the shotgun at the stair. Only Tess, Russ and Ned know the leads are alive at the end of Ch 09. Tess is not speaking to Beth. Beth has had no sleep for two nights and her knee is re-taped; Dane slept a few hours.
+- Dane has Ned's phone and knife, the kid's phone and rifle, and his own gun. The first-aid box is at the store, unopened; the knife question is unanswered. Joan's scarf and Ned's bloodied blanket are there. Police are still placing the second phone.
+
+## Orchestrator ruling: the kid's age
+- Ch 01 (fixed) says "maybe twenty-five" from a distance. From Ch 05 on, close up, he is younger than she thought: nineteen. Say it that way ("younger than she'd taken him for") so the two lines agree.
