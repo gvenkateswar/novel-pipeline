@@ -4,7 +4,7 @@
 
 Dane Reyes lay in the snow under Beth's kitchen window at first light and watched the kid wash her dishes.
 
-The kid stood at her sink with his left arm bound to his chest in one of her dish towels. He washed a mug one-handed and set it upside down to drain, standing on his right leg and letting the left one hang, and his pistol lay on the drainboard. He'd sat in this house all Tuesday without a fire, and before light this morning he'd given up and lit her stove. The cold had beaten him.
+The kid stood at her sink with his left arm bound to his chest in one of her dish towels. He washed a mug one-handed and set it upside down to drain, standing on his right leg and letting the left one hang, and his pistol lay on the drainboard. He'd sat in this house all Tuesday without a fire, and before light this morning he'd given up and lit her stove.
 
 Ned Haskell had told Hal Mercer the boy was hiding here. Mercer had waited for first light, because no stranger could land on those rocks in the dark, and now his skiff was feeling its way in below the hill with two men in it. Ten minutes, maybe.
 
@@ -130,7 +130,7 @@ Then the kid started to shout, on his knees in the snow, at all of them.
 
 The drugs that had killed two of this island's kids came in on that man's boat, and now everyone knew it. Beth's face had gone still. They'd taken her picture in September, two months before she saw a thing.
 
-Mercer's smile went, and slowly his hands began to come up, empty, big hands in new gloves, past his belt, past his ribs. Dane watched only the hands, because a jury would want to know where they'd been, and so did he. For about three seconds they had won everything.
+Mercer's smile went, and slowly his hands began to come up, empty, big hands in new gloves, past his belt, past his ribs. Dane watched only the hands. For about three seconds they had won everything.
 
 So he saw the red fire truck late. It slid into the yard, and Tess was out of it before it stopped. She'd heard the shot from the store. She saw Russ on the step, and the blood, and nothing else, and she ran for him, straight past Mercer.
 
@@ -164,7 +164,7 @@ They heard the bone break, and they heard her scream.
 
 "There, now," said Mercer's voice, easy as ever. "That's for the radio."
 
-Then the engine. Dane went over the edge. Tess was on the stones with her right hand held against her, and the hand was the wrong shape. Mercer had done that himself, while he held her. The skiff was already thirty yards out.
+Then the engine. Dane went over the edge. Tess was on the stones with her right hand held against her, and the hand was the wrong shape. Mercer had done that himself. The skiff was already thirty yards out.
 
 Dane was bringing his sights onto the orange coat when Mercer's man stood up in front of it, pointed his rifle at the people along the bank, and fired. Snow jumped at somebody's feet, and they all threw themselves down.
 
@@ -276,7 +276,7 @@ He was gone.
 
 "He said travel," said Beth.
 
-"He did. He never gave a name and he never made a threat. I couldn't get a parking ticket out of that."
+"He never gave a name and he never made a threat. I couldn't get a parking ticket out of that."
 
 His own screen lit. He read it and showed it to Ned, because somebody should.
 

@@ -89,3 +89,10 @@ Each planner reports facts the next planner must honor. Read before writing any 
 - Cole says "You think it was just Ned?" to Beth in the hall; Dane's boss tells her to give it to Dane "tonight, over supper", so in Ch 16 Dane already knows it.
 - Dane's boss offers him the Maine desk, and he asks Beth before accepting. The storm passes out to sea. Mercer's crew is alive and in custody, so a deckhand can talk. Nobody has yet said "twenty past nine" or worked out "I only heard tonight."
 - Ch 16 owns the coat hook and the owed dollar; Ch 15 does not use them.
+
+## From the Ch 06 and Ch 08 reader-fix rounds
+- Ch 06 ends on Beth's "We'll be watching, Marshal, and we'll see who it is." Dane's boss is cleared in Ch 06 by the Dyer house call.
+- Ch 08: Dane "meant to ask him why" about the knife: from Ch 09 on he asks, or a clause says why he has not yet. The texts read "constable's house" and "check this phone on the hour": later quotes must match. Saucepans are strung across the cove path.
+
+## From the Ch 12 revision
+- The kid was on Mercer's boat in September and saw the photo of the New Bedford woman's house then; Mercer has had that address since at least September.
